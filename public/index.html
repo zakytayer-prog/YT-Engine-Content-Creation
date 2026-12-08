@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Shorts Cinema Engine — Studio Control</title>
+  <style>
+    :root {
+      --bg: #080b10;
+      --surface: #0f141d;
+      --border: #1e2636;
+      --text: #f4efe6;
+      --muted: #94a3b8;
+      --gold: #f5b82e;
+      --blue: #38bdf8;
+      --green: #2ecc71;
+      --red: #ff1e42;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #0b0f17;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; letter-spacing: 0.04em; color: var(--gold); }
+    header span { font-size: 0.85rem; color: var(--muted); }
+    main {
+      max-width: 1120px;
+      margin: 28px auto;
+      padding: 0 20px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .sub { font-size: 0.85rem; color: var(--muted); margin: 0 0 16px; }
+    label { display: block; font-size: 0.8rem; color: var(--muted); margin: 12px 0 4px; }
+    input, select, textarea {
+      width: 100%;
+      background: #090d14;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+    }
+    textarea { min-height: 82px; resize: vertical; }
+    button {
+      margin-top: 14px;
+      background: var(--gold);
+      color: #080b10;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    button.secondary {
+      background: #1a2232;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .status {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      background: #090d14;
+      border: 1px solid var(--border);
+    }
+    .ok { border-color: rgba(46, 204, 113, 0.5); color: var(--green); }
+    .err { border-color: rgba(255, 30, 66, 0.5); color: var(--red); }
+    .warn { border-color: rgba(245, 184, 46, 0.5); color: var(--gold); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.82rem; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .p-red { background: rgba(255, 30, 66, 0.16); color: var(--red); }
+    .p-gold { background: rgba(245, 184, 46, 0.16); color: var(--gold); }
+    .p-blue { background: rgba(56, 189, 248, 0.16); color: var(--blue); }
+    .p-green { background: rgba(46, 204, 113, 0.16); color: var(--green); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>YT SHORTS CINEMA ENGINE</h1>
+    <span>Universal Pre-Render Gatekeeper • 72h Audit Triage • Batch JSON Builder</span>
+  </header>
+
+  <main>
+    <!-- 1. TN Blueprint Validator -->
+    <section class="card">
+      <h2>1. The TN Blueprint Validator</h2>
+      <p class="sub">Checks 1–3 thumbnail tokens, zero title-word overlap, safe-zone anchor, and 2.0s–3.0s first cut.</p>
+
+      <label>YouTube Title</label>
+      <input id="bpTitle" value="Why You Always Pay More Than You Think" />
+
+      <label>Thumbnail Hook Text (1–3 words, zero overlap with title)</label>
+      <input id="bpThumb" value="HIDDEN FEE?!" />
+
+      <div class="row">
+        <div>
+          <label>Archetype</label>
+          <select id="bpArch">
+            <option value="forensic_expose">forensic_expose</option>
+            <option value="contrast_split">contrast_split</option>
+            <option value="authority_trap">authority_trap</option>
+            <option value="moment_of_shock">moment_of_shock</option>
+          </select>
+        </div>
+        <div>
+          <label>First Whip-Whoosh Cut (sec)</label>
+          <input id="bpCut" type="number" step="0.1" value="2.3" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Focal X (90–860)</label>
+          <input id="bpX" type="number" value="475" />
+        </div>
+        <div>
+          <label>Focal Y (280–1350)</label>
+          <input id="bpY" type="number" value="780" />
+        </div>
+      </div>
+
+      <button onclick="validateBlueprint()">Validate TN Blueprint</button>
+      <div id="bpResult" class="status">Ready to validate.</div>
+    </section>
+
+    <!-- 2. 72-Hour Audit Triage -->
+    <section class="card">
+      <h2>2. 72-Hour Audit Triage</h2>
+      <p class="sub">Evaluate a single Short or paste Studio CSV rows (<code>title,views,stayed_to_watch_pct,avg_viewed_pct</code>).</p>
+
+      <div class="row">
+        <div>
+          <label>Views (72h+)</label>
+          <input id="auViews" type="number" value="120" />
+        </div>
+        <div>
+          <label>Stayed to Watch %</label>
+          <input id="auStayed" type="number" step="0.1" value="16.5" />
+        </div>
+      </div>
+      <label>Average % Viewed</label>
+      <input id="auAvp" type="number" step="0.1" value="62.0" />
+
+      <button onclick="runSingleAudit()">Evaluate Short</button>
+      <div id="auResult" class="status">Ready to evaluate.</div>
+
+      <label>Or Paste CSV Rows (optional)</label>
+      <textarea id="auCsv" placeholder="title,views,stayed_to_watch_pct,avg_viewed_pct&#10;Sample Winner,1054,59.0,95.0&#10;Weak Hook,664,21.0,90.7&#10;Dead Flop,55,6.9,22.6"></textarea>
+      <button class="secondary" onclick="runCsvAudit()">Triage CSV Rows</button>
+      <div id="auTable"></div>
+    </section>
+
+    <!-- 3. Batch JSON Exporter -->
+    <section class="card">
+      <h2>3. Episode & Channel JSON Builder</h2>
+      <p class="sub">Generate a ready-to-render episode entry for <code>python run_batch.py</code>.</p>
+
+      <div class="row">
+        <div>
+          <label>Episode ID</label>
+          <input id="epId" value="ep_01" />
+        </div>
+        <div>
+          <label>CTA Style</label>
+          <select id="epCta">
+            <option value="Empowerment">Empowerment (#2ECC71)</option>
+            <option value="Anti-CTA">Anti-CTA (#FF1E42)</option>
+          </select>
+        </div>
+      </div>
+
+      <label>Topic Stamp Pill</label>
+      <input id="epStamp" value="TOPIC PILL • SUBCATEGORY" />
+
+      <label>4 Beats (one per line)</label>
+      <textarea id="epBeats">Look at the bottom line before you tap pay.
+That small convenience fee doubles your real cost.
+Once you spot the pattern, you never miss it again.
+Subscribe and like to catch the next hidden trap.</textarea>
+
+      <label>YouTube Tags (comma-separated)</label>
+      <input id="epTags" value="shorts, analysis, hidden mechanism, storytelling" />
+
+      <label>Binary Pinned Comment</label>
+      <input id="epPin" value="Have you ever spotted this before? Yes or No 👇" />
+
+      <button onclick="downloadEpisodeJson()">Download Episode JSON</button>
+    </section>
+  </main>
+
+  <script>
+    function validateBlueprint() {
+      const title = document.getElementById("bpTitle").value.trim();
+      const thumb = document.getElementById("bpThumb").value.trim();
+      const cut = parseFloat(document.getElementById("bpCut").value);
+      const fx = parseInt(document.getElementById("bpX").value, 10);
+      const fy = parseInt(document.getElementById("bpY").value, 10);
+      const box = document.getElementById("bpResult");
+
+      const errors = [];
+      const tokens = thumb.split(/\s+/).filter(Boolean);
+      if (tokens.length < 1 || tokens.length > 3) {
+        errors.push(`Thumbnail must be 1–3 words (got ${tokens.length}).`);
+      }
+      const clean = (s) => s.toLowerCase().replace(/[?!.,'"->؟،؛]/g, "");
+      const tWords = new Set(title.split(/\s+/).map(clean).filter((w) => w.length > 2));
+      const overlap = tokens.map(clean).filter((w) => w.length > 2 && tWords.has(w));
+      if (overlap.length) {
+        errors.push(`Thumbnail overlaps title words: ${overlap.join(", ")}.`);
+      }
+      if (!(fx >= 90 && fx <= 860 && fy >= 280 && fy <= 1350)) {
+        errors.push(`Focal point (${fx}, ${fy}) is outside mobile safe zone (90..860, 280..1350).`);
+      }
+      if (!(cut >= 2.0 && cut <= 3.0)) {
+        errors.push(`First whip-whoosh/cut (${cut}s) must fall between 2.0s and 3.0s.`);
+      }
+
+      if (errors.length) {
+        box.className = "status err";
+        box.innerHTML = "<strong>FAILED TN BLUEPRINT:</strong><br>" + errors.join("<br>");
+      } else {
+        box.className = "status ok";
+        box.innerHTML = `<strong>PASS:</strong> ${tokens.length} tokens, zero title overlap, safe-zone locked (${fx}, ${fy}), first cut at ${cut.toFixed(1)}s.`;
+      }
+    }
+
+    function classify(views, stayed, avp) {
+      if (stayed < 20 && views < 150) return ["UNLIST_AND_REDO", "p-red"];
+      if (stayed < 35 && avp >= 85) return ["KEEP_LIVE_HOOK_SWAP", "p-gold"];
+      if (stayed >= 40 && views < 300) return ["REPACKAGE_TAGS_AND_PIN", "p-blue"];
+      if (stayed >= 50 && views >= 450) return ["CLONE_AND_EXPAND", "p-green"];
+      return ["MONITOR", "p-blue"];
+    }
+
+    function runSingleAudit() {
+      const views = parseInt(document.getElementById("auViews").value || "0", 10);
+      const stayed = parseFloat(document.getElementById("auStayed").value || "0");
+      const avp = parseFloat(document.getElementById("auAvp").value || "0");
+      const [action, cls] = classify(views, stayed, avp);
+      const box = document.getElementById("auResult");
+      box.className = "status warn";
+      box.innerHTML = `Decision: <span class="pill ${cls}">${action}</span> (Views: ${views}, Stayed: ${stayed}%, AVP: ${avp}%)`;
+    }
+
+    function runCsvAudit() {
+      const raw = document.getElementById("auCsv").value.trim();
+      if (!raw) return;
+      const lines = raw.split(/\r?\n/).filter(Boolean);
+      const start = lines[0].toLowerCase().includes("views") ? 1 : 0;
+      let html = "<table><tr><th>Title</th><th>Views</th><th>Stayed</th><th>AVP</th><th>Action</th></tr>";
+      for (let i = start; i < lines.length; i++) {
+        const parts = lines[i].split(",").map((s) => s.trim());
+        if (parts.length < 4) continue;
+        const [title, v, s, a] = parts;
+        const [action, cls] = classify(parseInt(v, 10), parseFloat(s), parseFloat(a));
+        html += `<tr><td>${title}</td><td>${v}</td><td>${s}%</td><td>${a}%</td><td><span class="pill ${cls}">${action}</span></td></tr>`;
+      }
+      html += "</table>";
+      document.getElementById("auTable").innerHTML = html;
+    }
+
+    function downloadEpisodeJson() {
+      const cta = document.getElementById("epCta").value;
+      const payload = [{
+        id: document.getElementById("epId").value.trim(),
+        slug: "custom_short",
+        title: document.getElementById("bpTitle").value.trim(),
+        publish_time: "2026-12-10 18:00 (EST)",
+        cta_type: cta,
+        cta_color: cta === "Anti-CTA" ? "#FF1E42" : "#2ECC71",
+        archetype: document.getElementById("bpArch").value,
+        thumbnail_text: document.getElementById("bpThumb").value.trim(),
+        subject_setup: "High-contrast focal subject in dark studio",
+        focal_tension: "Immediate payoff inside 0.0s-3.0s",
+        voice_wav: "assets/voice.wav",
+        music_offset: 12.0,
+        stamp: document.getElementById("epStamp").value.trim(),
+        beats: document.getElementById("epBeats").value.split(/\r?\n/).map((s) => s.trim()).filter(Boolean),
+        scenes: ["assets/scene_01.jpg", "assets/scene_02.jpg", "assets/scene_02.jpg", "assets/scene_01.jpg"],
+        description: document.getElementById("bpTitle").value.trim() + " #shorts",
+        tags: document.getElementById("epTags").value.trim(),
+        pinned_comment: document.getElementById("epPin").value.trim()
+      }];
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${payload[0].id}_batch.json`;
+      a.click();
+    }
+  </script>
+</body>
+</html>
