@@ -1,0 +1,220 @@
+"""Universal 9:16 30fps cinema renderer with 2.5D motion layers and LTR/RTL captions."""
+
+from __future__ import annotations
+
+import math
+import re
+import subprocess
+from typing import Any
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H, FPS = 1080, 1920, 30
+
+
+def apply_grade(img_pil: Image.Image, mode: str) -> Image.Image:
+    arr = np.asarray(img_pil, dtype=np.float32)
+    if mode == "warm":
+        arr[..., 0] = np.clip(arr[..., 0] * 1.08 + 5, 0, 255)
+        arr[..., 1] = np.clip(arr[..., 1] * 1.02 + 2, 0, 255)
+        arr[..., 2] = np.clip(arr[..., 2] * 0.88 - 3, 0, 255)
+    elif mode in ("cold", "noir"):
+        arr[..., 0] = np.clip(arr[..., 0] * 0.90, 0, 255)
+        arr[..., 1] = np.clip(arr[..., 1] * 0.99, 0, 255)
+        arr[..., 2] = np.clip(arr[..., 2] * 1.12 + 4, 0, 255)
+        arr = np.clip((arr - 128) * 1.13 + 122, 0, 255)
+    elif mode == "cta":
+        arr = np.clip((arr - 128) * 1.14 + 114, 0, 255) * 0.86
+    return Image.fromarray(arr.astype(np.uint8), "RGB")
+
+
+def render_cinema_video(
+    *,
+    channel_cfg: dict[str, Any],
+    episode: dict[str, Any],
+    shots: list[tuple[Any, ...]],
+    phrases: list[tuple[float, float, list[str], str]],
+    total_dur: float,
+    flip_t: float,
+    cta_t: float,
+    pop_t: float,
+    norm_wav: str,
+    vid_no_audio: str,
+    out_mp4: str,
+    seed: int = 42,
+) -> None:
+    """Render 9:16 30fps video with snap-zooms, whip-pan blur, 2.5D motion, and captions."""
+    total_frames = int(round(total_dur * FPS))
+    direction = channel_cfg.get("text_direction", "ltr")
+    font_bold = channel_cfg["font_bold"]
+    font_reg = channel_cfg.get("font_regular", font_bold)
+    brand_label = channel_cfg.get("brand_watermark_text", "")
+    logo_path = channel_cfg.get("logo_watermark_png")
+    fx_cfg = channel_cfg.get("motion_fx", {})
+    enable_rain = fx_cfg.get("rain", False)
+    enable_bokeh = fx_cfg.get("bokeh", True)
+    enable_shake = fx_cfg.get("handheld_shake", True)
+
+    font_cap = ImageFont.truetype(font_bold, 56)
+    font_brand = ImageFont.truetype(font_reg, 22)
+    font_stamp = ImageFont.truetype(font_bold, 24)
+    font_hud = ImageFont.truetype(font_bold, 34)
+    logo_stamp = Image.open(logo_path).convert("RGBA").resize((76, 76), Image.Resampling.LANCZOS) if logo_path else None
+
+    graded_cache: dict[tuple[str, str], Image.Image] = {}
+
+    def get_graded(scene_path: str, mode: str) -> Image.Image:
+        key = (scene_path, mode)
+        if key not in graded_cache:
+            im = Image.open(scene_path).convert("RGB").resize((1440, 2560), Image.Resampling.LANCZOS)
+            graded_cache[key] = apply_grade(im, mode)
+        return graded_cache[key]
+
+    yy, xx = np.mgrid[0:H, 0:W]
+    dx = (xx - W / 2.0) / (W / 2.0)
+    dy = (yy - H / 2.0) / (H / 2.0)
+    vig = np.clip(1.0 - 0.43 * np.maximum(0.0, dx**2 + (dy * 0.85)**2 - 0.33), 0.33, 1.0)
+    vig_mask = (vig * np.clip(yy / 145.0, 0.50, 1.0) * np.clip((H - yy) / 165.0, 0.40, 1.0))[..., None]
+    scrim = np.ones((H, W, 1), dtype=np.float32)
+    scrim[:, :, 0] = 1.0 - 0.45 * np.exp(-((np.abs(yy - 1065.0) / 150.0)**2) * 1.8)
+    grain_tile = np.random.default_rng(seed + 10).normal(0.0, 2.8, (H, W, 1)).astype(np.float32)
+
+    m_rng = np.random.default_rng(seed + 20)
+    mx0, my0 = m_rng.uniform(0, W, 36), m_rng.uniform(150, H - 250, 36)
+    mvx, mvy = m_rng.uniform(-14, 14, 36), m_rng.uniform(-24, -8, 36)
+    mr, ma = m_rng.uniform(1.2, 3.0, 36), m_rng.uniform(0.18, 0.46, 36)
+
+    b_rng = np.random.default_rng(seed + 30)
+    bok_x0, bok_y0 = b_rng.uniform(0, W, 12), b_rng.uniform(150, H - 200, 12)
+    bvx, bvy = b_rng.uniform(-32, 32, 12), b_rng.uniform(-48, -16, 12)
+    br, ba = b_rng.uniform(14, 32, 12), b_rng.uniform(0.05, 0.13, 12)
+
+    r_rng = np.random.default_rng(seed + 40)
+    rx0, ry0 = r_rng.uniform(0, W + 200, 60), r_rng.uniform(0, H, 60)
+    rspd, rlen = r_rng.uniform(1350, 2100, 60), r_rng.uniform(45, 95, 60)
+    ra = r_rng.uniform(35, 95, 60).astype(int)
+
+    callout = episode.get("callout")
+    proc = subprocess.Popen(
+        [
+            "ffmpeg", "-y", "-f", "rawvideo", "-vcodec", "rawvideo",
+            "-s", f"{W}x{H}", "-pix_fmt", "rgb24", "-r", str(FPS), "-i", "-",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-maxrate", "2400k", "-bufsize", "4800k", "-pix_fmt", "yuv420p",
+            vid_no_audio,
+        ],
+        stdin=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+    )
+
+    for fi in range(total_frames):
+        t = fi / FPS
+        cur_sh = shots[-1]
+        for sh in shots:
+            if sh[0] <= t < sh[1]:
+                cur_sh = sh
+                break
+        st, en, sc_path, z0, z1, cx0, cy0, cx1, cy1, mode, whip_dir = cur_sh
+        u = np.clip((t - st) / max(0.01, en - st), 0.0, 1.0)
+        ue = 1.0 - (1.0 - u) ** 2.6
+
+        src = get_graded(sc_path, mode).copy()
+        sw, sh_h = src.size
+
+        if callout and sc_path == callout["scene_path"] and t >= pop_t:
+            sd = ImageDraw.Draw(src, "RGBA")
+            bx0, by0, bx1, by1 = callout["box"]
+            sd.rounded_rectangle((bx0, by0, bx1, by1), radius=18, outline=(255, 30, 66, 240), width=6, fill=(255, 30, 66, 38))
+            kw = {"direction": direction} if direction == "rtl" else {}
+            sd.text(((bx0 + bx1) // 2, by0 - 30), callout["label"], font=font_hud, fill=(255, 110, 130, 255), anchor="mm", **kw)
+
+        sx = (math.sin(t * 7.3) * 4.5 + math.cos(t * 13.1) * 2.0) if enable_shake else math.sin(t * 1.7) * 3.5
+        sy = (math.cos(t * 6.1) * 3.5 + math.sin(t * 11.7) * 1.8) if enable_shake else math.cos(t * 1.3) * 2.5
+        z = z0 + (z1 - z0) * ue + (0.005 * math.sin(t * 2.8) if enable_shake else 0.0)
+        whip_dx = whip_dir * (1.0 - (t - st) / 0.13) * 230.0 if (whip_dir != 0 and (t - st) < 0.13) else 0.0
+        cx = (cx0 + (cx1 - cx0) * ue) * sw + sx + whip_dx
+        cy = (cy0 + (cy1 - cy0) * ue) * sh_h + sy
+        cw, ch = sw / z, sh_h / z
+        x0 = np.clip(cx - cw / 2.0, 0.0, sw - cw)
+        y0 = np.clip(cy - ch / 2.0, 0.0, sh_h - ch)
+
+        frame_pil = src.transform((W, H), Image.Transform.AFFINE, (cw / W, 0.0, x0, 0.0, ch / H, y0), resample=Image.Resampling.BICUBIC)
+        if whip_dir != 0 and (t - st) < 0.10:
+            frame_pil = frame_pil.filter(ImageFilter.GaussianBlur(radius=5.0))
+
+        arr = np.asarray(frame_pil, dtype=np.float32)
+        if flip_t <= t < flip_t + 0.11:
+            fl = (1.0 - (t - flip_t) / 0.11) * 115.0
+            arr = np.clip(arr + np.array([fl * 0.85, fl * 0.95, fl * 1.1]), 0, 255)
+        elif cta_t <= t < cta_t + 0.10:
+            fl = (1.0 - (t - cta_t) / 0.10) * 85.0
+            arr = np.clip(arr + fl, 0, 255)
+
+        grain = np.roll(np.roll(grain_tile, (fi * 17) % W, axis=1), (fi * 29) % H, axis=0)
+        arr = np.clip(arr * vig_mask * scrim + grain, 0, 255)
+        frame_pil = Image.fromarray(arr.astype(np.uint8), "RGB")
+        if logo_stamp:
+            frame_pil.paste(logo_stamp, (W // 2 - 38, 158), logo_stamp)
+        draw = ImageDraw.Draw(frame_pil, "RGBA")
+
+        if enable_rain and t < cta_t:
+            for ri in range(60):
+                ry = (ry0[ri] + rspd[ri] * t) % (H + 120) - 60
+                rx = (rx0[ri] - rspd[ri] * 0.14 * t) % (W + 100) - 50
+                draw.line((rx, ry, rx - rlen[ri] * 0.14, ry + rlen[ri]), fill=(180, 215, 250, int(ra[ri])), width=2)
+
+        if enable_bokeh:
+            for bki in range(12):
+                bx = (bok_x0[bki] + bvx[bki] * t) % W
+                by = (bok_y0[bki] + bvy[bki] * t) % H
+                bcol = (245, 184, 46, int(ba[bki] * 255)) if t < flip_t else (56, 189, 248, int(ba[bki] * 255))
+                draw.ellipse((bx - br[bki], by - br[bki], bx + br[bki], by + br[bki]), fill=bcol)
+
+        for mi in range(36):
+            mx = (mx0[mi] + mvx[mi] * t) % W
+            my = (my0[mi] + mvy[mi] * t) % H
+            col_m = (245, 184, 46, int(ma[mi] * 255)) if t < flip_t else (56, 189, 248, int(ma[mi] * 255))
+            draw.ellipse((mx - mr[mi], my - mr[mi], mx + mr[mi], my + mr[mi]), fill=col_m)
+
+        if brand_label and not logo_stamp:
+            kw = {"direction": direction} if direction == "rtl" else {}
+            draw.text((W // 2, 215), brand_label, font=font_brand, fill=(235, 240, 245, 170), anchor="mm", **kw)
+
+        stxt = episode["stamp"]
+        kw = {"direction": direction} if direction == "rtl" else {}
+        tw = draw.textlength(stxt, font=font_stamp, **kw)
+        draw.rounded_rectangle((W // 2 - tw / 2 - 22, 248, W // 2 + tw / 2 + 22, 294), radius=10, fill=(5, 6, 8, 195), outline=(245, 184, 46, 180), width=2)
+        draw.text((W // 2, 271), stxt, font=font_stamp, fill=(245, 225, 180, 245), anchor="mm", **kw)
+
+        ph = None
+        for pst, pen, pwords, pcol in phrases:
+            if pst <= t <= pen:
+                wi = int(np.clip((t - pst) / max(0.05, pen - pst), 0.0, 0.999) * len(pwords))
+                ph = (pwords, wi, pcol)
+                break
+        if ph:
+            words, wi, pcol = ph
+            ac_rgb = tuple(int(pcol[k:k + 2], 16) for k in (1, 3, 5))
+            if direction == "rtl":
+                ptxt = re.sub(r"[.،؛!؟]", "", " ".join(words)).strip()
+                draw.text((493, 1058), ptxt, font=font_cap, fill=(0, 0, 0, 225), anchor="mm", direction="rtl")
+                draw.text((490, 1055), ptxt, font=font_cap, fill=ac_rgb + (255,), anchor="mm", direction="rtl")
+            else:
+                lines = [list(enumerate(words))] if len(words) <= 3 else [list(enumerate(words[:(len(words) + 1) // 2])), [(i + (len(words) + 1) // 2, w) for i, w in enumerate(words[(len(words) + 1) // 2:])]]
+                y_base = 1055 if len(lines) == 1 else 1020
+                for li, line_items in enumerate(lines):
+                    sp_w = draw.textlength(" ", font=font_cap)
+                    wws = [draw.textlength(w, font=font_cap) for _, w in line_items]
+                    cur_x = 490.0 - (sum(wws) + sp_w * max(0, len(line_items) - 1)) / 2.0
+                    cur_y = y_base + li * 72
+                    for (gi, wt), ww in zip(line_items, wws):
+                        col = ac_rgb + (255,) if gi == wi else (246, 248, 250, 245)
+                        draw.text((cur_x + 3, cur_y + 3), wt, font=font_cap, fill=(0, 0, 0, 215), anchor="lm")
+                        draw.text((cur_x, cur_y), wt, font=font_cap, fill=col, anchor="lm")
+                        cur_x += ww + sp_w
+
+        proc.stdin.write(frame_pil.tobytes())
+
+    proc.stdin.close()
+    proc.wait()
+    assert proc.returncode == 0
+    subprocess.run(["ffmpeg", "-y", "-i", vid_no_audio, "-i", norm_wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out_mp4], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

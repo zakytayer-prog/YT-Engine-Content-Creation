@@ -1,0 +1,16 @@
+{
+  "channel_name": "Channel Name",
+  "handle": "@ChannelHandle",
+  "brand_watermark_text": "C H A N N E L   N A M E",
+  "logo_watermark_png": null,
+  "text_direction": "ltr",
+  "font_bold": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "music_track": "assets/background_score.mp4",
+  "atempo": 1.12,
+  "motion_fx": {
+    "rain": false,
+    "bokeh": true,
+    "handheld_shake": true
+  }
+}
