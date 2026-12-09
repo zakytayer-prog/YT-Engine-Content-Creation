@@ -1,0 +1,28 @@
+{
+  "channel_name": "Hidden Atlas",
+  "handle": "@TheHiddenAtlasTHA",
+  "brand_watermark_text": "H I D D E N   A T L A S",
+  "logo_watermark_png": null,
+  "text_direction": "ltr",
+  "font_bold": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "music_track": "assets/the_unmarked_meridian.mp4",
+  "atempo": 1.08,
+  "beat_pause_s": 0.22,
+  "vo_boost": true,
+  "zero_spoken_cta": true,
+  "auto_hashtag_title": true,
+  "default_lead_hashtag": "#geography",
+  "lead_hashtag_rules": [
+    ["#geography", ["border", "map", "island", "river", "lake", "corner", "line", "peninsula"]],
+    ["#history", ["treaty", "war", "18", "19", "sold", "lost", "traded", "king"]],
+    ["#borders", ["exclave", "enclave", "crossing", "checkpoint", "split"]]
+  ],
+  "audience": "Not made for kids",
+  "cadence": "1/day",
+  "motion_fx": {
+    "rain": false,
+    "bokeh": true,
+    "handheld_shake": true
+  }
+}

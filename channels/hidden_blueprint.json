@@ -1,0 +1,28 @@
+{
+  "channel_name": "Hidden Blueprint",
+  "handle": "@HiddenBlueprintHB",
+  "brand_watermark_text": "H I D D E N   B L U E P R I N T",
+  "logo_watermark_png": null,
+  "text_direction": "ltr",
+  "font_bold": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "music_track": "assets/the_unmarked_meridian.mp4",
+  "atempo": 1.08,
+  "beat_pause_s": 0.22,
+  "vo_boost": true,
+  "zero_spoken_cta": true,
+  "auto_hashtag_title": true,
+  "default_lead_hashtag": "#science",
+  "lead_hashtag_rules": [
+    ["#howitworks", ["inside", "mechanism", "valve", "spring", "disposal", "machine", "engine"]],
+    ["#design", ["hole", "notch", "ridge", "button", "chair", "bottle", "cap", "packaging"]],
+    ["#engineering", ["concrete", "weight", "bridge", "steel", "pressure", "physics", "load"]]
+  ],
+  "audience": "Not made for kids",
+  "cadence": "1/day",
+  "motion_fx": {
+    "rain": false,
+    "bokeh": true,
+    "handheld_shake": true
+  }
+}

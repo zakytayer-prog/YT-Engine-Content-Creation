@@ -26,6 +26,76 @@ def tighten_voiceover(src_wav: str, out_wav: str, atempo: float = 1.12) -> tuple
     return stereo, sr
 
 
+
+def build_locked_beat_voiceover(
+    beat_wavs: list[str],
+    out_wav: str,
+    atempo: float = 1.03,
+    pause_s: float = 0.22,
+    vo_boost: bool = True,
+) -> tuple[np.ndarray, int, list[tuple[float, float, int]], list[list[float]]]:
+    """V1.2 Locked-Sync: trim & boost each beat TTS clip separately, then join with exact pauses."""
+    sr = 48000
+    comp = ",acompressor=threshold=-18dB:ratio=3:attack=5:release=60,volume=1.55" if vo_boost else ""
+    af = (
+        f"silenceremove=start_periods=1:start_silence=0.02:start_threshold=-38dB:"
+        f"stop_periods=-1:stop_duration=0.18:stop_threshold=-42dB,areverse,"
+        f"silenceremove=start_periods=1:start_silence=0.02:start_threshold=-38dB,areverse,"
+        f"atempo={atempo}{comp}"
+    )
+    beat_arrays: list[np.ndarray] = []
+    beat_gaps_local: list[list[float]] = []
+    for bi, b_src in enumerate(beat_wavs):
+        b_dst = out_wav.replace(".wav", f"_b{bi+1}_locked.wav")
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", b_src, "-af", af, "-ar", str(sr), "-ac", "2", b_dst],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        with wave.open(b_dst, "rb") as wf:
+            arr_b = (np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0).reshape(-1, 2)
+        env_b = np.abs(arr_b).mean(axis=1)
+        sm_b = np.convolve(env_b, np.ones(int(sr * 0.03)) / int(sr * 0.03), mode="same")
+        nz = np.where(sm_b >= max(0.015, float(sm_b.max()) * 0.08))[0]
+        if len(nz) > 0:
+            arr_b = arr_b[:min(len(arr_b), int(nz[-1] + 0.06 * sr))]
+        dur_b = len(arr_b) / sr
+        env_b = np.abs(arr_b).mean(axis=1)
+        sm_b = np.convolve(env_b, np.ones(int(sr * 0.03)) / int(sr * 0.03), mode="same")
+        sil_b = sm_b < max(0.012, float(sm_b.max()) * 0.07)
+        lgaps: list[float] = []
+        in_g, g0 = False, 0
+        for idx_s, val in enumerate(sil_b):
+            if val and not in_g:
+                in_g, g0 = True, idx_s
+            elif not val and in_g:
+                in_g = False
+                if (idx_s - g0) / sr >= 0.07 and 0.35 < (g0 + idx_s) / (2 * sr) < dur_b - 0.35:
+                    lgaps.append((g0 + idx_s) / (2 * sr))
+        beat_arrays.append(arr_b)
+        beat_gaps_local.append(lgaps)
+
+    pause_arr = np.zeros((int(round(pause_s * sr)), 2), dtype=np.float32)
+    parts: list[np.ndarray] = []
+    beat_bounds: list[tuple[float, float, int]] = []
+    cur_t = 0.0
+    for bi, arr_b in enumerate(beat_arrays):
+        db = len(arr_b) / sr
+        beat_bounds.append((cur_t, cur_t + db, bi))
+        parts.append(arr_b)
+        cur_t += db
+        if bi < len(beat_arrays) - 1:
+            parts.append(pause_arr)
+            cur_t += pause_s
+
+    v_stereo = np.vstack(parts)
+    with wave.open(out_wav, "wb") as wf:
+        wf.setnchannels(2)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes((np.clip(v_stereo, -0.99, 0.99) * 32767.0).astype(np.int16).tobytes())
+    return v_stereo, sr, beat_bounds, beat_gaps_local
+
+
 def master_audio_track(
     *,
     v_stereo: np.ndarray,
@@ -119,7 +189,7 @@ def master_audio_track(
     for lt in lock_times:
         add_electronic_lock(lt)
 
-    mix = np.tanh(np.nan_to_num(voice * 0.94 + music + sfx) * 1.05)
+    mix = np.tanh(np.nan_to_num(voice * 1.12 + music + sfx) * 1.02)
     pcm = (np.clip(mix, -0.99, 0.99) * 32767.0).astype(np.int16)
     with wave.open(raw_mix_path, "wb") as wf:
         wf.setnchannels(2)

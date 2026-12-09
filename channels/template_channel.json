@@ -7,7 +7,20 @@
   "font_bold": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
   "font_regular": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
   "music_track": "assets/background_score.mp4",
-  "atempo": 1.12,
+  "atempo": 1.03,
+  "beat_pause_s": 0.22,
+  "vo_boost": true,
+  "zero_spoken_cta": true,
+  "auto_hashtag_title": true,
+  "default_lead_hashtag": "#facts",
+  "lead_hashtag_rules": [
+    ["#psychology", ["manipulat", "gaslight", "guilt", "trust", "secret", "boundar"]],
+    ["#howitworks", ["inside", "mechanism", "valve", "spring", "machine", "engine"]],
+    ["#geography", ["border", "map", "island", "river", "state", "city", "country"]],
+    ["#history", ["war", "treaty", "empire", "century", "ancient"]]
+  ],
+  "audience": "Not made for kids",
+  "cadence": "1/day",
   "motion_fx": {
     "rain": false,
     "bokeh": true,

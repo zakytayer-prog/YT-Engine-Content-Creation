@@ -1,9 +1,18 @@
-"""The TN Blueprint — Universal Pre-Render Click & Pacing Gatekeeper."""
+"""The TN Blueprint — Universal Pre-Render Click & Pacing Gatekeeper (V1.2)."""
 
 from __future__ import annotations
 
 import re
-from typing import Any
+from typing import Any, Sequence
+
+DEFAULT_LEAD_HASHTAG_RULES: list[tuple[str, tuple[str, ...]]] = [
+    ("#psychology", ("manipulat", "gaslight", "guilt", "narciss", "silent", "trust", "secret", "boundar")),
+    ("#howitworks", ("inside", "mechanism", "valve", "spring", "disposal", "machine", "engine")),
+    ("#geography", ("border", "map", "island", "river", "state", "city", "country", "lake")),
+    ("#history", ("war", "treaty", "empire", "18", "19", "century", "ancient", "king")),
+    ("#design", ("hole", "notch", "ridge", "button", "chair", "bottle", "cap", "packaging")),
+    ("#engineering", ("concrete", "weight", "bridge", "steel", "pressure", "physics", "load")),
+]
 
 TN_BLUEPRINT: dict[str, Any] = {
     "name": "The TN Blueprint",
@@ -27,8 +36,41 @@ TN_BLUEPRINT: dict[str, Any] = {
         "authority_trap": "Authority figure or system presenting an asymmetric offer",
         "moment_of_shock": "Subject reacting at the exact moment of realization",
         "forensic_expose": "Isolated clause, anomaly, or hidden mechanism highlighted",
+        "mask_slip": "Subject's warm facade cracking to reveal cold calculation",
+        "x_ray_cutaway": "Glowing CAD X-ray cutaway revealing the hidden internal part inside an everyday object",
+        "design_flaw_fix": "Close-up of a tiny overlooked hole, notch, or ridge with a crimson forensic arrow",
+        "stress_test": "Mechanical cross-section under load showing why cheap parts fail or survive",
+        "map_border_shock": "High-contrast cartographic border anomaly with glowing crimson boundary",
     },
 }
+
+
+def pick_lead_hashtag(
+    raw_title: str,
+    script_text: str = "",
+    rules: Sequence[tuple[str, Sequence[str]]] | None = None,
+    default_tag: str = "#facts",
+) -> str:
+    """Deterministically select the leading niche hashtag from title + script keywords."""
+    hay = f"{raw_title} {script_text}".lower()
+    active_rules = rules if rules is not None else DEFAULT_LEAD_HASHTAG_RULES
+    for tag, keywords in active_rules:
+        if any(kw.lower() in hay for kw in keywords):
+            return tag if tag.startswith("#") else f"#{tag}"
+    return default_tag if default_tag.startswith("#") else f"#{default_tag}"
+
+
+def format_v12_title(
+    raw_title: str,
+    script_text: str = "",
+    rules: Sequence[tuple[str, Sequence[str]]] | None = None,
+    default_tag: str = "#facts",
+) -> str:
+    """Auto-prefix leading niche hashtag and append #shorts (Engine V1.2)."""
+    cleaned = re.sub(r"(?:^|\s)#\S+", " ", raw_title).strip()
+    cleaned = re.sub(r"\s+", " ", cleaned)
+    lead_tag = pick_lead_hashtag(cleaned, script_text, rules=rules, default_tag=default_tag)
+    return f"{lead_tag} {cleaned} #shorts"
 
 
 def assert_valid_click_hook(
@@ -47,7 +89,11 @@ def assert_valid_click_hook(
         raise ValueError(f"TN Blueprint requires 1-3 tokens, got {len(tokens)} for '{thumbnail_text}'")
 
     strip_chars = "?!.,'\"->؟،؛"
-    title_words = {w.lower().strip(strip_chars) for w in title.split() if len(w.strip(strip_chars)) > 2}
+    title_words = {
+        w.lower().strip(strip_chars)
+        for w in title.split()
+        if not w.startswith("#") and len(w.strip(strip_chars)) > 2
+    }
     thumb_words = {w.lower().strip(strip_chars) for w in tokens if len(w.strip(strip_chars)) > 2}
     if title_words & thumb_words:
         raise ValueError(f"Thumbnail '{thumbnail_text}' overlaps title words {title_words & thumb_words}")
@@ -92,6 +138,7 @@ def compile_automated_short_blueprint(
     )
     arch_desc = TN_BLUEPRINT["archetypes"][archetype]
     return {
+        "v12_title": title,
         "opening_hook_prompt": (
             f"9:16 vertical cinematic frame for {brand_name}. Subject: {subject_setup}. "
             f"Focal tension: {focal_tension} ({arch_desc}). "
@@ -117,15 +164,24 @@ def automate_short_prebuild(
     interrupt_times: list[float],
     whoosh_times: list[float],
     total_dur: float,
+    script_text: str = "",
+    lead_hashtag_rules: Sequence[tuple[str, Sequence[str]]] | None = None,
+    default_lead_hashtag: str = "#facts",
+    auto_format_title: bool = True,
     focal_xy: tuple[int, int] = (475, 780),
     beat1_delivers_payoff: bool = True,
     accent_hex: str = "#F5B82E",
 ) -> dict[str, str]:
-    """Pre-render gatekeeper combining TN Blueprint click validation + beat cadence verification."""
+    """Pre-render gatekeeper combining V1.2 title formatting, TN Blueprint validation, and beat cadence."""
+    resolved_title = (
+        format_v12_title(title, script_text, rules=lead_hashtag_rules, default_tag=default_lead_hashtag)
+        if auto_format_title
+        else title
+    )
     verify_beat_cadence(interrupt_times=interrupt_times, whoosh_times=whoosh_times, total_dur=total_dur)
     return compile_automated_short_blueprint(
         brand_name=brand_name,
-        title=title,
+        title=resolved_title,
         thumbnail_text=thumbnail_text,
         archetype=archetype,
         subject_setup=subject_setup,

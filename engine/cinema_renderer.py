@@ -1,8 +1,9 @@
-"""Universal 9:16 30fps cinema renderer with 2.5D motion layers and LTR/RTL captions."""
+"""Universal 9:16 30fps cinema renderer with 2.5D motion layers, animated clip support, and LTR/RTL captions."""
 
 from __future__ import annotations
 
 import math
+import os
 import re
 import subprocess
 from typing import Any
@@ -10,6 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
+VIDEO_EXTS = (".mp4", ".mov", ".webm", ".mkv", ".avi")
 
 
 def apply_grade(img_pil: Image.Image, mode: str) -> Image.Image:
@@ -23,9 +25,22 @@ def apply_grade(img_pil: Image.Image, mode: str) -> Image.Image:
         arr[..., 1] = np.clip(arr[..., 1] * 0.99, 0, 255)
         arr[..., 2] = np.clip(arr[..., 2] * 1.12 + 4, 0, 255)
         arr = np.clip((arr - 128) * 1.13 + 122, 0, 255)
-    elif mode == "cta":
-        arr = np.clip((arr - 128) * 1.14 + 114, 0, 255) * 0.86
+    elif mode in ("cta", "loop"):
+        arr = np.clip((arr - 128) * 1.16 + 116, 0, 255) * 0.88
     return Image.fromarray(arr.astype(np.uint8), "RGB")
+
+
+def get_anim_frames(path: str, max_sec: float = 4.6) -> np.ndarray:
+    """Decode an animated host/avatar video clip into 30fps 1440x2560 RGB frames."""
+    raw = subprocess.check_output(
+        [
+            "ffmpeg", "-y", "-ss", "0.0", "-t", f"{max_sec:.2f}", "-i", path,
+            "-vf", f"fps={FPS},scale=1440:2560:force_original_aspect_ratio=increase,crop=1440:2560",
+            "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+        ],
+        stderr=subprocess.DEVNULL,
+    )
+    return np.frombuffer(raw, dtype=np.uint8).reshape(-1, 2560, 1440, 3)
 
 
 def render_cinema_video(
@@ -43,7 +58,7 @@ def render_cinema_video(
     out_mp4: str,
     seed: int = 42,
 ) -> None:
-    """Render 9:16 30fps video with snap-zooms, whip-pan blur, 2.5D motion, and captions."""
+    """Render 9:16 30fps video with snap-zooms, whip-pan blur, animated host clips, 2.5D motion, and captions."""
     total_frames = int(round(total_dur * FPS))
     direction = channel_cfg.get("text_direction", "ltr")
     font_bold = channel_cfg["font_bold"]
@@ -62,13 +77,20 @@ def render_cinema_video(
     logo_stamp = Image.open(logo_path).convert("RGBA").resize((76, 76), Image.Resampling.LANCZOS) if logo_path else None
 
     graded_cache: dict[tuple[str, str], Image.Image] = {}
+    anim_cache: dict[str, np.ndarray] = {}
 
-    def get_graded(scene_path: str, mode: str) -> Image.Image:
+    def get_scene_image(scene_path: str, t: float, shot_st: float, mode: str) -> Image.Image:
+        if os.path.splitext(scene_path)[1].lower() in VIDEO_EXTS:
+            if scene_path not in anim_cache:
+                anim_cache[scene_path] = get_anim_frames(scene_path)
+            frames = anim_cache[scene_path]
+            f_idx = int(round(max(0.0, t - shot_st) * FPS)) % len(frames)
+            return apply_grade(Image.fromarray(frames[f_idx], "RGB"), mode)
         key = (scene_path, mode)
         if key not in graded_cache:
             im = Image.open(scene_path).convert("RGB").resize((1440, 2560), Image.Resampling.LANCZOS)
             graded_cache[key] = apply_grade(im, mode)
-        return graded_cache[key]
+        return graded_cache[key].copy()
 
     yy, xx = np.mgrid[0:H, 0:W]
     dx = (xx - W / 2.0) / (W / 2.0)
@@ -117,7 +139,7 @@ def render_cinema_video(
         u = np.clip((t - st) / max(0.01, en - st), 0.0, 1.0)
         ue = 1.0 - (1.0 - u) ** 2.6
 
-        src = get_graded(sc_path, mode).copy()
+        src = get_scene_image(sc_path, t, st, mode)
         sw, sh_h = src.size
 
         if callout and sc_path == callout["scene_path"] and t >= pop_t:
@@ -188,7 +210,14 @@ def render_cinema_video(
         ph = None
         for pst, pen, pwords, pcol in phrases:
             if pst <= t <= pen:
-                wi = int(np.clip((t - pst) / max(0.05, pen - pst), 0.0, 0.999) * len(pwords))
+                wws_c = [max(2, len(w.strip(".,?!'—"))) for w in pwords]
+                frac = np.clip((t - pst) / max(0.05, pen - pst), 0.0, 0.999) * sum(wws_c)
+                acc_c, wi = 0.0, 0
+                for idx_w, wv in enumerate(wws_c):
+                    acc_c += wv
+                    if frac < acc_c:
+                        wi = idx_w
+                        break
                 ph = (pwords, wi, pcol)
                 break
         if ph:

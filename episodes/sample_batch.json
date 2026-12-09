@@ -1,37 +1,42 @@
 [
   {
-    "id": "ep_01",
-    "slug": "sample_hook_story",
-    "title": "Why You Always Pay More Than You Think",
+    "id": "ep_01_v12",
+    "slug": "washing_machine_concrete",
+    "title": "Why Washing Machines Hide Concrete Blocks",
     "publish_time": "2026-12-10 18:00 (EST)",
-    "cta_type": "Empowerment",
-    "cta_color": "#2ECC71",
-    "archetype": "forensic_expose",
-    "thumbnail_text": "HIDDEN FEE?!",
-    "subject_setup": "Close-up of a glowing receipt on a dark desk",
-    "focal_tension": "Crimson callout isolating the hidden surcharge",
-    "voice_wav": "assets/ep_01_voice.wav",
-    "music_offset": 12.0,
-    "stamp": "TOPIC PILL • SUBCATEGORY",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#FF1E42",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "50 LBS?!",
+    "subject_setup": "Front-load washing machine glowing CAD X-ray cutaway revealing a bolted concrete block",
+    "focal_tension": "Crimson callout isolating the 50-pound counterweight slab",
+    "beat_wavs": [
+      "assets/ep_01_beat1.wav",
+      "assets/ep_01_beat2.wav",
+      "assets/ep_01_beat3.wav",
+      "assets/ep_01_beat4.wav"
+    ],
+    "music_offset": 28.0,
+    "stamp": "HIDDEN MECHANISM • COUNTERWEIGHT",
     "beats": [
-      "Look at the bottom line before you tap pay.",
-      "That small convenience fee doubles your real cost.",
-      "Once you spot the pattern, you never miss it again.",
-      "Subscribe and like to catch the next hidden trap."
+      "Every front-load washing machine hides fifty pounds of solid concrete.",
+      "When wet laundry spins at twelve hundred RPM, the drum violently shakes.",
+      "That bolted concrete block acts as dead weight to stop your machine from walking.",
+      "Ever wonder why it felt impossible to lift?"
     ],
     "scenes": [
       "assets/scene_01.jpg",
       "assets/scene_02.jpg",
-      "assets/scene_02.jpg",
-      "assets/scene_01.jpg"
+      "assets/scene_03.jpg",
+      "assets/scene_04.jpg"
     ],
     "callout": {
-      "scene_path": "assets/scene_02.jpg",
+      "scene_path": "assets/scene_03.jpg",
       "box": [240, 1200, 960, 1600],
-      "label": "HIDDEN SURCHARGE"
+      "label": "50 LB COUNTERWEIGHT"
     },
-    "description": "A quick look at how small fees compound unnoticed. #shorts #consumertips",
-    "tags": "shorts, consumer tips, hidden fees, analysis",
-    "pinned_comment": "Have you ever noticed this at checkout? Yes or No 👇"
+    "description": "Why manufacturers bolt solid concrete inside front-load washing machines. #howitworks #engineering #shorts",
+    "tags": "how it works, engineering, hidden blueprint, washing machine, counterweight, shorts",
+    "pinned_comment": "Did you know this before moving day? Yes or No 👇"
   }
 ]

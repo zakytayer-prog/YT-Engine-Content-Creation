@@ -1,0 +1,38 @@
+{
+  "channel_name": "Mind Shadows",
+  "handle": "@Mindshadowse",
+  "brand_watermark_text": "M I N D   S H A D O W S",
+  "logo_watermark_png": null,
+  "text_direction": "ltr",
+  "font_bold": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+  "music_track": "assets/between_two_shadows.mp4",
+  "atempo": 1.03,
+  "beat_pause_s": 0.22,
+  "vo_boost": true,
+  "zero_spoken_cta": true,
+  "auto_hashtag_title": true,
+  "default_lead_hashtag": "#psychology",
+  "lead_hashtag_rules": [
+    ["#manipulation", ["manipulat", "gaslight", "guilt", "trap", "control", "blame", "silent"]],
+    ["#relationships", ["partner", "marriage", "family", "friend", "mother", "trust", "secret"]],
+    ["#boundaries", ["boundary", "respect", "no", "walk away", "excuse"]],
+    ["#darkpsychology", ["shadow", "mask", "mirror", "fake", "jealous"]]
+  ],
+  "host_rotation": [
+    "Host_01",
+    "Host_02",
+    "Host_03",
+    "Host_04",
+    "Host_05",
+    "Host_06_MindShadows_GlassesCloseUp.mp4",
+    "Host_07_MindShadows_MirrorScarfTurn.mp4"
+  ],
+  "audience": "Not made for kids",
+  "cadence": "1/day",
+  "motion_fx": {
+    "rain": true,
+    "bokeh": true,
+    "handheld_shake": true
+  }
+}
