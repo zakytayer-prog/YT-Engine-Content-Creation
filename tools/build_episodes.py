@@ -121,6 +121,10 @@ def local_checks(eps: list[dict]) -> list[str]:
             errs.append(f"{i}: beat 4 must end on a question")
         if re.search(r"(١٠|10)\s*(أيام|ايام|يوم|DAY)", " ".join(ep["beats"]) + ep["title"]):
             errs.append(f"{i}: mentions the 10-day count")
+        # no invented statistics ("95% of men..."): a percentage of people is a factual claim the course does not source
+        pub = " ".join(ep["beats"]) + " " + ep["title"] + " " + ep["description"] + " " + ep["thumbnail_text"]
+        if re.search(r"[0-9٠-٩]+\s*[٪%]\s*(من|of)", pub):
+            errs.append(f"{i}: unsourced percentage claim")
         if len(ep["labels"]) != 4 or any(l != l.upper() for l in ep["labels"]):
             errs.append(f"{i}: labels must be 4 uppercase English")
     for key in ("title", "stamp", "thumbnail_text", "subject_setup"):

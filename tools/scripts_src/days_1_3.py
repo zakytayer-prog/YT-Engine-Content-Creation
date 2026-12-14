@@ -1,7 +1,7 @@
 # Gazibeya shorts 1-30 (course days 1-3). Source of truth for episodes/gzb_001..030.json.
 # Each entry: n, title, thumbnail_text, archetype, stamp, labels[4], subject_setup, focal_tension, beats[4], pinned_comment
 SHORTS = [
- dict(n=1, title="ليه بتتوتر لما بنت حلوة تدخل المكان؟", tn="الطابور", arch="contrast_split", stamp="THE QUEUE",
+ dict(n=1, desc="معظم الرجالة بيقضوا حياتهم يحاولوا يثبتوا إنهم يستاهلوا. المشكلة مش فيها، المشكلة إنك دخلت الطابور من غير ما تختار.",  title="ليه بتتوتر لما بنت حلوة تدخل المكان؟", tn="الطابور", arch="contrast_split", stamp="THE QUEUE",
   labels=["INPUT", "PROGRAMMING", "REACTION", "REWRITE"],
   setup="A man standing inside a long queue of identical men on a dark street at night, all facing the same lit doorway",
   tension="His face is the only one turned a few degrees away from the doorway, eyes down",
