@@ -140,7 +140,7 @@ The engine has no batch robustness: a raise anywhere kills the run. The layer ad
 ## 7. Definition of done for one short
 
 1. `preflight` passes on its episode JSON.
-2. mp4 exists, `ffprobe` reports 1080x1920, 30fps, duration 8.0-19.0s.
+2. mp4 exists, `ffprobe` reports 1080x1920, 30fps, duration 8.0-19.1s (owner raised the cap from 19.0 on 2026-12-14; read it from `max_duration_s` in the channel config).
 3. Integrated loudness measured at -14 LUFS ±1, true peak at or under -1.5 dB.
 4. `.srt` exists and is not empty; every caption clause is Arabic and fits the frame.
 5. `_tn.png` exists at 1080x1920.

@@ -26,8 +26,8 @@
     "beats_say": [
       "إنت واقف في طابور ما اخترتوش.",
       "الرجالة بيحاولوا يِس بِتوا إنُّهم يستاهْلوا بنت جميلة. بس فيه مشكلة!",
-      "هي إنك دخلت الطابور زي الباقيين. و المفاجأة إن البنت الجميلة… مِش بتختار مِن الطابور اصلاً",
-      "لما تُخرُج منه، البنات الحلوة هما إللي ها يِيجُوا لِ حد عندك. و السؤال… إزاي تُخرُج مِن الطابور؟"
+      "هي إنك دخلت الطابور زي الباقيين. و المفاجأة إن البنت الجميلة مِش بتختار مِن الطابور اصلاً",
+      "لما تُخرُج منه، البنات الحلوة هما إللي ها يِيجُوا لِ حد عندك. و السؤال إزاي تُخرُج مِن الطابور؟"
     ],
     "beat_wavs": [
       "assets/gzb_001/beat_1.wav",
@@ -74,9 +74,9 @@
     ],
     "beats_say": [
       "خمس أسئلة هتعرف منها إيه اللي بي عطَّلَك.",
-      "بس لازم تِجاوب بصراحة .. أَوِّل سؤال بسيط جداً.",
-      "لو بِنت دخلت مكان إنتَ فيه، جميلة و لابسة Stomach و حاطَّه piercing … بِت حِس بِ إيه؟",
-      "لو بِت حِس إنك سُو غَيَّر ؟ او مكسوف؟ و بِت كِش ف نفسك ده معناه إن فيه مشكلة… عايز تِعرَف الحل؟"
+      "بس لازم تِجاوب بصراحة أَوِّل سؤال بسيط جداً.",
+      "لو بِنت دخلت مكان إنتَ فيه، جميلة و لابسة Stomach و حاطَّه piercing بِت حِس بِ إيه؟",
+      "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة عايز تِعرَف الحل؟"
     ],
     "beat_wavs": [
       "assets/gzb_002/beat_1.wav",
@@ -188,7 +188,7 @@
       "assets/gzb_004/scene_03.jpg",
       "assets/gzb_004/scene_04.jpg"
     ],
-    "music_offset": 0.1,
+    "music_offset": 0.2,
     "description": "إنت مش شخصيتك. إنت برامج اتحطت جواك وانت صغير، وعايش تدافع عنها كأنها إنت. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "الحاجة اللي بتدافع عنها دي: إنت اخترتها، ولا اتحطت فيك؟ 👇",
@@ -237,7 +237,7 @@
       "assets/gzb_005/scene_03.jpg",
       "assets/gzb_005/scene_04.jpg"
     ],
-    "music_offset": 13.8,
+    "music_offset": 13.9,
     "description": "الكوكب مش بيتأثر بالنجوم اللي حواليه. ثقله هو اللي بيخلي كل حاجة تلف حواليه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "إنت الكوكب، ولا الحجر اللي بيلف حوالين غيره؟ 👇",
@@ -286,7 +286,7 @@
       "assets/gzb_006/scene_03.jpg",
       "assets/gzb_006/scene_04.jpg"
     ],
-    "music_offset": 27.5,
+    "music_offset": 27.6,
     "description": "دقيقتين من غير موبايل ولا مزيكا. هتقعد تسمع اللي دماغك بتقوله، وهتكتبه. اللي هتسمعه هو اللي بيمشيك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "جربت الدقيقتين، ولا لسه؟ قولي أول جملة سمعتها 👇",
@@ -335,7 +335,7 @@
       "assets/gzb_007/scene_03.jpg",
       "assets/gzb_007/scene_04.jpg"
     ],
-    "music_offset": 0.2,
+    "music_offset": 0.4,
     "description": "دقيقتين في أي مكان ونظرك قدام. هتحس بالضيق، والضيق ده هو اللي بيتحكم فيك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "كملت الدقيقتين، ولا إيدك راحت على الموبايل؟ 👇",
@@ -384,7 +384,7 @@
       "assets/gzb_008/scene_03.jpg",
       "assets/gzb_008/scene_04.jpg"
     ],
-    "music_offset": 13.9,
+    "music_offset": 14.1,
     "description": "اللي بيكبت الخوف بيكبره، واللي بيراقبه بيهدى. الفرق ده هو أول يوم في الأكاديمية. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "لما بتخاف: بتكتم، ولا بتتفرج؟ 👇",
@@ -433,7 +433,7 @@
       "assets/gzb_009/scene_03.jpg",
       "assets/gzb_009/scene_04.jpg"
     ],
-    "music_offset": 27.6,
+    "music_offset": 27.8,
     "description": "سؤال واحد بيخلي أي بنت تتكلم عشر دقايق: قوليلي حاجة فيكي محدش بياخد باله منها. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "هتجرب السؤال ده الأسبوع ده، ولا لأ؟ 👇",
@@ -482,7 +482,7 @@
       "assets/gzb_010/scene_03.jpg",
       "assets/gzb_010/scene_04.jpg"
     ],
-    "music_offset": 0.3,
+    "music_offset": 0.6,
     "description": "قبل ما تفتح بقك بكلمة، هي قرأت جسمك. واقف إزاي، مرتاح ولا مشدود، محتاج ولا مش محتاج. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
     "pinned_comment": "جسمك دلوقتي: مرتاح، ولا مشدود؟ 👇",
@@ -531,7 +531,7 @@
       "assets/gzb_011/scene_03.jpg",
       "assets/gzb_011/scene_04.jpg"
     ],
-    "music_offset": 14.0,
+    "music_offset": 14.3,
     "description": "في سؤال بيتسأل جواك في كل موقف من غير ما تاخد بالك: هل أنا مرضي عني؟ وإنت بترد عليه طول الوقت. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "النهارده: رديت على سؤال «أنا مرضي عني؟» ولا لأ؟ 👇",
@@ -580,7 +580,7 @@
       "assets/gzb_012/scene_03.jpg",
       "assets/gzb_012/scene_04.jpg"
     ],
-    "music_offset": 27.7,
+    "music_offset": 28.0,
     "description": "أول ما تدخل أي مكان، ماكينة بتشتغل جواك في نص ثانية وبتقولك ترتيبك فيه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "آخر مرة خرجت: الماكينة اشتغلت، ولا لأ؟ 👇",
@@ -629,7 +629,7 @@
       "assets/gzb_013/scene_03.jpg",
       "assets/gzb_013/scene_04.jpg"
     ],
-    "music_offset": 0.4,
+    "music_offset": 0.8,
     "description": "قبل ما تقرب من أي حد، دماغك بتعرض فيلم كامل إنك اتهزأت. الفيلم ده مش حقيقي. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "آخر مرة اتراجعت: بسبب حاجة حصلت، ولا بسبب الفيلم؟ 👇",
@@ -678,7 +678,7 @@
       "assets/gzb_014/scene_03.jpg",
       "assets/gzb_014/scene_04.jpg"
     ],
-    "music_offset": 14.1,
+    "music_offset": 14.5,
     "description": "فاكر آخر مرة انكمشت فيها؟ مش محتاج تحلل. سؤال واحد: أنهي برنامج كان شغال؟ #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "آخر مرة انكمشت فيها: أنهي برنامج كان شغال؟ 👇",
@@ -727,7 +727,7 @@
       "assets/gzb_015/scene_03.jpg",
       "assets/gzb_015/scene_04.jpg"
     ],
-    "music_offset": 27.8,
+    "music_offset": 28.2,
     "description": "السؤال مش إذا كانت البرامج دي موجودة فيك. السؤال: امتى آخر مرة اشتغلت فيك؟ #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "تقدر تقول امتى آخر مرة البرنامج اشتغل فيك، ولا لأ؟ 👇",
@@ -776,7 +776,7 @@
       "assets/gzb_016/scene_03.jpg",
       "assets/gzb_016/scene_04.jpg"
     ],
-    "music_offset": 0.5,
+    "music_offset": 1.0,
     "description": "بدل ما تسألها بتحبي السفر، قولها: إنتي شكلك من النوع اللي بيسافر ومش بيروح الأماكن السياحية. لو غلط، هي هتصححلك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "هتفضل تسأل أسئلة الإنترفيو، ولا هتجرب الافتراض؟ 👇",
@@ -825,7 +825,7 @@
       "assets/gzb_017/scene_03.jpg",
       "assets/gzb_017/scene_04.jpg"
     ],
-    "music_offset": 14.2,
+    "music_offset": 14.7,
     "description": "الدماغ بتطلع هرمون المكافأة وقت الانتظار، مش وقت الحدث. عشان كده اللي بيسيبها مستنية أقوى من اللي بيبعت عشر رسايل. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "إنت بتبعت عشر رسايل، ولا بتسيب مساحة؟ 👇",
@@ -874,7 +874,7 @@
       "assets/gzb_018/scene_03.jpg",
       "assets/gzb_018/scene_04.jpg"
     ],
-    "music_offset": 27.9,
+    "music_offset": 28.4,
     "description": "أحلى وقت تقوم فيه من القعدة هو وهي لسه مبسوطة. اللي بيمشي في النص بيسيب سؤال. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "آخر قعدة: قمت وهي مبسوطة، ولا لحد ما الكلام خلص؟ 👇",
@@ -923,7 +923,7 @@
       "assets/gzb_019/scene_03.jpg",
       "assets/gzb_019/scene_04.jpg"
     ],
-    "music_offset": 0.6,
+    "music_offset": 1.2,
     "description": "تلات أسئلة بتخليها تتكلم عن نفسها من غير مجاملة واحدة. أولهم: إيه أكتر حاجة بتعمليها وبتشوفي إنك مش بتاخدي عليها الاهتمام اللي تستاهليه؟ #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "عايز السؤال التاني والتالت؟ اكتب «أيوه» 👇",
@@ -972,7 +972,7 @@
       "assets/gzb_020/scene_03.jpg",
       "assets/gzb_020/scene_04.jpg"
     ],
-    "music_offset": 14.3,
+    "music_offset": 14.9,
     "description": "طلب الرضا، ماكينة المقارنة، سينما الفشل. تلات برامج بتشتغل مع بعض، ومسؤولين إنك تحس إنك مش كفاية. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
     "pinned_comment": "أعلى برنامج صوتاً عندك: طلب الرضا، ولا المقارنة، ولا سينما الفشل؟ 👇",
@@ -1021,7 +1021,7 @@
       "assets/gzb_021/scene_03.jpg",
       "assets/gzb_021/scene_04.jpg"
     ],
-    "music_offset": 28.0,
+    "music_offset": 28.6,
     "description": "أول مرة في حياتك حاولت تفهم يعني إيه راجل، كان قدامك شخص واحد. اللي عمله واللي ما عملوش اتسجل فيك كتعريف. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "تعريفك للرجولة: اخترته، ولا ورثته؟ 👇",
@@ -1070,7 +1070,7 @@
       "assets/gzb_022/scene_03.jpg",
       "assets/gzb_022/scene_04.jpg"
     ],
-    "music_offset": 0.7,
+    "music_offset": 1.4,
     "description": "بتشتغل إيه، امتى هتتجوز، بتاخد كام. تلات أسئلة بيقيسوك بيها، وإنت بقت بتقيس نفسك بيهم. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "المسطرة اللي بتقيس بيها نفسك: بتاعتك، ولا بتاعتهم؟ 👇",
@@ -1119,7 +1119,7 @@
       "assets/gzb_023/scene_03.jpg",
       "assets/gzb_023/scene_04.jpg"
     ],
-    "music_offset": 14.4,
+    "music_offset": 15.1,
     "description": "كل الأفلام علمتك إن اللي بيجري ورا البنت هو اللي بيكسبها. الواقع بيقول العكس، والنتيجة إن أحسن رجالة بيلاقوا نفسهم صحاب. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "إنت لسه بتجري ورا، ولا وقفت؟ 👇",
@@ -1168,7 +1168,7 @@
       "assets/gzb_024/scene_03.jpg",
       "assets/gzb_024/scene_04.jpg"
     ],
-    "music_offset": 28.1,
+    "music_offset": 28.8,
     "description": "مرة واحدة اتكلمت واتضحك عليك، ودماغك خزنتها دليل. دليل على إيه بالظبط؟ إنك كنت صغير وانت بتجرب. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "الذكرى دي: دليل عليك، ولا على إنك كنت صغير؟ 👇",
@@ -1217,7 +1217,7 @@
       "assets/gzb_025/scene_03.jpg",
       "assets/gzb_025/scene_04.jpg"
     ],
-    "music_offset": 0.8,
+    "music_offset": 1.6,
     "description": "لو الطفل اللي عنده عشر سنين، اللي اتربى في نفس البيت، جالك دلوقتي — هتلومه على حاجة؟ #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "لو الطفل ده جالك: هتلومه، ولا هتطبطب عليه؟ 👇",
@@ -1266,7 +1266,7 @@
       "assets/gzb_026/scene_03.jpg",
       "assets/gzb_026/scene_04.jpg"
     ],
-    "music_offset": 14.5,
+    "music_offset": 15.3,
     "description": "تلات أنفاس قبل أي موقف. عشرين ثانية بتفصل البرنامج عن قرارك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "المرة الجاية: هتاخد التلات أنفاس، ولا هتدخل على طول؟ 👇",
@@ -1315,7 +1315,7 @@
       "assets/gzb_027/scene_03.jpg",
       "assets/gzb_027/scene_04.jpg"
     ],
-    "music_offset": 28.2,
+    "music_offset": 29.0,
     "description": "إنتي جميلة… خسارة إنك مش التايب بتاعي. جملة واحدة بتدي وتاخد في نفس الوقت. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "الجملة دي: هتقولها بهزار، ولا هتتكسف؟ 👇",
@@ -1364,7 +1364,7 @@
       "assets/gzb_028/scene_03.jpg",
       "assets/gzb_028/scene_04.jpg"
     ],
-    "music_offset": 0.9,
+    "music_offset": 1.8,
     "description": "بين راجل كامل مش بيغلط، وراجل عنده عيوب عارفها ومش خايف منها، هي بتختار التاني. في كل مرة. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "عيوبك: بتخبيها، ولا عارفها ومرتاح؟ 👇",
@@ -1413,7 +1413,7 @@
       "assets/gzb_029/scene_03.jpg",
       "assets/gzb_029/scene_04.jpg"
     ],
-    "music_offset": 14.6,
+    "music_offset": 15.5,
     "description": "إيه أصعب حاجة اتعلمتيها في حياتك من غير ما حد علمهالك؟ سؤال بيوصل لحتة محدش وصلها. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "لو سألت السؤال ده: هتسكت وتسمع، ولا هتقاطع؟ 👇",
@@ -1462,7 +1462,7 @@
       "assets/gzb_030/scene_03.jpg",
       "assets/gzb_030/scene_04.jpg"
     ],
-    "music_offset": 28.3,
+    "music_offset": 29.2,
     "description": "كتبت رسالة لنفسي الصغير امبارح. النهارده هسألها نفس السؤال، وهشوف وشها بيتغير إزاي. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
     "pinned_comment": "كتبت رسالة لنفسك الصغير، ولا لسه؟ 👇",
@@ -1511,7 +1511,7 @@
       "assets/gzb_031/scene_03.jpg",
       "assets/gzb_031/scene_04.jpg"
     ],
-    "music_offset": 1.0,
+    "music_offset": 2.0,
     "description": "نقطة قد الحمصاية في وسط صدرك. ٦٠ ثانية تركيز عليها، وهتحس بحاجة عمرك ما حسيتها. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "الستين ثانية دول: حسيت بحاجة، ولا لأ؟ 👇",
@@ -1560,7 +1560,7 @@
       "assets/gzb_032/scene_03.jpg",
       "assets/gzb_032/scene_04.jpg"
     ],
-    "music_offset": 14.7,
+    "music_offset": 15.7,
     "description": "مش محتاج تبقى أحسن. إنت كامل أصلاً ومحتاج تفتكر. الفرق بين الجملتين هو الفرق بين حياة وحياة. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "الجملة اللي عايش بيها: «محتاج أبقى أحسن» ولا «أنا كامل»؟ 👇",
@@ -1609,7 +1609,7 @@
       "assets/gzb_033/scene_03.jpg",
       "assets/gzb_033/scene_04.jpg"
     ],
-    "music_offset": 28.4,
+    "music_offset": 29.4,
     "description": "لحد ما قيمتك تبقى في إيدك، كل رأي من برة هيحدد يومك. الموافقة بونس، مش الأصل. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "قيمتك النهارده: في إيدك، ولا في إيد غيرك؟ 👇",
@@ -1658,7 +1658,7 @@
       "assets/gzb_034/scene_03.jpg",
       "assets/gzb_034/scene_04.jpg"
     ],
-    "music_offset": 1.1,
+    "music_offset": 2.2,
     "description": "دقيقة واحدة قبل أي موقف اجتماعي. مش هتعمل حاجة، هتقعد وتتنفس. وبعدين ادخل وشوف الفرق. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "المرة الجاية: هتاخد الدقيقة، ولا هتدخل على طول؟ 👇",
@@ -1707,7 +1707,7 @@
       "assets/gzb_035/scene_03.jpg",
       "assets/gzb_035/scene_04.jpg"
     ],
-    "music_offset": 14.8,
+    "music_offset": 15.9,
     "description": "كتفين لورا، نظر قدام، خطوة عادية. تلات حاجات بتقول للغرفة كلها إنك هنا من غير ما تتكلم. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "كتفك دلوقتي: لورا، ولا لقدام؟ 👇",
@@ -1756,7 +1756,7 @@
       "assets/gzb_036/scene_03.jpg",
       "assets/gzb_036/scene_04.jpg"
     ],
-    "music_offset": 28.5,
+    "music_offset": 29.6,
     "description": "قعدت مع بنت جامعة في كافيه، وقمت مشيت من غير ما آخد رقمها. اللي حسيته في اللحظة دي مش هقدر أوصفه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "لو مكاني: كنت هتاخد الرقم، ولا هتمشي؟ 👇",
@@ -1805,7 +1805,7 @@
       "assets/gzb_037/scene_03.jpg",
       "assets/gzb_037/scene_04.jpg"
     ],
-    "music_offset": 1.2,
+    "music_offset": 2.4,
     "description": "بص على أي اتنين قاعدين في كافيه. اللي مايل بجسمه ناحية التاني هو اللي ماسك أقل من نص الإطار. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "آخر قعدة: كنت مايل لقدام، ولا مسنود لورا؟ 👇",
@@ -1854,7 +1854,7 @@
       "assets/gzb_038/scene_03.jpg",
       "assets/gzb_038/scene_04.jpg"
     ],
-    "music_offset": 14.9,
+    "music_offset": 16.1,
     "description": "في حاجة فيكي عمرك ما قلتيها لحد، ونفسك حد يلاحظها من غير ما تقوليها. السؤال ده بيفتح الباب. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "هتسأل السؤال وتستنى، ولا هتخمن بدالها؟ 👇",
@@ -1903,7 +1903,7 @@
       "assets/gzb_039/scene_03.jpg",
       "assets/gzb_039/scene_04.jpg"
     ],
-    "music_offset": 28.6,
+    "music_offset": 29.8,
     "description": "امتى آخر مرة حسيتي إنك مبسوطة بجد؟ سؤال جريء لأن معظم الناس مش هيعرفوا يجاوبوا. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "إنت نفسك: تعرف امتى آخر مرة كنت مبسوط بجد، ولا لأ؟ 👇",
@@ -1952,7 +1952,7 @@
       "assets/gzb_040/scene_03.jpg",
       "assets/gzb_040/scene_04.jpg"
     ],
-    "music_offset": 1.3,
+    "music_offset": 2.6,
     "description": "اللي بيجيلها على طبق بتاخده عادي. اللي بتتعب عشانه بتفكر فيه. ده مش لعب، ده التركيب. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
     "pinned_comment": "إنت بتدي كل حاجة على طبق، ولا بتسيب مساحة؟ 👇",
@@ -2001,7 +2001,7 @@
       "assets/gzb_041/scene_03.jpg",
       "assets/gzb_041/scene_04.jpg"
     ],
-    "music_offset": 15.0,
+    "music_offset": 16.3,
     "description": "العمارة اللي بتقف في الزلزال مش بتقف بحيطانها. بتقف بحاجة تحت الأرض محدش شايفها. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "بتشتغل على الحيطان، ولا على الأساس؟ 👇",
@@ -2050,7 +2050,7 @@
       "assets/gzb_042/scene_03.jpg",
       "assets/gzb_042/scene_04.jpg"
     ],
-    "music_offset": 28.7,
+    "music_offset": 30.0,
     "description": "مديري في الصيدلية اتهمني قدام الكاشير إني هسرق. وقفت دقيقة كاملة ساكت، بعيني في عينه. تاني يوم جه اعتذر. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "لو اتهموك كده: هتدافع، ولا هتسكت؟ 👇",
@@ -2099,7 +2099,7 @@
       "assets/gzb_043/scene_03.jpg",
       "assets/gzb_043/scene_04.jpg"
     ],
-    "music_offset": 1.4,
+    "music_offset": 2.8,
     "description": "الإيجو مش بيتكسر بالرد، بيتكسر بالسكوت. لما متديش رد، اللي قدامك بيلاقي نفسه واقف قدام مرايا. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "آخر مرة حد استفزك: رديت، ولا سكت؟ 👇",
@@ -2148,7 +2148,7 @@
       "assets/gzb_044/scene_03.jpg",
       "assets/gzb_044/scene_04.jpg"
     ],
-    "music_offset": 15.1,
+    "music_offset": 16.5,
     "description": "السكوت مش سلاح هجوم، ده سلاح حضور. بيقول: أنا مش محتاج أثبت حاجة. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "سكوتك عادة: حضور، ولا هروب؟ 👇",
@@ -2197,7 +2197,7 @@
       "assets/gzb_045/scene_03.jpg",
       "assets/gzb_045/scene_04.jpg"
     ],
-    "music_offset": 28.8,
+    "music_offset": 30.2,
     "description": "نفس واحد، النقطة في وسط صدرك، ثانية واحدة — وانت لسه في وسط الكلام. الحركة دي بترجعك لأرضيتك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "هتجرب نقطة الرجوع النهارده، ولا هتنساها؟ 👇",
@@ -2246,7 +2246,7 @@
       "assets/gzb_046/scene_03.jpg",
       "assets/gzb_046/scene_04.jpg"
     ],
-    "music_offset": 1.5,
+    "music_offset": 3.0,
     "description": "مش مهم إنك تتهز. الدنيا هتتهز. المهم ترجع لأرضيتك في كام ثانية. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "آخر مرة اتهزيت: رجعت في ثواني، ولا في أيام؟ 👇",
@@ -2295,7 +2295,7 @@
       "assets/gzb_047/scene_03.jpg",
       "assets/gzb_047/scene_04.jpg"
     ],
-    "music_offset": 15.2,
+    "music_offset": 16.7,
     "description": "أنا هكملها بكره، دلوقتي مش وقتها. القصة الناقصة أقوى من القصة الكاملة. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "إنت بتحكي القصة للآخر، ولا بتعرف تقف في النص؟ 👇",
@@ -2344,7 +2344,7 @@
       "assets/gzb_048/scene_03.jpg",
       "assets/gzb_048/scene_04.jpg"
     ],
-    "music_offset": 28.9,
+    "music_offset": 30.4,
     "description": "لو مفيش قوانين، إيه أول حاجة هتعمليها؟ السؤال ده بيشيل كل الأقنعة مرة واحدة. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "هتصدق أول إجابة، ولا اللي بعدها؟ 👇",
@@ -2393,7 +2393,7 @@
       "assets/gzb_049/scene_03.jpg",
       "assets/gzb_049/scene_04.jpg"
     ],
-    "music_offset": 1.6,
+    "music_offset": 3.2,
     "description": "الأغنية دي هتفضل تفكرك بيا. مش كلام رومانسي، ده التلوين العاطفي بيشتغل في دماغها من غير ما تعرف. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "عندك أغنية بتفكرك بحد معين، ولا لأ؟ 👇",
@@ -2442,7 +2442,7 @@
       "assets/gzb_050/scene_03.jpg",
       "assets/gzb_050/scene_04.jpg"
     ],
-    "music_offset": 15.3,
+    "music_offset": 16.9,
     "description": "اللي حاضر ومكتمل بينسى، واللي حاضر وناقص بيتحفظ. القاعدة دي كل تقنيات الجاذبية مبنية عليها. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
     "pinned_comment": "قعداتك: بتخلص كاملة، ولا بتسيب حاجة ناقصة؟ 👇",
@@ -2491,7 +2491,7 @@
       "assets/gzb_051/scene_03.jpg",
       "assets/gzb_051/scene_04.jpg"
     ],
-    "music_offset": 29.0,
+    "music_offset": 30.6,
     "description": "طلب الرضا مش فكرة، ده حالة جسمية بتحصل قبل ما تفكر. في صدرك، في بطنك، في حلقك، أو حواجبك وهي بتطلع. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "طلب الرضا عندك بيبان فين: صدرك، بطنك، حلقك، ولا حواجبك؟ 👇",
@@ -2540,7 +2540,7 @@
       "assets/gzb_052/scene_03.jpg",
       "assets/gzb_052/scene_04.jpg"
     ],
-    "music_offset": 1.7,
+    "music_offset": 3.4,
     "description": "غيّرت رأيك في نقاش؟ لو غيّرته عشان وش حد اتغير مش عشان حجة، ده مش إنت. ده البرنامج. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "آخر مرة غيرت رأيك: عشان حجة، ولا عشان وش؟ 👇",
@@ -2589,7 +2589,7 @@
       "assets/gzb_053/scene_03.jpg",
       "assets/gzb_053/scene_04.jpg"
     ],
-    "music_offset": 15.4,
+    "music_offset": 17.1,
     "description": "أول ما الصمت يطول، بتلاقي نفسك بتتكلم عن أي حاجة. الصمت مش المشكلة، الخوف منه هو المشكلة. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "لما الصمت يطول: بتسيبه، ولا بتملاه؟ 👇",
@@ -2638,7 +2638,7 @@
       "assets/gzb_054/scene_03.jpg",
       "assets/gzb_054/scene_04.jpg"
     ],
-    "music_offset": 29.1,
+    "music_offset": 30.8,
     "description": "كل مرة حد بيبصلك بتبتسم أوتوماتيك. مش لأنك مبسوط، لأن جسمك اختار الأمان. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "ابتسامتك النهارده: كانت بتاعتك، ولا أوتوماتيك؟ 👇",
@@ -2687,7 +2687,7 @@
       "assets/gzb_055/scene_03.jpg",
       "assets/gzb_055/scene_04.jpg"
     ],
-    "music_offset": 1.8,
+    "music_offset": 3.6,
     "description": "النهارده مش هتحارب البرنامج. هتصطاده تلات مرات، وتحط إيدك على المكان اللي حسيت بيه في جسمك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "النهارده: هتصطاد البرنامج، ولا هو اللي هيصطادك؟ 👇",
@@ -2736,7 +2736,7 @@
       "assets/gzb_056/scene_03.jpg",
       "assets/gzb_056/scene_04.jpg"
     ],
-    "music_offset": 15.5,
+    "music_offset": 17.3,
     "description": "في حشرات بتعيش في الضلمة، أول ما تشغل النور بتختفي. طلب الرضا كده بالظبط. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "مع طلب الرضا: بتحاربه، ولا بتشغل النور؟ 👇",
@@ -2785,7 +2785,7 @@
       "assets/gzb_057/scene_03.jpg",
       "assets/gzb_057/scene_04.jpg"
     ],
-    "music_offset": 29.2,
+    "music_offset": 31.0,
     "description": "واحدة طلبت مني والعة. قلتلها إنتي إزاي ماشية من غير والعة؟ وبعدها ضحكت واديتها. اللي حصل بعدها هو الفرق كله. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "لو مكاني: كنت هتولعلها وتسكت، ولا هتكسر النمط؟ 👇",
@@ -2834,7 +2834,7 @@
       "assets/gzb_058/scene_03.jpg",
       "assets/gzb_058/scene_04.jpg"
     ],
-    "music_offset": 1.9,
+    "music_offset": 3.8,
     "description": "قالتلي بقرا كتير. سألتها: آخر كتاب قريتيه إيه، فاهماه وال بس قريتيه؟ الاهتمام اللي بيتشرط بيتحترم. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "لما بتتكلم: بتسأل بجد، ولا بتهز راسك؟ 👇",
@@ -2883,7 +2883,7 @@
       "assets/gzb_059/scene_03.jpg",
       "assets/gzb_059/scene_04.jpg"
     ],
-    "music_offset": 15.6,
+    "music_offset": 17.5,
     "description": "بتتأخر في الرد عشان تشوف هتزن ولا لأ. مش بتلعب، برنامجها بيختبر ثباتك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "آخر مرة اتأخرت في الرد: زنيت، ولا كملت يومك؟ 👇",
@@ -2932,7 +2932,7 @@
       "assets/gzb_060/scene_03.jpg",
       "assets/gzb_060/scene_04.jpg"
     ],
-    "music_offset": 29.3,
+    "music_offset": 31.2,
     "description": "الأمان عند البنت مش حماية جسدية. الأمان إن الراجل ده عارف مين هو ومش هيتغير عشانها. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
     "pinned_comment": "إنت بتتغير على حسب اللي قدامك، ولا ثابت؟ 👇",
@@ -2981,7 +2981,7 @@
       "assets/gzb_061/scene_03.jpg",
       "assets/gzb_061/scene_04.jpg"
     ],
-    "music_offset": 2.0,
+    "music_offset": 4.0,
     "description": "كل برنامج نفسي بيشتغل في حلقة: محفز، رد فعل في جسمك، سلوك. وإنت متحكم في نقطة واحدة بس. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "إنت بتحارب المحفز ورد الفعل، ولا بتشتغل على السلوك؟ 👇",
@@ -3030,7 +3030,7 @@
       "assets/gzb_062/scene_03.jpg",
       "assets/gzb_062/scene_04.jpg"
     ],
-    "music_offset": 15.7,
+    "music_offset": 17.7,
     "description": "بين اللي بيحصل في جسمك واللي بتعمله في ميكروثانية. لو كبّرتها لثانية واحدة، بتبقى حر. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "المسافة عندك: ميكروثانية، ولا ثانية؟ 👇",
@@ -3079,7 +3079,7 @@
       "assets/gzb_063/scene_03.jpg",
       "assets/gzb_063/scene_04.jpg"
     ],
-    "music_offset": 29.4,
+    "music_offset": 31.4,
     "description": "بين المحفز والاستجابة فيه مساحة، وفي المساحة دي حريتك. الجملة دي مكتوبة من معسكر اعتقال، مش من كتاب تطوير ذات. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "كنت تعرف إن الجملة دي اتكتبت من معسكر اعتقال، ولا لأ؟ 👇",
@@ -3128,7 +3128,7 @@
       "assets/gzb_064/scene_03.jpg",
       "assets/gzb_064/scene_04.jpg"
     ],
-    "music_offset": 2.1,
+    "music_offset": 4.2,
     "description": "تحس، تتنفس، تختار. تلات خطوات بتاخد ثانيتين وبيفصلوك عن أي رد فعل أوتوماتيك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "تحس، تتنفس، تختار: هتجربها بكره، ولا لأ؟ 👇",
@@ -3177,7 +3177,7 @@
       "assets/gzb_065/scene_03.jpg",
       "assets/gzb_065/scene_04.jpg"
     ],
-    "music_offset": 15.8,
+    "music_offset": 17.9,
     "description": "مش مطلوب منك تختار الصح، مطلوب إنك تختار. حتى لو اخترت نفس الأوتوماتيك بس بوعي، ده انتصار. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "النهارده: إنت اخترت، ولا البرنامج اختار بدالك؟ 👇",
@@ -3226,7 +3226,7 @@
       "assets/gzb_066/scene_03.jpg",
       "assets/gzb_066/scene_04.jpg"
     ],
-    "music_offset": 29.5,
+    "music_offset": 31.6,
     "description": "في أول أسبوع هتفشل أكتر ما هتنجح. ١٠٠٪. وده مش هزيمة، ده أول مرة بتشوف. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "لما تفشل أول أسبوع: هتبطل، ولا هتكمل؟ 👇",
@@ -3275,7 +3275,7 @@
       "assets/gzb_067/scene_03.jpg",
       "assets/gzb_067/scene_04.jpg"
     ],
-    "music_offset": 2.2,
+    "music_offset": 4.4,
     "description": "أول شغل ليا كان في شركة عقارات. المكان ده بقى أول جيم لجهازي العصبي وأنا مش واخد بالي. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "مكان شغلك: جيم بتتمرن فيه، ولا مكان بتهرب فيه؟ 👇",
@@ -3324,7 +3324,7 @@
       "assets/gzb_068/scene_03.jpg",
       "assets/gzb_068/scene_04.jpg"
     ],
-    "music_offset": 15.9,
+    "music_offset": 18.1,
     "description": "هي خلصت كلامها، وإنت بترد في نص ثانية. خد ثانية واحدة بس، وشوف اللي هيحصل. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "المرة الجاية: هتاخد ثانية، ولا هترد على طول؟ 👇",
@@ -3373,7 +3373,7 @@
       "assets/gzb_069/scene_03.jpg",
       "assets/gzb_069/scene_04.jpg"
     ],
-    "music_offset": 29.6,
+    "music_offset": 31.8,
     "description": "الرد السريع بيقول إنك مستني دورك تتكلم. الثانية الصامتة بتقول إنك سمعت. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "إنت بتسمع عشان تفهم، ولا عشان ترد؟ 👇",
@@ -3422,7 +3422,7 @@
       "assets/gzb_070/scene_03.jpg",
       "assets/gzb_070/scene_04.jpg"
     ],
-    "music_offset": 2.3,
+    "music_offset": 4.6,
     "description": "الكلام بيوصل معلومة، والصمت بيوصل حضور. واللي بيخاف من الصمت هو اللي بيتكلم على حسابه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
     "pinned_comment": "في القعدات: بتوصل معلومة، ولا حضور؟ 👇",
@@ -3471,7 +3471,7 @@
       "assets/gzb_071/scene_03.jpg",
       "assets/gzb_071/scene_04.jpg"
     ],
-    "music_offset": 16.0,
+    "music_offset": 18.3,
     "description": "آخر سلاح عند برامجك اسمه الفومو. بيقولك دي الفرصة الأخيرة، وبيخليك تتصرف زي راجل تايه في صحرا. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "آخر مرة حسيت إنها الفرصة الأخيرة: جريت، ولا هديت؟ 👇",
@@ -3520,7 +3520,7 @@
       "assets/gzb_072/scene_03.jpg",
       "assets/gzb_072/scene_04.jpg"
     ],
-    "music_offset": 29.7,
+    "music_offset": 32.0,
     "description": "دماغك ما اتطورتش من خمسين ألف سنة. لسه شغالة بقانون قبيلة صغيرة، وإنت عايش في القاهرة وسط ملايين. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "دماغك عايشة في القبيلة، ولا في القاهرة؟ 👇",
@@ -3569,7 +3569,7 @@
       "assets/gzb_073/scene_03.jpg",
       "assets/gzb_073/scene_04.jpg"
     ],
-    "music_offset": 2.4,
+    "music_offset": 4.8,
     "description": "الخسارة بتوجعك ضعف ما الكسب بيفرحك. عشان كده دماغك بتقولك متجربش. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "الميزان اللي في دماغك: بتسمعله، ولا عارف إنه مايل؟ 👇",
@@ -3618,7 +3618,7 @@
       "assets/gzb_074/scene_03.jpg",
       "assets/gzb_074/scene_04.jpg"
     ],
-    "music_offset": 16.1,
+    "music_offset": 18.5,
     "description": "شوكولاتة في سوبر ماركت جنبها ٩٩ نوع، ولا إزازة مية في الصحرا؟ نفس البنت، وإنت اللي بتقرر إنت مين فيهم. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "البنت اللي في بالك: شوكولاتة، ولا مية؟ 👇",
@@ -3667,7 +3667,7 @@
       "assets/gzb_075/scene_03.jpg",
       "assets/gzb_075/scene_04.jpg"
     ],
-    "music_offset": 29.8,
+    "music_offset": 32.2,
     "description": "كل اللي عملته عشان متخسرهاش هو نفسه اللي خلاك تخسرها. ده مش نحس، ده قانون. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "مع اللي في بالك: قابض إيدك، ولا فاتحها؟ 👇",
@@ -3716,7 +3716,7 @@
       "assets/gzb_076/scene_03.jpg",
       "assets/gzb_076/scene_04.jpg"
     ],
-    "music_offset": 2.5,
+    "music_offset": 5.0,
     "description": "عشر دقايق على كرسي، بأربع أسئلة عن البنت اللي عاجباك. مش هتكلم حد، وهتطلع عارف حاجة عن نفسك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "هتقعد العشر دقايق، ولا هتبعتلها رسالة بدلهم؟ 👇",
@@ -3765,7 +3765,7 @@
       "assets/gzb_077/scene_03.jpg",
       "assets/gzb_077/scene_04.jpg"
     ],
-    "music_offset": 16.2,
+    "music_offset": 18.7,
     "description": "الصفة اللي خلتك تفقد عقلك فيها، شوفتها قبل كده في كام بنت؟ الإجابة هتفاجئك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "الصفة اللي شداك: شفتها في بنت واحدة، ولا في كتير؟ 👇",
@@ -3814,7 +3814,7 @@
       "assets/gzb_078/scene_03.jpg",
       "assets/gzb_078/scene_04.jpg"
     ],
-    "music_offset": 29.9,
+    "music_offset": 32.4,
     "description": "نفس الراجل، نفس البنت، نفس الموقف. الفرق بين الندرة والوفرة مش في عدد اللي بتعرفهم، ده اختيار جواك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "النهارده: عايش بالندرة، ولا بالوفرة؟ 👇",
@@ -3863,7 +3863,7 @@
       "assets/gzb_079/scene_03.jpg",
       "assets/gzb_079/scene_04.jpg"
     ],
-    "music_offset": 2.6,
+    "music_offset": 5.2,
     "description": "خليني أشوف لو ممكن نتفق. جملة صغيرة بتحطك في مكان اللي بيقيّم، مش اللي بيقدم نفسه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "في القعدات: بتقيّم، ولا بتقدّم نفسك؟ 👇",
@@ -3912,7 +3912,7 @@
       "assets/gzb_080/scene_03.jpg",
       "assets/gzb_080/scene_04.jpg"
     ],
-    "music_offset": 16.3,
+    "music_offset": 18.9,
     "description": "في أول خمس ثواني هي بتقرا خمس حاجات: نَفَسك، جسمك، نظرتك، صوتك، وسرعة كلامك. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
     "pinned_comment": "أضعف إشارة عندك: نفسك، جسمك، نظرتك، صوتك، ولا سرعة كلامك؟ 👇",
@@ -3961,7 +3961,7 @@
       "assets/gzb_081/scene_03.jpg",
       "assets/gzb_081/scene_04.jpg"
     ],
-    "music_offset": 30.0,
+    "music_offset": 32.6,
     "description": "معظم الرجالة بيخسروا في أول ٣٠ ثانية. مش عشان الكلام، عشان اللي جسمهم بيقوله من غير كلام. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "جسمك في أول ٣٠ ثانية: مرتاح، ولا متوتر؟ 👇",
@@ -4010,7 +4010,7 @@
       "assets/gzb_082/scene_03.jpg",
       "assets/gzb_082/scene_04.jpg"
     ],
-    "music_offset": 2.7,
+    "music_offset": 5.4,
     "description": "تلات تفاعلات في اليوم، عشر ثواني كل واحد. مش عشان تعجبها، عشان تعوّد جهازك العصبي إنه يقرب من غير ما يتجمد. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "التلات تفاعلات: هتعملهم النهارده، ولا هتأجل؟ 👇",
@@ -4059,7 +4059,7 @@
       "assets/gzb_083/scene_03.jpg",
       "assets/gzb_083/scene_04.jpg"
     ],
-    "music_offset": 16.4,
+    "music_offset": 19.1,
     "description": "في المول، اسأل أحلى واحدة حواليك زارا فين، وامشي. الرد مش مهم، الفتح هو الهدف. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "هتجربها في المول الجمعة الجاية، ولا لأ؟ 👇",
@@ -4108,7 +4108,7 @@
       "assets/gzb_084/scene_03.jpg",
       "assets/gzb_084/scene_04.jpg"
     ],
-    "music_offset": 30.1,
+    "music_offset": 32.8,
     "description": "الجملة الذكية بتحطها في وضع الدفاع. الملاحظة البشرية العادية بتخليها تفتح. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "إنت بتحفظ جمل، ولا بتلاحظ اللي قدامك؟ 👇",
@@ -4157,7 +4157,7 @@
       "assets/gzb_085/scene_03.jpg",
       "assets/gzb_085/scene_04.jpg"
     ],
-    "music_offset": 2.8,
+    "music_offset": 5.6,
     "description": "قلت الجملة؟ اسكت. استنى ردها مهما طال. الصمت ده بيوريها إنك مرتاح. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "بعد ما تقول جملتك: بتستنى، ولا بتكمل كلام؟ 👇",
@@ -4206,7 +4206,7 @@
       "assets/gzb_086/scene_03.jpg",
       "assets/gzb_086/scene_04.jpg"
     ],
-    "music_offset": 16.5,
+    "music_offset": 19.3,
     "description": "لو مش متأكد إنها مهتمة، هي مش مهتمة. البنت المهتمة بتدي إشارات واضحة مش بتخليك تحلل. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "البنت اللي في بالك: إشاراتها واضحة، ولا لسه بتحلل؟ 👇",
@@ -4255,7 +4255,7 @@
       "assets/gzb_087/scene_03.jpg",
       "assets/gzb_087/scene_04.jpg"
     ],
-    "music_offset": 30.2,
+    "music_offset": 33.0,
     "description": "بدل ما تقولها إيه رأيك نخرج، قولها: عندي وقت يوم الخميس بعد ٧، تعرفي مطعم كذا؟ ده مش تحكم، ده اتجاه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "لما تعزمها: بتسأل، ولا بتقترح؟ 👇",
@@ -4304,7 +4304,7 @@
       "assets/gzb_088/scene_03.jpg",
       "assets/gzb_088/scene_04.jpg"
     ],
-    "music_offset": 2.9,
+    "music_offset": 5.8,
     "description": "الرد في ثانية بيقولها إنك فاضي، والرسالة التانية اللي بعد ما ردتش بتبوّظ كل اللي بنيته. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "لو ما ردتش: بتبعت رسالة تانية، ولا بتستنى؟ 👇",
@@ -4353,7 +4353,7 @@
       "assets/gzb_089/scene_03.jpg",
       "assets/gzb_089/scene_04.jpg"
     ],
-    "music_offset": 16.6,
+    "music_offset": 19.5,
     "description": "تمام، كل التوفيق ليكي. تسع كلمات وتمشي، والبنت اللي رفضتك هتفتكرها أسبوع. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "لو رفضتك: هتجادل، ولا هتقول كل التوفيق وتمشي؟ 👇",
@@ -4402,7 +4402,7 @@
       "assets/gzb_090/scene_03.jpg",
       "assets/gzb_090/scene_04.jpg"
     ],
-    "music_offset": 30.3,
+    "music_offset": 33.2,
     "description": "الجاذبية مش حاجة بتعملها. الجاذبية نتيجة جانبية لشيء واحد: إنك تكون راجل بيقود نفسه. #جاذبية #تطوير_الذات #shorts",
     "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
     "pinned_comment": "النهارده: إنت بتقود نفسك، ولا حد تاني بيقودك؟ 👇",

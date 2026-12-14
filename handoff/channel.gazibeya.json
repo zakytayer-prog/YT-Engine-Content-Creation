@@ -70,5 +70,7 @@
   ],
   "font_label": "assets/fonts/IBMPlexMono-SemiBold.ttf",
   "_fonts": "Brand kit only: Alexandria 800 captions, Alexandria 400 watermark, IBM Plex Mono 600 for English labels and the stamp (OFL, files in assets/fonts).",
-  "caption_color": "#ECE5DA"
+  "caption_color": "#ECE5DA",
+  "max_duration_s": 19.1,
+  "min_duration_s": 8.0
 }

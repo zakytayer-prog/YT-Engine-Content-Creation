@@ -28,7 +28,7 @@ OUT = os.path.join(ROOT, "episodes")
 
 SLOTS = ["13:00", "18:00", "21:30"]  # Cairo time, 3 per day
 MUSIC_BED_S = 60.0
-SHORT_MAX_S = 19.0
+SHORT_MAX_S = 19.1  # owner decision 2026-12-14; mirrors max_duration_s in the channel config
 
 DAY_TAGS = {
     1: "وعي ذاتي, ردود الفعل",
