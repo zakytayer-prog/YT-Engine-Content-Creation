@@ -1,0 +1,91 @@
+n,id,slug,course_day,course_day_ar,source_moment,format,hook_ar,top
+1,gzb_001,screen_1_the_entry_gate,1,أنت لست التفاعل,"Screen 1, the entry gate",Talking head,٩٥٪ من الرجالة بيقضوا حياتهم يحاولوا يثبتوا إنهم يستاهلوا. المشكلة مش فيها، المشكلة إنك دخلت الطابور من غير ما تختار.,yes
+2,gzb_002,screen_2_identity_intake_and_its_five_questi,1,أنت لست التفاعل,"Screen 2, Identity Intake and its five questions",Question to camera,خمس أسئلة لو جاوبتها بصراحة هتعرف إيه اللي بيوقفك. أولهم: لو بنت حلوة دخلت المكان، بتحس بإيه؟,
+3,gzb_003,screen_3_the_two_circle_animation,1,أنت لست التفاعل,"Screen 3, the two-circle animation",App screen,في فرق بينك وبين اللي بيحصل في جسمك لما واحدة حلوة تقرب. الفرق ده هو أول حاجة هتتعلمها.,
+4,gzb_004,screen_3_the_programs_installed_without_perm,1,أنت لست التفاعل,"Screen 3, the programs installed without permission",Talking head,إنت مش شخصيتك. إنت برامج اتحطت جواك وانت صغير، وعايش تدافع عنها كأنها إنت.,yes
+5,gzb_005,screen_3_the_planet_that_does_not_react,1,أنت لست التفاعل,"Screen 3, the planet that does not react",B-roll,الكوكب مش بيتأثر بالنجوم اللي حواليه. ثقله هو اللي بيخلي كل حاجة تلف حواليه.,
+6,gzb_006,screen_4_the_stillness_audit,1,أنت لست التفاعل,"Screen 4, the Stillness Audit",Talking head,دقيقتين من غير موبايل ولا مزيكا. هتقعد تسمع اللي دماغك بتقوله، وهتكتبه. اللي هتسمعه هو اللي بيمشيك.,yes
+7,gzb_007,screen_5_the_zero_scan_drill,1,أنت لست التفاعل,"Screen 5, the Zero-Scan drill",B-roll,دقيقتين في أي مكان ونظرك قدام. هتحس بالضيق، والضيق ده هو اللي بيتحكم فيك.,
+8,gzb_008,screen_6_the_quiz_on_watching_versus_suppres,1,أنت لست التفاعل,"Screen 6, the quiz on watching versus suppressing",Talking head,اللي بيكبت الخوف بيكبره، واللي بيراقبه بيهدى. الفرق ده هو أول يوم في الأكاديمية.,
+9,gzb_009,daily_weapon_the_one_question,1,أنت لست التفاعل,"Daily weapon, the one question",Talking head,سؤال واحد بيخلي أي بنت تتكلم عشر دقايق: قوليلي حاجة فيكي محدش بياخد باله منها.,yes
+10,gzb_010,insight_she_hears_your_body_first,1,أنت لست التفاعل,"Insight, she hears your body first",B-roll,قبل ما تفتح بقك بكلمة، هي قرأت جسمك. واقف إزاي، مرتاح ولا مشدود، محتاج ولا مش محتاج.,
+11,gzb_011,screen_2_validation_seeking,2,رؤية الكود,"Screen 2, Validation Seeking",Talking head,في سؤال بيتسأل جواك في كل موقف من غير ما تاخد بالك: هل أنا مرضي عني؟ وإنت بترد عليه طول الوقت.,yes
+12,gzb_012,screen_2_the_comparison_machine,2,رؤية الكود,"Screen 2, the comparison machine",App screen,أول ما تدخل أي مكان، ماكينة بتشتغل جواك في نص ثانية وبتقولك ترتيبك فيه.,
+13,gzb_013,screen_2_failure_cinema,2,رؤية الكود,"Screen 2, failure cinema",Talking head,قبل ما تقرب من أي حد، دماغك بتعرض فيلم كامل إنك اتهزأت. الفيلم ده مش حقيقي.,yes
+14,gzb_014,screen_3_the_mirror_moment,2,رؤية الكود,"Screen 3, the Mirror Moment",Question to camera,فاكر آخر مرة انكمشت فيها؟ مش محتاج تحلل. سؤال واحد: أنهي برنامج كان شغال؟,
+15,gzb_015,screen_3_when_did_they_last_run_in_you,2,رؤية الكود,"Screen 3, when did they last run in you",Talking head,السؤال مش إذا كانت البرامج دي موجودة فيك. السؤال: امتى آخر مرة اشتغلت فيك؟,
+16,gzb_016,daily_weapon_the_law_of_assumption,2,رؤية الكود,"Daily weapon, the law of assumption",Talking head,بدل ما تسألها بتحبي السفر، قولها: إنتي شكلك من النوع اللي بيسافر ومش بيروح الأماكن السياحية. لو غلط، هي هتصححلك.,
+17,gzb_017,insight_anticipation_beats_the_event,2,رؤية الكود,"Insight, anticipation beats the event",Talking head,الدماغ بتطلع هرمون المكافأة وقت الانتظار، مش وقت الحدث. عشان كده اللي بيسيبها مستنية أقوى من اللي بيبعت عشر رسايل.,yes
+18,gzb_018,insight_leave_while_she_is_still_enjoying_it,2,رؤية الكود,"Insight, leave while she is still enjoying it",B-roll,أحلى وقت تقوم فيه من القعدة هو وهي لسه مبسوطة. اللي بيمشي في النص بيسيب سؤال.,
+19,gzb_019,daily_weapon_three_questions_that_open_her,2,رؤية الكود,"Daily weapon, three questions that open her",Talking head,تلات أسئلة بتخليها تتكلم عن نفسها من غير مجاملة واحدة. أولهم: إيه أكتر حاجة بتعمليها وبتشوفي إنك مش بتاخدي عليها الاهتمام اللي تستاهليه؟,yes
+20,gzb_020,screen_4_the_quiz_on_the_three_algorithms,2,رؤية الكود,"Screen 4, the quiz on the three algorithms",App screen,طلب الرضا، ماكينة المقارنة، سينما الفشل. تلات برامج بتشتغل مع بعض، ومسؤولين إنك تحس إنك مش كفاية.,
+21,gzb_021,screen_2_the_father_as_the_first_mirror,3,من فين جه البرنامج؟,"Screen 2, the father as the first mirror",Talking head,أول مرة في حياتك حاولت تفهم يعني إيه راجل، كان قدامك شخص واحد. اللي عمله واللي ما عملوش اتسجل فيك كتعريف.,yes
+22,gzb_022,screen_2_the_egyptian_ranking_system,3,من فين جه البرنامج؟,"Screen 2, the Egyptian ranking system",Talking head,بتشتغل إيه، امتى هتتجوز، بتاخد كام. تلات أسئلة بيقيسوك بيها، وإنت بقت بتقيس نفسك بيهم.,
+23,gzb_023,screen_2_the_wrong_algorithm_from_films,3,من فين جه البرنامج؟,"Screen 2, the wrong algorithm from films",B-roll,كل الأفلام علمتك إن اللي بيجري ورا البنت هو اللي بيكسبها. الواقع بيقول العكس، والنتيجة إن أحسن رجالة بيلاقوا نفسهم صحاب.,yes
+24,gzb_024,screen_2_first_experiences_as_false_evidence,3,من فين جه البرنامج؟,"Screen 2, first experiences as false evidence",Talking head,مرة واحدة اتكلمت واتضحك عليك، ودماغك خزنتها دليل. دليل على إيه بالظبط؟ إنك كنت صغير وانت بتجرب.,
+25,gzb_025,screen_3_the_compassion_mirror,3,من فين جه البرنامج؟,"Screen 3, the Compassion Mirror",Talking head,لو الطفل اللي عنده عشر سنين، اللي اتربى في نفس البيت، جالك دلوقتي — هتلومه على حاجة؟,
+26,gzb_026,screen_4_the_three_breaths,3,من فين جه البرنامج؟,"Screen 4, the three breaths",B-roll,تلات أنفاس قبل أي موقف. عشرين ثانية بتفصل البرنامج عن قرارك.,
+27,gzb_027,daily_weapon_push_and_pull,3,من فين جه البرنامج؟,"Daily weapon, push and pull",Talking head,إنتي جميلة… خسارة إنك مش التايب بتاعي. جملة واحدة بتدي وتاخد في نفس الوقت.,
+28,gzb_028,insight_she_is_not_looking_for_the_perfect_m,3,من فين جه البرنامج؟,"Insight, she is not looking for the perfect man",Talking head,بين راجل كامل مش بيغلط، وراجل عنده عيوب عارفها ومش خايف منها، هي بتختار التاني. في كل مرة.,yes
+29,gzb_029,daily_weapon_the_hardest_thing_question,3,من فين جه البرنامج؟,"Daily weapon, the hardest-thing question",Talking head,إيه أصعب حاجة اتعلمتيها في حياتك من غير ما حد علمهالك؟ سؤال بيوصل لحتة محدش وصلها.,
+30,gzb_030,daily_weapon_the_younger_self_question,3,من فين جه البرنامج؟,"Daily weapon, the younger-self question",Talking head,كتبت رسالة لنفسي الصغير امبارح. النهارده هسألها نفس السؤال، وهشوف وشها بيتغير إزاي.,
+31,gzb_031,screen_3_the_point_in_the_centre_of_the_ches,4,الاكتفاء الداخلي,"Screen 3, the point in the centre of the chest",B-roll,نقطة قد الحمصاية في وسط صدرك. ٦٠ ثانية تركيز عليها، وهتحس بحاجة عمرك ما حسيتها.,
+32,gzb_032,screen_2_you_are_already_complete,4,الاكتفاء الداخلي,"Screen 2, you are already complete",Talking head,مش محتاج تبقى أحسن. إنت كامل أصلاً ومحتاج تفتكر. الفرق بين الجملتين هو الفرق بين حياة وحياة.,yes
+33,gzb_033,screen_2_approval_is_a_bonus,4,الاكتفاء الداخلي,"Screen 2, approval is a bonus",Talking head,لحد ما قيمتك تبقى في إيدك، كل رأي من برة هيحدد يومك. الموافقة بونس، مش الأصل.,
+34,gzb_034,screen_4_the_reality_test,4,الاكتفاء الداخلي,"Screen 4, the reality test",B-roll,دقيقة واحدة قبل أي موقف اجتماعي. مش هتعمل حاجة، هتقعد وتتنفس. وبعدين ادخل وشوف الفرق.,
+35,gzb_035,screen_5_the_body_language_that_speaks_first,4,الاكتفاء الداخلي,"Screen 5, the body language that speaks first",B-roll,كتفين لورا، نظر قدام، خطوة عادية. تلات حاجات بتقول للغرفة كلها إنك هنا من غير ما تتكلم.,
+36,gzb_036,screen_5_the_circle_k_story,4,الاكتفاء الداخلي,"Screen 5, the Circle K story",Talking head,قعدت مع بنت جامعة في كافيه، وقمت مشيت من غير ما آخد رقمها. اللي حسيته في اللحظة دي مش هقدر أوصفه.,yes
+37,gzb_037,daily_weapon_flipping_the_frame,4,الاكتفاء الداخلي,"Daily weapon, flipping the frame",B-roll,بص على أي اتنين قاعدين في كافيه. اللي مايل بجسمه ناحية التاني هو اللي ماسك أقل من نص الإطار.,yes
+38,gzb_038,daily_weapon_the_thing_nobody_notices,4,الاكتفاء الداخلي,"Daily weapon, the thing nobody notices",Talking head,في حاجة فيكي عمرك ما قلتيها لحد، ونفسك حد يلاحظها من غير ما تقوليها. السؤال ده بيفتح الباب.,
+39,gzb_039,daily_weapon_when_were_you_last_truly_happy,4,الاكتفاء الداخلي,"Daily weapon, when were you last truly happy",Question to camera,امتى آخر مرة حسيتي إنك مبسوطة بجد؟ سؤال جريء لأن معظم الناس مش هيعرفوا يجاوبوا.,
+40,gzb_040,insight_she_likes_being_the_one_who_runs,4,الاكتفاء الداخلي,"Insight, she likes being the one who runs",Talking head,اللي بيجيلها على طبق بتاخده عادي. اللي بتتعب عشانه بتفكر فيه. ده مش لعب، ده التركيب.,
+41,gzb_041,screen_2_the_foundation_under_the_building,5,الأرضية,"Screen 2, the foundation under the building",B-roll,العمارة اللي بتقف في الزلزال مش بتقف بحيطانها. بتقف بحاجة تحت الأرض محدش شايفها.,
+42,gzb_042,screen_3_the_pharmacy_story,5,الأرضية,"Screen 3, the pharmacy story",Talking head,مديري في الصيدلية اتهمني قدام الكاشير إني هسرق. وقفت دقيقة كاملة ساكت، بعيني في عينه. تاني يوم جه اعتذر.,yes
+43,gzb_043,screen_4_the_ego_needs_a_reaction,5,الأرضية,"Screen 4, the ego needs a reaction",Talking head,الإيجو مش بيتكسر بالرد، بيتكسر بالسكوت. لما متديش رد، اللي قدامك بيلاقي نفسه واقف قدام مرايا.,yes
+44,gzb_044,screen_4_silence_as_presence,5,الأرضية,"Screen 4, silence as presence",B-roll,السكوت مش سلاح هجوم، ده سلاح حضور. بيقول: أنا مش محتاج أثبت حاجة.,
+45,gzb_045,screen_5_the_return_point,5,الأرضية,"Screen 5, the Return Point",B-roll,نفس واحد، النقطة في وسط صدرك، ثانية واحدة — وانت لسه في وسط الكلام. الحركة دي بترجعك لأرضيتك.,
+46,gzb_046,screen_1_ground_is_how_fast_you_return,5,الأرضية,"Screen 1, ground is how fast you return",Talking head,مش مهم إنك تتهز. الدنيا هتتهز. المهم ترجع لأرضيتك في كام ثانية.,
+47,gzb_047,daily_weapon_the_unfinished_story,5,الأرضية,"Daily weapon, the unfinished story",Talking head,أنا هكملها بكره، دلوقتي مش وقتها. القصة الناقصة أقوى من القصة الكاملة.,yes
+48,gzb_048,daily_weapon_if_there_were_no_laws,5,الأرضية,"Daily weapon, if there were no laws",Question to camera,لو مفيش قوانين، إيه أول حاجة هتعمليها؟ السؤال ده بيشيل كل الأقنعة مرة واحدة.,
+49,gzb_049,insight_emotional_colouring,5,الأرضية,"Insight, emotional colouring",B-roll,الأغنية دي هتفضل تفكرك بيا. مش كلام رومانسي، ده التلوين العاطفي بيشتغل في دماغها من غير ما تعرف.,
+50,gzb_050,insight_full_presence_is_forgotten,5,الأرضية,"Insight, full presence is forgotten",Talking head,اللي حاضر ومكتمل بينسى، واللي حاضر وناقص بيتحفظ. القاعدة دي كل تقنيات الجاذبية مبنية عليها.,
+51,gzb_051,screen_2_validation_is_physical,6,شايف البرنامج وهو شغال,"Screen 2, validation is physical",Talking head,طلب الرضا مش فكرة، ده حالة جسمية بتحصل قبل ما تفكر. في صدرك، في بطنك، في حلقك، أو حواجبك وهي بتطلع.,yes
+52,gzb_052,screen_2_the_faces_of_the_program,6,شايف البرنامج وهو شغال,"Screen 2, the faces of the program",Talking head,غيّرت رأيك في نقاش؟ لو غيّرته عشان وش حد اتغير مش عشان حجة، ده مش إنت. ده البرنامج.,
+53,gzb_053,screen_2_filling_the_silence,6,شايف البرنامج وهو شغال,"Screen 2, filling the silence",Talking head,أول ما الصمت يطول، بتلاقي نفسك بتتكلم عن أي حاجة. الصمت مش المشكلة، الخوف منه هو المشكلة.,
+54,gzb_054,screen_2_the_automatic_smile,6,شايف البرنامج وهو شغال,"Screen 2, the automatic smile",B-roll,كل مرة حد بيبصلك بتبتسم أوتوماتيك. مش لأنك مبسوط، لأن جسمك اختار الأمان.,
+55,gzb_055,screen_3_the_live_experiment,6,شايف البرنامج وهو شغال,"Screen 3, the live experiment",Talking head,النهارده مش هتحارب البرنامج. هتصطاده تلات مرات، وتحط إيدك على المكان اللي حسيت بيه في جسمك.,
+56,gzb_056,screen_4_light_is_the_weapon,6,شايف البرنامج وهو شغال,"Screen 4, light is the weapon",B-roll,في حشرات بتعيش في الضلمة، أول ما تشغل النور بتختفي. طلب الرضا كده بالظبط.,yes
+57,gzb_057,screen_2_the_lighter_story,6,شايف البرنامج وهو شغال,"Screen 2, the lighter story",Talking head,واحدة طلبت مني والعة. قلتلها إنتي إزاي ماشية من غير والعة؟ وبعدها ضحكت واديتها. اللي حصل بعدها هو الفرق كله.,
+58,gzb_058,daily_weapon_qualification,6,شايف البرنامج وهو شغال,"Daily weapon, qualification",Talking head,قالتلي بقرا كتير. سألتها: آخر كتاب قريتيه إيه، فاهماه وال بس قريتيه؟ الاهتمام اللي بيتشرط بيتحترم.,
+59,gzb_059,insight_she_tests_you_without_knowing,6,شايف البرنامج وهو شغال,"Insight, she tests you without knowing",Talking head,بتتأخر في الرد عشان تشوف هتزن ولا لأ. مش بتلعب، برنامجها بيختبر ثباتك.,yes
+60,gzb_060,insight_safety_means_he_knows_who_he_is,6,شايف البرنامج وهو شغال,"Insight, safety means he knows who he is",Talking head,الأمان عند البنت مش حماية جسدية. الأمان إن الراجل ده عارف مين هو ومش هيتغير عشانها.,
+61,gzb_061,screen_2_the_three_part_loop,7,كسر النمط,"Screen 2, the three-part loop",App screen,كل برنامج نفسي بيشتغل في حلقة: محفز، رد فعل في جسمك، سلوك. وإنت متحكم في نقطة واحدة بس.,
+62,gzb_062,screen_2_the_gap,7,كسر النمط,"Screen 2, the gap",Talking head,بين اللي بيحصل في جسمك واللي بتعمله في ميكروثانية. لو كبّرتها لثانية واحدة، بتبقى حر.,yes
+63,gzb_063,screen_3_the_frankl_line,7,كسر النمط,"Screen 3, the Frankl line",Talking head,بين المحفز والاستجابة فيه مساحة، وفي المساحة دي حريتك. الجملة دي مكتوبة من معسكر اعتقال، مش من كتاب تطوير ذات.,yes
+64,gzb_064,screen_4_feel_breathe_choose,7,كسر النمط,"Screen 4, feel, breathe, choose",B-roll,تحس، تتنفس، تختار. تلات خطوات بتاخد ثانيتين وبيفصلوك عن أي رد فعل أوتوماتيك.,
+65,gzb_065,screen_4_choose_rather_than_choose_correctly,7,كسر النمط,"Screen 4, choose rather than choose correctly",Talking head,مش مطلوب منك تختار الصح، مطلوب إنك تختار. حتى لو اخترت نفس الأوتوماتيك بس بوعي، ده انتصار.,
+66,gzb_066,screen_5_you_will_fail_first,7,كسر النمط,"Screen 5, you will fail first",Talking head,في أول أسبوع هتفشل أكتر ما هتنجح. ١٠٠٪. وده مش هزيمة، ده أول مرة بتشوف.,
+67,gzb_067,screen_2_the_office_as_a_gym,7,كسر النمط,"Screen 2, the office as a gym",Talking head,أول شغل ليا كان في شركة عقارات. المكان ده بقى أول جيم لجهازي العصبي وأنا مش واخد بالي.,
+68,gzb_068,daily_weapon_one_second_before_you_reply,7,كسر النمط,"Daily weapon, one second before you reply",B-roll,هي خلصت كلامها، وإنت بترد في نص ثانية. خد ثانية واحدة بس، وشوف اللي هيحصل.,yes
+69,gzb_069,daily_weapon_the_reply_that_says_you_listene,7,كسر النمط,"Daily weapon, the reply that says you listened",Talking head,الرد السريع بيقول إنك مستني دورك تتكلم. الثانية الصامتة بتقول إنك سمعت.,
+70,gzb_070,insight_silence_is_presence,7,كسر النمط,"Insight, silence is presence",Talking head,الكلام بيوصل معلومة، والصمت بيوصل حضور. واللي بيخاف من الصمت هو اللي بيتكلم على حسابه.,
+71,gzb_071,screen_1_fomo_as_the_last_weapon,8,وهم الفرصة الأخيرة,"Screen 1, FOMO as the last weapon",Talking head,آخر سلاح عند برامجك اسمه الفومو. بيقولك دي الفرصة الأخيرة، وبيخليك تتصرف زي راجل تايه في صحرا.,yes
+72,gzb_072,screen_2_the_brain_has_not_evolved,8,وهم الفرصة الأخيرة,"Screen 2, the brain has not evolved",Talking head,دماغك ما اتطورتش من ٥٠ ألف سنة. بتشتغل بقانون قبيلة فيها ٢٠ ست، وإنت في القاهرة فيها ملايين.,
+73,gzb_073,screen_2_loss_aversion,8,وهم الفرصة الأخيرة,"Screen 2, loss aversion",Talking head,الخسارة بتوجعك ضعف ما الكسب بيفرحك. عشان كده دماغك بتقولك متجربش.,
+74,gzb_074,screen_2_the_supermarket_and_the_desert,8,وهم الفرصة الأخيرة,"Screen 2, the supermarket and the desert",B-roll,شوكولاتة في سوبر ماركت جنبها ٩٩ نوع، ولا إزازة مية في الصحرا؟ نفس البنت، وإنت اللي بتقرر إنت مين فيهم.,yes
+75,gzb_075,screen_2_the_paradox,8,وهم الفرصة الأخيرة,"Screen 2, the paradox",Talking head,كل اللي عملته عشان متخسرهاش هو نفسه اللي خلاك تخسرها. ده مش نحس، ده قانون.,yes
+76,gzb_076,screen_4_the_ten_minute_chair,8,وهم الفرصة الأخيرة,"Screen 4, the ten-minute chair",Talking head,عشر دقايق على كرسي، بأربع أسئلة عن البنت اللي عاجباك. مش هتكلم حد، وهتطلع عارف حاجة عن نفسك.,
+77,gzb_077,screen_4_the_trait_question,8,وهم الفرصة الأخيرة,"Screen 4, the trait question",Question to camera,الصفة اللي خلتك تفقد عقلك فيها، شوفتها قبل كده في كام بنت؟ الإجابة هتفاجئك.,yes
+78,gzb_078,screen_5_scarcity_and_abundance,8,وهم الفرصة الأخيرة,"Screen 5, scarcity and abundance",Talking head,نفس الراجل، نفس البنت، نفس الموقف. الفرق بين الندرة والوفرة مش في عدد اللي بتعرفهم، ده اختيار جواك.,
+79,gzb_079,daily_weapon_the_reverse_frame,8,وهم الفرصة الأخيرة,"Daily weapon, the reverse frame",Talking head,خليني أشوف لو ممكن نتفق. جملة صغيرة بتحطك في مكان اللي بيقيّم، مش اللي بيقدم نفسه.,
+80,gzb_080,insight_five_seconds_and_five_signals,8,وهم الفرصة الأخيرة,"Insight, five seconds and five signals",B-roll,في أول خمس ثواني هي بتقرا خمس حاجات: نَفَسك، جسمك، نظرتك، صوتك، وسرعة كلامك.,
+81,gzb_081,framework_1_the_first_30_seconds,9,التطبيق,"Framework 1, the first 30 seconds",Talking head,٩٩٪ من الرجالة بيخسروا في أول ٣٠ ثانية. مش عشان الكلام، عشان اللي جسمهم بيقوله من غير كلام.,yes
+82,gzb_082,framework_1_quick_reps,9,التطبيق,"Framework 1, quick reps",Talking head,تلات تفاعلات في اليوم، عشر ثواني كل واحد. مش عشان تعجبها، عشان تعوّد جهازك العصبي إنه يقرب من غير ما يتجمد.,
+83,gzb_083,framework_1_the_mall_example,9,التطبيق,"Framework 1, the mall example",B-roll,في المول، اسأل أحلى واحدة حواليك زارا فين، وامشي. الرد مش مهم، الفتح هو الهدف.,
+84,gzb_084,framework_1_observation_over_a_pickup_line,9,التطبيق,"Framework 1, observation over a pickup line",Talking head,الجملة الذكية بتحطها في وضع الدفاع. الملاحظة البشرية العادية بتخليها تفتح.,
+85,gzb_085,framework_1_be_silent_after_you_speak,9,التطبيق,"Framework 1, be silent after you speak",B-roll,قلت الجملة؟ اسكت. استنى ردها مهما طال. الصمت ده بيوريها إنك مرتاح.,
+86,gzb_086,framework_2_reading_the_signals,9,التطبيق,"Framework 2, reading the signals",Talking head,لو مش متأكد إنها مهتمة، هي مش مهتمة. البنت المهتمة بتدي إشارات واضحة مش بتخليك تحلل.,yes
+87,gzb_087,framework_3_leading_the_interaction,9,التطبيق,"Framework 3, leading the interaction",Talking head,بدل ما تقولها إيه رأيك نخرج، قولها: عندي وقت يوم الخميس بعد ٧، تعرفي مطعم كذا؟ ده مش تحكم، ده اتجاه.,
+88,gzb_088,screen_5_the_messaging_rules,9,التطبيق,"Screen 5, the messaging rules",Talking head,الرد في ثانية بيقولها إنك فاضي، والرسالة التانية اللي بعد ما ردتش بتبوّظ كل اللي بنيته.,
+89,gzb_089,screen_6_the_nine_words,9,التطبيق,"Screen 6, the nine words",Talking head,تمام، كل التوفيق ليكي. تسع كلمات وتمشي، والبنت اللي رفضتك هتفتكرها أسبوع.,yes
+90,gzb_090,insight_leadership_is_attraction,9,التطبيق,"Insight, leadership is attraction",B-roll,الجاذبية مش حاجة بتعملها. الجاذبية نتيجة جانبية لشيء واحد: إنك تكون راجل بيقود نفسه.,

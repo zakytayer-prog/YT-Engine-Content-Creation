@@ -1,0 +1,4 @@
+# The repo root ignores these extensions and assets/. The style reference has to
+# travel with the handoff folder, so re-include just the style assets here.
+!style/*.mp4
+!style/frames/*.png

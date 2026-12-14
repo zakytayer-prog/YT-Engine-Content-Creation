@@ -1,0 +1,34 @@
+{
+  "channel_name": "Gazibeya Academy",
+  "handle": "@gazibeya",
+  "brand_watermark_text": "g a z i b e y a",
+  "logo_watermark_png": null,
+  "text_direction": "rtl",
+  "font_bold": "assets/fonts/NotoKufiArabic-Bold.ttf",
+  "font_regular": "assets/fonts/NotoKufiArabic-Regular.ttf",
+  "music_track": "assets/music/bed.mp4",
+  "atempo": 1.03,
+  "beat_pause_s": 0.22,
+  "vo_boost": true,
+  "zero_spoken_cta": true,
+  "auto_hashtag_title": true,
+  "default_lead_hashtag": "#جاذبية",
+  "lead_hashtag_rules": [
+    ["#جاذبية", ["جاذبية", "بنت", "رجالة", "توتر", "طابور", "جذب"]],
+    ["#ثقة_بالنفس", ["ثقة", "تقدير", "يثبت", "يستاهل", "قيمة"]],
+    ["#علم_نفس", ["برنامج", "تفاعل", "عقل", "دماغ", "جسم", "خوف"]],
+    ["#تطوير_الذات", ["عادة", "تمرين", "تطبيق", "خطوة", "تغيير"]]
+  ],
+  "audience": "Not made for kids",
+  "cadence": "3/day",
+  "motion_fx": {
+    "rain": false,
+    "bokeh": true,
+    "handheld_shake": true
+  },
+  "_todo": [
+    "font_bold and font_regular must point at an Arabic-capable face installed in assets/fonts/. The Liberation paths in the other channel configs have no Arabic glyphs, so captions and the watermark render as empty boxes.",
+    "music_track must point at a licensed music bed. Nothing in this repo provides one. Ask the owner for the file; do not ship a placeholder bed.",
+    "lead_hashtag_rules are matched by substring against the Arabic title and script, so keep the keywords Arabic."
+  ]
+}
