@@ -47,11 +47,15 @@ def run(channel_path: str, episodes_path: str, out_dir: str, int_dir: str) -> No
             phrases = []
             for st, en, bw, bi in beat_spans:
                 default_last_col = "#FF1E42" if zero_spoken_cta else ep.get("cta_color", "#2ECC71")
-                col = "#F5B82E" if bi == 0 else (ep.get("cta_color", default_last_col) if bi == len(beat_spans) - 1 else "#38BDF8")
+                body_col = channel_cfg.get("caption_color")
+                if body_col:  # brand channels: one cream for beats 1-3, the accent only on the loop closer
+                    col = ep.get("cta_color", default_last_col) if bi == len(beat_spans) - 1 else body_col
+                else:
+                    col = "#F5B82E" if bi == 0 else (ep.get("cta_color", default_last_col) if bi == len(beat_spans) - 1 else "#38BDF8")
                 clauses, cur_cl = [], []
                 for w in bw:
                     cur_cl.append(w)
-                    if (w.endswith((",", ".", "?", "!")) and len(cur_cl) >= 3) or len(cur_cl) >= 6:
+                    if (w.endswith((",", ".", "?", "!", "،", "؟", "؛", ":")) and len(cur_cl) >= 3) or len(cur_cl) >= 9:
                         clauses.append(cur_cl); cur_cl = []
                 if cur_cl:
                     if clauses and len(cur_cl) <= 2:
@@ -59,7 +63,7 @@ def run(channel_path: str, episodes_path: str, out_dir: str, int_dir: str) -> No
                     else:
                         clauses.append(cur_cl)
                 dur_b = en - st
-                cw = [sum(max(2, len(w.strip(".,?!'—"))) for w in cl) for cl in clauses]
+                cw = [sum(max(2, len(w.strip(".,?!'—،؟؛:"))) for w in cl) for cl in clauses]
                 tot_w, c_splits, acc_w, lgaps = sum(cw), [0.0], 0, b_gaps[bi]
                 for wv in cw[:-1]:
                     acc_w += wv
@@ -67,6 +71,18 @@ def run(channel_path: str, episodes_path: str, out_dir: str, int_dir: str) -> No
                     best_g = min(lgaps, key=lambda g: abs(g - exp_t)) if lgaps else exp_t
                     c_splits.append(best_g if (lgaps and abs(best_g - exp_t) <= 0.85 and best_g > c_splits[-1] + 0.45) else exp_t)
                 c_splits.append(dur_b)
+                # never flash a clause for under 0.6s: fold it into its neighbour
+                ci = 1
+                while len(clauses) > 1 and ci < len(c_splits):
+                    k = ci - 1
+                    if c_splits[ci] - c_splits[k] < 0.6:
+                        j = k - 1 if k > 0 else k + 1
+                        lo, hi = min(j, k), max(j, k)
+                        clauses[lo:hi + 1] = [clauses[lo] + clauses[hi]]
+                        del c_splits[hi]
+                        ci = 1
+                    else:
+                        ci += 1
                 for ci, cl in enumerate(clauses):
                     phrases.append((st + c_splits[ci], st + c_splits[ci + 1], cl, col))
         else:
@@ -159,7 +175,7 @@ def run(channel_path: str, episodes_path: str, out_dir: str, int_dir: str) -> No
 
         render_cinema_video(
             channel_cfg=channel_cfg,
-            episode=ep,
+            episode={**ep, "_beat_starts": [bs[0] for bs in beat_spans]},
             shots=shots,
             phrases=phrases,
             total_dur=total_dur,

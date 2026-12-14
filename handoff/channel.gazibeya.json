@@ -69,5 +69,6 @@
     "lead_hashtag_rules are matched by substring against the Arabic title and script, so keep the keywords Arabic."
   ],
   "font_label": "assets/fonts/IBMPlexMono-SemiBold.ttf",
-  "_fonts": "Brand kit only: Alexandria 800 captions, Alexandria 400 watermark, IBM Plex Mono 600 for English labels and the stamp (OFL, files in assets/fonts)."
+  "_fonts": "Brand kit only: Alexandria 800 captions, Alexandria 400 watermark, IBM Plex Mono 600 for English labels and the stamp (OFL, files in assets/fonts).",
+  "caption_color": "#ECE5DA"
 }

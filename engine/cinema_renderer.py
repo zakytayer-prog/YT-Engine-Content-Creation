@@ -22,10 +22,11 @@ def apply_grade(img_pil: Image.Image, mode: str) -> Image.Image:
         arr[..., 1] = np.clip(arr[..., 1] * 1.02 + 2, 0, 255)
         arr[..., 2] = np.clip(arr[..., 2] * 0.88 - 3, 0, 255)
     elif mode in ("cold", "noir"):
-        arr[..., 0] = np.clip(arr[..., 0] * 0.90, 0, 255)
-        arr[..., 1] = np.clip(arr[..., 1] * 0.99, 0, 255)
-        arr[..., 2] = np.clip(arr[..., 2] * 1.12 + 4, 0, 255)
-        arr = np.clip((arr - 128) * 1.13 + 122, 0, 255)
+        # palette-faithful: desaturate toward the brand's ink/cream axis, no blue or teal push
+        lum = arr @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
+        arr = arr * 0.55 + lum[..., None] * 0.45
+        arr = arr * np.array([1.0, 0.985, 0.955], dtype=np.float32)
+        arr = np.clip((arr - 128) * 1.10 + 120, 0, 255)
     elif mode in ("cta", "loop"):
         arr = np.clip((arr - 128) * 1.16 + 116, 0, 255) * 0.88
     return Image.fromarray(arr.astype(np.uint8), "RGB")
@@ -99,16 +100,29 @@ def caption_fits(text: str, font_path: str, max_w: float = CAP_MAX_W) -> bool:
     return " ".join(lines).split() == text.split() and all(d.textlength(l, font=font, direction="rtl") <= max_w for l in lines)
 
 
-def draw_rtl_caption(draw: ImageDraw.ImageDraw, text: str, font_path: str, rgb: tuple[int, int, int], size: int = 56) -> None:
-    """Draw an Arabic caption clause centred on (CAP_CX, CAP_CY), wrapped to <= CAP_MAX_W px, two lines max, in the clause colour."""
+def draw_rtl_caption(draw: ImageDraw.ImageDraw, text: str, font_path: str, rgb: tuple[int, int, int], size: int = 56,
+                     label: str = "", font_label_path: str | None = None) -> None:
+    """Draw an Arabic caption clause centred on (CAP_CX, CAP_CY), wrapped to <= CAP_MAX_W px, two lines max, in the clause colour.
+
+    STYLE.md caption device: an uppercase mono [ LABEL ] above the line, and a thin hairline with one
+    small orange dot at its centre under it."""
     fsize, lines = _layout_cached(text, font_path, size, CAP_MAX_W)
     font = _font(font_path, fsize)
     lh = round(CAP_LINE_H * font.size / 56)
     y0 = CAP_CY - (len(lines) - 1) * lh / 2.0
+    widths = [draw.textlength(l, font=font, direction="rtl") for l in lines]
+    if label and font_label_path:
+        fl = _font(font_label_path, 26)
+        draw.text((CAP_CX, y0 - lh * 0.5 - 34), label, font=fl, fill=(236, 229, 218, 200), anchor="mm")
     for i, line in enumerate(lines):
         y = y0 + i * lh
         draw.text((CAP_CX + 3, y + 3), line, font=font, fill=(0, 0, 0, 225), anchor="mm", direction="rtl")
         draw.text((CAP_CX, y), line, font=font, fill=rgb + (255,), anchor="mm", direction="rtl")
+    hy = y0 + (len(lines) - 1) * lh + lh * 0.5 + 22
+    hw = min(max(widths) * 0.55, 420)
+    draw.line((CAP_CX - hw / 2, hy, CAP_CX + hw / 2, hy), fill=(236, 229, 218, 150), width=2)
+    if tuple(rgb) != (226, 87, 45):  # one orange point per layout: when the clause itself is orange, the dot stays off
+        draw.ellipse((CAP_CX - 6, hy - 6, CAP_CX + 6, hy + 6), fill=(226, 87, 45, 255))
 
 
 def get_anim_frames(path: str, max_sec: float = 4.6) -> np.ndarray:
@@ -226,9 +240,9 @@ def render_cinema_video(
         if callout and sc_path == callout["scene_path"] and t >= pop_t:
             sd = ImageDraw.Draw(src, "RGBA")
             bx0, by0, bx1, by1 = callout["box"]
-            sd.rounded_rectangle((bx0, by0, bx1, by1), radius=18, outline=(255, 30, 66, 240), width=6, fill=(255, 30, 66, 38))
+            sd.rounded_rectangle((bx0, by0, bx1, by1), radius=18, outline=(226, 87, 45, 235), width=5)
             kw = {"direction": direction} if direction == "rtl" else {}
-            sd.text(((bx0 + bx1) // 2, by0 - 30), callout["label"], font=font_hud, fill=(255, 110, 130, 255), anchor="mm", **kw)
+            sd.text(((bx0 + bx1) // 2, by0 - 30), callout["label"], font=font_hud, fill=(236, 229, 218, 255), anchor="mm", **kw)
 
         sx = (math.sin(t * 7.3) * 4.5 + math.cos(t * 13.1) * 2.0) if enable_shake else math.sin(t * 1.7) * 3.5
         sy = (math.cos(t * 6.1) * 3.5 + math.sin(t * 11.7) * 1.8) if enable_shake else math.cos(t * 1.3) * 2.5
@@ -247,7 +261,7 @@ def render_cinema_video(
         arr = np.asarray(frame_pil, dtype=np.float32)
         if flip_t <= t < flip_t + 0.11:
             fl = (1.0 - (t - flip_t) / 0.11) * 115.0
-            arr = np.clip(arr + np.array([fl * 0.85, fl * 0.95, fl * 1.1]), 0, 255)
+            arr = np.clip(arr + np.array([fl * 0.93, fl * 0.90, fl * 0.85]), 0, 255)
         elif cta_t <= t < cta_t + 0.10:
             fl = (1.0 - (t - cta_t) / 0.10) * 85.0
             arr = np.clip(arr + fl, 0, 255)
@@ -269,13 +283,13 @@ def render_cinema_video(
             for bki in range(12):
                 bx = (bok_x0[bki] + bvx[bki] * t) % W
                 by = (bok_y0[bki] + bvy[bki] * t) % H
-                bcol = (245, 184, 46, int(ba[bki] * 255)) if t < flip_t else (56, 189, 248, int(ba[bki] * 255))
+                bcol = (236, 229, 218, int(ba[bki] * 200))
                 draw.ellipse((bx - br[bki], by - br[bki], bx + br[bki], by + br[bki]), fill=bcol)
 
         for mi in range(36):
             mx = (mx0[mi] + mvx[mi] * t) % W
             my = (my0[mi] + mvy[mi] * t) % H
-            col_m = (245, 184, 46, int(ma[mi] * 255)) if t < flip_t else (56, 189, 248, int(ma[mi] * 255))
+            col_m = (236, 229, 218, int(ma[mi] * 210))
             draw.ellipse((mx - mr[mi], my - mr[mi], mx + mr[mi], my + mr[mi]), fill=col_m)
 
         if brand_label and not logo_stamp:
@@ -285,8 +299,8 @@ def render_cinema_video(
         stxt = episode["stamp"]
         kw = {"direction": direction} if direction == "rtl" else {}
         tw = draw.textlength(stxt, font=font_stamp, **kw)
-        draw.rounded_rectangle((W // 2 - tw / 2 - 22, 248, W // 2 + tw / 2 + 22, 294), radius=10, fill=(5, 6, 8, 195), outline=(245, 184, 46, 180), width=2)
-        draw.text((W // 2, 271), stxt, font=font_stamp, fill=(245, 225, 180, 245), anchor="mm", **kw)
+        draw.rounded_rectangle((W // 2 - tw / 2 - 22, 248, W // 2 + tw / 2 + 22, 294), radius=10, fill=(8, 12, 17, 200), outline=(236, 229, 218, 120), width=1)
+        draw.text((W // 2, 271), stxt, font=font_stamp, fill=(236, 229, 218, 235), anchor="mm", **kw)
 
         ph = None
         for pst, pen, pwords, pcol in phrases:
@@ -306,7 +320,11 @@ def render_cinema_video(
             ac_rgb = tuple(int(pcol[k:k + 2], 16) for k in (1, 3, 5))
             if direction == "rtl":
                 ptxt = re.sub(r"[.،؛!؟]", "", " ".join(words)).strip()
-                draw_rtl_caption(draw, ptxt, font_bold, ac_rgb)
+                labels = episode.get("labels") or []
+                starts = episode.get("_beat_starts") or []
+                bi = max([i for i, b0 in enumerate(starts) if b0 <= t + 1e-6] or [0])
+                label = f"[ {labels[bi]} ]" if bi < len(labels) else ""
+                draw_rtl_caption(draw, ptxt, font_bold, ac_rgb, label=label, font_label_path=channel_cfg.get("font_label"))
             else:
                 lines = [list(enumerate(words))] if len(words) <= 3 else [list(enumerate(words[:(len(words) + 1) // 2])), [(i + (len(words) + 1) // 2, w) for i, w in enumerate(words[(len(words) + 1) // 2:])]]
                 y_base = 1055 if len(lines) == 1 else 1020

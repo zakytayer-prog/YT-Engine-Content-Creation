@@ -198,13 +198,13 @@ def master_audio_track(
         wf.writeframes(pcm.tobytes())
 
     p1 = subprocess.run(
-        ["ffmpeg", "-y", "-i", raw_mix_path, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+        ["ffmpeg", "-y", "-i", raw_mix_path, "-af", "loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json", "-f", "null", "-"],
         capture_output=True,
         text=True,
     )
     stats = json.loads(p1.stderr[p1.stderr.rfind("{"):p1.stderr.rfind("}") + 1])
     af = (
-        f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={stats['input_i']}:measured_TP={stats['input_tp']}:"
+        f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={stats['input_i']}:measured_TP={stats['input_tp']}:"
         f"measured_LRA={stats['input_lra']}:measured_thresh={stats['input_thresh']}:offset={stats['target_offset']}:linear=true"
     )
     subprocess.run(["ffmpeg", "-y", "-i", raw_mix_path, "-af", af, "-ar", "48000", norm_mix_path], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

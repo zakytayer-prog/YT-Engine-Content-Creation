@@ -27,7 +27,7 @@ PLAN = os.path.join(ROOT, "handoff", "plan", "shorts.json")
 OUT = os.path.join(ROOT, "episodes")
 
 SLOTS = ["13:00", "18:00", "21:30"]  # Cairo time, 3 per day
-MUSIC_BED_S = 120.0
+MUSIC_BED_S = 60.0
 SHORT_MAX_S = 19.0
 
 DAY_TAGS = {

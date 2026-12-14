@@ -1,0 +1,58 @@
+# Plan notes: Google Flow hook clips
+
+Owner request: use the 50 Google Flow credits for short 2-5s video clips, hooks only, and rotate them.
+
+## What the engine already supports
+
+- Any entry in an episode's `scenes` list can be a video (`.mp4 .mov .webm .mkv .avi`).
+- `engine/cinema_renderer.get_anim_frames` reads up to 4.6s of it, cover-cropped to 9:16. It never stretches.
+- A hook clip goes in as `scenes[0]`, so it plays under beat 1 (the first ~2-3s). Beats 2-4 keep their stills.
+- Example: `"scenes": ["assets/hooks/hook_A.mp4", "assets/gzb_007/scene_02.jpg", ...]`.
+
+## Budget
+
+- 50 credits at about 12 per clip comes to 4 clips.
+- There is no Google Flow connector here, so the owner makes the clips in Flow from the prompts below. Then they drop the files into `assets/hooks/`.
+
+## Reuse rule (important)
+
+Do not rotate 4 clips across all 90 Shorts.
+
+- That would put the same opening shot on each clip about 22 times.
+- The opening shot is what both viewers and YouTube's reused/templated-content review notice first.
+- It is the same pattern that makes two Shorts interchangeable, which the prompt forbids.
+
+Rule:
+
+- Each clip is used on **at most 2 Shorts**, and only where the clip actually matches beat 1.
+- So 4 clips cover 8 of the strongest hooks.
+- Every other Short keeps its own generated `scene_01` still, which the engine animates with push-ins and whip-cuts.
+- `tools/queue.py` should refuse a run where one hook file appears in more than 2 episodes.
+
+## Clip spec (for every prompt)
+
+- 9:16 vertical, 4-5s, no cuts, no text, no logos, no on-screen words.
+- Brand palette only: ink black, warm cream, one small warm orange light source at most. No blue or teal grade.
+- Subject in the upper-middle. Keep the bottom 30% dark and quiet for captions.
+- Calm and credible. No pickup-artist energy, no smirking, no flexing, no "room turns to look" shot.
+- Slow, motivated camera: a push-in or a slow lateral move.
+
+## The 4 prompts
+
+1. **The queue** (for Shorts like gzb_001, «الطابور»)
+   > Vertical 9:16, 5 seconds. Night, a narrow Cairo street outside a lit doorway. A line of young men waits, backs to camera. One man in a dark jacket steps out of the line to the side and stands still, calm, looking ahead. Slow push-in on him. Warm practical light from the doorway, deep black shadows, film grain, muted cream tones, one small orange lamp. No text.
+
+2. **The pause before speaking** (hooks about nerves or approach)
+   > Vertical 9:16, 4 seconds. Close-up of a man's hands resting still on a café table beside a small glass of tea, steam rising. His thumb stops tapping and the hands settle. Shallow depth of field, warm low light, black background, cream highlights. No faces, no text.
+
+3. **The phone face-down** (hooks about texting and chasing)
+   > Vertical 9:16, 4 seconds. Top-down shot of a phone lighting up on a dark wooden table with a message notification. A hand turns it face-down and slides it away. Moody low-key light, ink-black shadows, warm cream glow from the screen fading out. No readable text on the screen.
+
+4. **The mirror reset** (hooks about self-image and identity)
+   > Vertical 9:16, 5 seconds. A man in a dim bathroom splashes water on his face, then looks up into the mirror. His expression is steady and calm, not tough. Slow push-in on the reflection. Single warm bulb, deep shadows, cream skin tones, subtle grain. No text.
+
+## Workflow once the clips exist
+
+1. Save them as `assets/hooks/hook_queue.mp4`, `hook_hands.mp4`, `hook_phone.mp4` and `hook_mirror.mp4`.
+2. I pick at most 2 matching Shorts per clip and set their `scenes[0]`.
+3. I re-run preflight and render those Shorts. I check that frame 1 still shows the hook caption over the clip.
