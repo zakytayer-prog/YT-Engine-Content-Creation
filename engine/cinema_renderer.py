@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import functools
 import math
 import os
 import re
@@ -28,6 +29,86 @@ def apply_grade(img_pil: Image.Image, mode: str) -> Image.Image:
     elif mode in ("cta", "loop"):
         arr = np.clip((arr - 128) * 1.16 + 116, 0, 255) * 0.88
     return Image.fromarray(arr.astype(np.uint8), "RGB")
+
+
+SCENE_W, SCENE_H = 1440, 2560
+CAP_CX, CAP_CY, CAP_MAX_W, CAP_LINE_H = 490, 1055, 900, 72
+
+
+@functools.lru_cache(maxsize=64)
+def _font(path: str, size: int) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(path, size)
+
+
+@functools.lru_cache(maxsize=512)
+def _layout_cached(text: str, font_path: str, size: int, max_w: float) -> tuple[int, tuple[str, ...]]:
+    font, lines = layout_rtl_caption(ImageDraw.Draw(Image.new("RGB", (8, 8))), text, font_path, size=size, max_w=max_w)
+    return font.size, tuple(lines)
+
+
+def load_still(path: str) -> Image.Image:
+    """Load a still as 1440x2560: scale to cover, then centre-crop (same as get_anim_frames). Never stretches."""
+    im = Image.open(path).convert("RGB")
+    sw, sh = im.size
+    scale = max(SCENE_W / sw, SCENE_H / sh)
+    nw, nh = max(SCENE_W, round(sw * scale)), max(SCENE_H, round(sh * scale))
+    im = im.resize((nw, nh), Image.Resampling.LANCZOS)
+    x0, y0 = (nw - SCENE_W) // 2, (nh - SCENE_H) // 2
+    return im.crop((x0, y0, x0 + SCENE_W, y0 + SCENE_H))
+
+
+def wrap_rtl(draw: ImageDraw.ImageDraw, words: list[str], font: ImageFont.FreeTypeFont, max_w: float) -> list[list[str]] | None:
+    """Greedy wrap of words (logical order) into lines no wider than max_w. None if a single word is too wide."""
+    lines: list[list[str]] = []
+    cur: list[str] = []
+    for w in words:
+        trial = cur + [w]
+        if draw.textlength(" ".join(trial), font=font, direction="rtl") <= max_w:
+            cur = trial
+        elif not cur:
+            return None
+        else:
+            lines.append(cur)
+            cur = [w]
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def layout_rtl_caption(draw: ImageDraw.ImageDraw, text: str, font_path: str, size: int = 56, max_w: float = CAP_MAX_W, max_lines: int = 2, min_size: int = 40) -> tuple[ImageFont.FreeTypeFont, list[str]]:
+    """Fit an Arabic clause into at most max_lines lines of max_w px; steps the size down only if two lines are not enough."""
+    words = text.split()
+    for sz in range(size, min_size - 1, -2):
+        font = _font(font_path, sz)
+        lines = wrap_rtl(draw, words, font, max_w)
+        if lines is not None and len(lines) <= max_lines:
+            if len(lines) == 2:  # balance: move words down while the top line stays the longer one
+                a, b = lines
+                while len(a) > 1 and draw.textlength(" ".join(a[-1:] + b), font=font, direction="rtl") <= draw.textlength(" ".join(a[:-1]), font=font, direction="rtl"):
+                    a, b = a[:-1], a[-1:] + b
+                lines = [a, b]
+            return font, [" ".join(l) for l in lines]
+    font = _font(font_path, min_size)
+    return font, [" ".join(l) for l in (wrap_rtl(draw, words, font, max_w) or [words])][:max_lines]
+
+
+def caption_fits(text: str, font_path: str, max_w: float = CAP_MAX_W) -> bool:
+    """True if the clause fits the frame in two lines at the minimum size (used by the .srt / done check)."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    font, lines = layout_rtl_caption(d, text, font_path, max_w=max_w)
+    return " ".join(lines).split() == text.split() and all(d.textlength(l, font=font, direction="rtl") <= max_w for l in lines)
+
+
+def draw_rtl_caption(draw: ImageDraw.ImageDraw, text: str, font_path: str, rgb: tuple[int, int, int], size: int = 56) -> None:
+    """Draw an Arabic caption clause centred on (CAP_CX, CAP_CY), wrapped to <= CAP_MAX_W px, two lines max, in the clause colour."""
+    fsize, lines = _layout_cached(text, font_path, size, CAP_MAX_W)
+    font = _font(font_path, fsize)
+    lh = round(CAP_LINE_H * font.size / 56)
+    y0 = CAP_CY - (len(lines) - 1) * lh / 2.0
+    for i, line in enumerate(lines):
+        y = y0 + i * lh
+        draw.text((CAP_CX + 3, y + 3), line, font=font, fill=(0, 0, 0, 225), anchor="mm", direction="rtl")
+        draw.text((CAP_CX, y), line, font=font, fill=rgb + (255,), anchor="mm", direction="rtl")
 
 
 def get_anim_frames(path: str, max_sec: float = 4.6) -> np.ndarray:
@@ -88,7 +169,7 @@ def render_cinema_video(
             return apply_grade(Image.fromarray(frames[f_idx], "RGB"), mode)
         key = (scene_path, mode)
         if key not in graded_cache:
-            im = Image.open(scene_path).convert("RGB").resize((1440, 2560), Image.Resampling.LANCZOS)
+            im = load_still(scene_path)
             graded_cache[key] = apply_grade(im, mode)
         return graded_cache[key].copy()
 
@@ -225,8 +306,7 @@ def render_cinema_video(
             ac_rgb = tuple(int(pcol[k:k + 2], 16) for k in (1, 3, 5))
             if direction == "rtl":
                 ptxt = re.sub(r"[.،؛!؟]", "", " ".join(words)).strip()
-                draw.text((493, 1058), ptxt, font=font_cap, fill=(0, 0, 0, 225), anchor="mm", direction="rtl")
-                draw.text((490, 1055), ptxt, font=font_cap, fill=ac_rgb + (255,), anchor="mm", direction="rtl")
+                draw_rtl_caption(draw, ptxt, font_bold, ac_rgb)
             else:
                 lines = [list(enumerate(words))] if len(words) <= 3 else [list(enumerate(words[:(len(words) + 1) // 2])), [(i + (len(words) + 1) // 2, w) for i, w in enumerate(words[(len(words) + 1) // 2:])]]
                 y_base = 1055 if len(lines) == 1 else 1020
