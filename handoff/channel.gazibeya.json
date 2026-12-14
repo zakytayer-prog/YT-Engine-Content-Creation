@@ -21,6 +21,31 @@
   ],
   "audience": "Not made for kids",
   "cadence": "3/day",
+  "platforms": {
+    "targets": ["youtube_shorts", "tiktok", "instagram_reels"],
+    "same_mp4": true,
+    "publishing": "manual only: no upload and no platform API for any of the three",
+    "captions_file": "output/<id>_<slug>.captions.json",
+    "youtube": {
+      "title_max_chars": 100,
+      "description_max_chars": 5000,
+      "hashtags_in_description_max": 60,
+      "hashtags_shown_by_title": 3,
+      "title_suffix": "#shorts"
+    },
+    "tiktok": {
+      "caption_max_chars": 2200,
+      "caption_target_chars": 300,
+      "hashtags": "3-5, inside the caption",
+      "shorts_tag": false
+    },
+    "instagram": {
+      "caption_max_chars": 2200,
+      "caption_target_chars": 300,
+      "hashtags_max": 5,
+      "shorts_tag": false
+    }
+  },
   "motion_fx": {
     "rain": false,
     "bokeh": true,
@@ -29,6 +54,7 @@
   "_todo": [
     "font_bold and font_regular must point at an Arabic-capable face installed in assets/fonts/. The Liberation paths in the other channel configs have no Arabic glyphs, so captions and the watermark render as empty boxes.",
     "music_track must point at a licensed music bed. Nothing in this repo provides one. Ask the owner for the file; do not ship a placeholder bed.",
-    "lead_hashtag_rules are matched by substring against the Arabic title and script, so keep the keywords Arabic."
+    "lead_hashtag_rules are matched by substring against the Arabic title and script, so keep the keywords Arabic.",
+    "platforms.* are the published text limits for the three platforms, read 2026-12-14. They change without notice; re-check before the first real post. auto_hashtag_title and its #shorts suffix are YouTube only, the TikTok and Instagram captions come from the captions file."
   ]
 }

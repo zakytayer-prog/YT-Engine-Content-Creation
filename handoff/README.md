@@ -1,8 +1,9 @@
 # Handoff: Gazibeya Academy — 90 Arabic shorts
 
 This folder is everything needed to build the missing generation layer on top of
-`github.com/zakytayer-prog/YT-Engine-Content-Creation` and render 90 shorts. The engine is
-already in the repo; this folder adds the course, the plan, the look, the spec and the prompt.
+`github.com/zakytayer-prog/YT-Engine-Content-Creation` and render 90 shorts for YouTube Shorts,
+TikTok and Instagram Reels. The engine is already in the repo; this folder adds the course, the
+plan, the look, the spec and the prompt.
 
 ## Read in this order
 
@@ -11,7 +12,9 @@ already in the repo; this folder adds the course, the plan, the look, the spec a
    deliberately depart from it.
 3. `plan/shorts.json` (and `plan/shorts.csv`) — the 90 shorts: course day, source moment, format,
    the Egyptian Arabic hook, and the strongest-30 flag.
-4. `PROMPT.md` — the single prompt to paste into Claude Code.
+4. `PLATFORMS.md` — the three platforms: text limits, hashtag conventions, what differs between
+   YouTube Shorts, TikTok and Instagram Reels.
+5. `PROMPT.md` — the single prompt to paste into Claude Code.
 
 ## What the engine already does
 
@@ -46,8 +49,13 @@ This is the work. None of it exists in the repo today.
 - **Thumbnail.** `schedule_pack.csv` lists `<name>_tn.png`; nothing creates that file.
 - **Music.** You supply a licensed bed and set the per-episode offset by hand. Nothing in the
   repo provides one.
-- **Publishing.** Nothing. The schedule pack is meant to be pasted into Studio by hand. In this
-  handoff that is on purpose: files are handed back, not uploaded.
+- **Per-platform captions.** The engine writes one YouTube title and description per short. The
+  TikTok and Instagram captions are new work, and so is the file that collects all three
+  platforms' text for a short: one `output/<id>_<slug>.captions.json` per short (SPEC.md §5.1,
+  PLATFORMS.md).
+- **Publishing.** Nothing. The schedule pack is meant to be pasted into Studio by hand, and the
+  TikTok and Instagram captions pasted from the captions file. In this handoff that is on purpose:
+  files are handed back, not uploaded.
 - **Batch robustness.** One bad episode kills the run. A beat-1 clip under 2s makes the gate
   raise and abort the batch after the `.srt` was already written. No retry, no resume, no record
   of what finished.
@@ -86,6 +94,7 @@ handoff/
 ├── README.md              this file
 ├── SPEC.md                what one episode is: JSON shape, beats, assets, gate, output
 ├── STYLE.md               six house rules + four departures from the teaser
+├── PLATFORMS.md           YouTube Shorts, TikTok and Instagram Reels: limits, hashtags, what differs
 ├── PROMPT.md              the one prompt to paste into Claude Code
 ├── .gitignore             re-includes the mp4/png under handoff/ that the repo ignores
 ├── channel.gazibeya.json  engine channel config starter: rtl, Arabic hashtag rules, TODOs

@@ -1,8 +1,10 @@
 # SPEC — what one short is
 
 One short = one episode JSON + 4 scene images + 4 beat wavs + a music offset. The engine turns
-that into one mp4, one `.srt` and a schedule-pack row. Everything below is what the generator
-layer has to produce, and what the engine will refuse if it does not.
+that into one mp4, one `.srt` and a schedule-pack row. The same mp4 is posted to YouTube Shorts,
+TikTok and Instagram Reels, so the generation layer also writes one captions file per short with
+the text each platform needs (section 5.1). Everything below is what the generator layer has to
+produce, and what the engine will refuse if it does not.
 
 `episodes/example_ep_01.json` is short 1, fully written, and passes the gate. Use it as the
 shape reference for all 90.
@@ -100,6 +102,8 @@ output/
 ├── gzb_001_the_queue.mp4          1080x1920, 30fps, h264 crf24 + AAC 192k, -14 LUFS
 ├── gzb_001_the_queue.srt          clause-level captions
 ├── gzb_001_the_queue_tn.png       thumbnail — the new layer produces this
+├── gzb_001_the_queue.captions.json  YouTube, TikTok and Instagram text — the new layer
+│                                  produces this, the engine does not (section 5.1)
 ├── schedule_pack.csv              one row per episode
 ├── schedule_pack.md               same, readable
 └── manifest.jsonl                 one line per attempt — the new layer writes this
@@ -115,6 +119,48 @@ episodes/
 `write_schedule_pack` runs once at the end of `run()` over the list it was handed. If the queue
 calls the pipeline one episode at a time, the pack is overwritten with a single row each time.
 Either render the whole batch in one call at the end, or rebuild the pack from the manifest.
+
+### 5.1 The captions file
+
+`output/<id>_<slug>.captions.json`, one per short, written by the generation layer next to the mp4.
+It is the only place the platform text lives: the schedule pack stays a YouTube artifact, and
+TikTok and Instagram read from here. Nothing reads it back; it is the text a human pastes when
+posting. Shape:
+
+```json
+{
+  "id": "gzb_001",
+  "slug": "screen_1_the_entry_gate",
+  "video": "gzb_001_the_queue.mp4",
+  "youtube": {
+    "title": "#جاذبية ليه بتتوتر لما بنت حلوة تدخل المكان؟ #shorts",
+    "description": "the episode description, with its hashtags",
+    "tags": "جاذبية, ثقة بالنفس, تطوير الذات, علم نفس",
+    "pinned_comment": "انت واقف في الطابور، ولا ماشي جنبها؟ 👇"
+  },
+  "tiktok": {
+    "caption": "first line is the hook, then the tags",
+    "hashtags": ["#جاذبية", "#علم_نفس", "#تطوير_الذات"],
+    "char_count": 141
+  },
+  "instagram": {
+    "caption": "first line is the hook, then the tags",
+    "hashtags": ["#جاذبية", "#علم_نفس", "#تطوير_الذات"],
+    "char_count": 148
+  }
+}
+```
+
+Rules:
+
+- `youtube.title` is the string the engine actually writes, after `format_v12_title`, not the raw
+  working title. It has to fit 100 characters with the lead tag and `#shorts` included.
+- `youtube.description` is the episode `description` with its hashtags, first line carrying the
+  hook. YouTube allows 5,000 characters and ignores every hashtag on a video that has more than 60.
+- `tiktok.caption` and `instagram.caption` never contain `#shorts`.
+- `instagram.hashtags` holds at most 5 entries. `tiktok.hashtags` holds 3 to 5.
+- `char_count` is the length of that caption, so a limit breach is visible without recounting.
+- One file per short, slug matching the mp4. PLATFORMS.md has the per-platform conventions.
 
 ## 6. Queue, retry, manifest
 
@@ -147,3 +193,5 @@ The engine has no batch robustness: a raise anywhere kills the run. The layer ad
 6. Manifest line written with `status: done`.
 7. Frame 1 checked by eye: the hook is on screen, the subject is inside the safe zone, nothing is
    stretched.
+8. The captions file exists, has all three platform blocks, and every caption sits inside its
+   platform's limits (section 5.1).

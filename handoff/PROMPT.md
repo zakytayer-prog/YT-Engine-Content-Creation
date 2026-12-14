@@ -5,28 +5,36 @@ Paste everything below this line into Claude Code, opened at the repo root
 
 ---
 
-You are working in the YT-Engine-Content-Creation repo (Python, V1.2): a YouTube Shorts renderer
-that assembles, captions, masters and packages a short from one episode JSON. A `handoff/` folder
-has been added at the repo root. Read these before writing any code, in this order:
+You are working in the YT-Engine-Content-Creation repo (Python, V1.2): a 9:16 short renderer
+that assembles, captions, masters and packages a short from one episode JSON. Every short goes to
+three platforms, YouTube Shorts, TikTok and Instagram Reels, from the same mp4, so each one ships
+with captions written for all three. A `handoff/` folder has been added at the repo root. Read
+these before writing any code, in this order:
 
 1. `handoff/README.md` — what the engine does, and more importantly what it does not.
 2. `handoff/SPEC.md` — what one episode is: the JSON, the four beats, the assets, the gate, the
    output layout, the queue contract.
 3. `handoff/STYLE.md` — the look: six house rules, and the four places the shorts deliberately
    depart from the reference teaser.
-4. `handoff/plan/shorts.json` — the 90 shorts. `handoff/episodes/example_ep_01.json` is one
+4. `handoff/PLATFORMS.md` — the three platforms: the text each one needs, its limits and its
+   hashtag conventions.
+5. `handoff/plan/shorts.json` — the 90 shorts. `handoff/episodes/example_ep_01.json` is one
    finished episode; treat it as the shape reference.
-5. `handoff/channel.gazibeya.json` — the channel config, with its TODOs.
+6. `handoff/channel.gazibeya.json` — the channel config, with its TODOs.
 
-Your job: build the generation layer the engine is missing, then produce and render all 90 shorts.
+Your job: build the generation layer the engine is missing, then produce and render all 90 shorts,
+with the per-platform captions for each one.
 
 ## Switches, fixed
 
 - Language: Arabic, Egyptian dialect. Captions and voiceover both.
 - Voice: text-to-speech, one voice for all 90.
 - Visuals: AI-generated stills, four per short, 9:16.
-- Output: files handed back in a folder. Do not upload to YouTube, do not call the YouTube Data
-  API, do not schedule anything.
+- Platforms: YouTube Shorts, TikTok and Instagram Reels. One 9:16 mp4 serves all three: no
+  re-render, no re-cut, no second export. What differs per platform is the text around it.
+- Output: files handed back in a folder. Do not upload to YouTube, TikTok or Instagram, do not
+  call the YouTube Data API or any TikTok or Instagram API, do not schedule anything. The
+  captions are handed back as files and a human posts them.
 
 ## Step 0 — fix two defects first
 
@@ -62,6 +70,21 @@ Run `python handoff/tools/preflight.py handoff/episodes --channel handoff/channe
 until all 90 pass. Do not change the gate thresholds to make a script pass: the script changes,
 not the gate.
 
+## Step 1b — the per-platform captions
+
+One file per short, `output/<id>_<slug>.captions.json`, holding the text each platform needs. The
+shape and the field rules are in SPEC.md §5.1; the conventions are in PLATFORMS.md.
+
+- YouTube: the title the engine actually writes (`#lead_tag <title> #shorts`, 100 characters max)
+  and the description with its hashtags.
+- TikTok: one caption and no title field. The first line is the hook, three to five hashtags at
+  the end, no `#shorts`.
+- Instagram Reels: one caption and no title field. The first line is the hook, at most five
+  hashtags, no `#shorts`.
+- Write the TikTok and Instagram captions as speech, not as the YouTube description pasted twice.
+  Same idea, its own wording.
+- Arabic hashtags first, hashtags on their own line at the end.
+
 ## Step 2 — voice
 
 `tools/tts.py`: one TTS call per beat, Egyptian Arabic, writing `assets/<id>/beat_1.wav` …
@@ -96,7 +119,7 @@ If there is no image key, stop and ask me. Do not substitute stock photos or fla
 ## Step 5 — run it
 
 Prove it on `gzb_001` first. Render it, measure loudness with ffmpeg, check frame 1 by eye, and
-send me the mp4, the `.srt` and two stills. After I say go, run all 90.
+send me the mp4, the `.srt`, the captions file and two stills. After I say go, run all 90.
 
 ## Environment and what to ask for
 
@@ -114,6 +137,12 @@ YouTube renamed its "repetitious content" policy to "inauthentic content" in Jul
 covers mass-produced, templated uploads. Ninety shorts from one template is exactly the shape it
 targets. That is why every short has to carry its own argument from its own moment of the course.
 If two scripts come out interchangeable, rewrite one of them.
+
+TikTok and Instagram police the same thing under their own rules. TikTok's Community Guidelines
+put unoriginal content and re-uploads under "Unoriginal Content and Intellectual Property Rights",
+and Instagram's Recommendations Guidelines downrank unoriginal and repetitive posts. So the same
+short does not go out with the same words three times: each platform's caption is written on its
+own, from the same idea. PLATFORMS.md has the detail.
 
 ## Done
 
