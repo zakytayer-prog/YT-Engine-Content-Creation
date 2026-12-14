@@ -1,0 +1,43 @@
+{
+  "id": "gzb_074",
+  "slug": "screen_2_the_supermarket_and_the_desert",
+  "title": "نفس البنت، تمنين مختلفين",
+  "publish_time": "Day 25 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "شوكولاتة ولا مية؟",
+  "subject_setup": "A split frame: a bright supermarket aisle of endless chocolate bars on one side, a single water bottle in sand on the other",
+  "focal_tension": "The lone water bottle half buried in the sand",
+  "stamp": "SUPERMARKET OR DESERT",
+  "labels": [
+    "INSIGHT",
+    "SCARCITY",
+    "ABUNDANCE",
+    "CHECK"
+  ],
+  "beats": [
+    "شوكولاتة في سوبر ماركت، ولا مية في الصحرا؟",
+    "الشوكولاتة جنبها تسعة وتسعين نوع، وممكن تسيبها وتاخد غيرها. المية في الصحرا هي كل حاجة.",
+    "نفس البنت ممكن تبقى دي أو دي. وإنت اللي بتقرر إنت مين فيهم، مش هي.",
+    "البنت اللي في بالك: شوكولاتة، ولا مية؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_074/beat_1.wav",
+    "assets/gzb_074/beat_2.wav",
+    "assets/gzb_074/beat_3.wav",
+    "assets/gzb_074/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_074/scene_01.jpg",
+    "assets/gzb_074/scene_02.jpg",
+    "assets/gzb_074/scene_03.jpg",
+    "assets/gzb_074/scene_04.jpg"
+  ],
+  "music_offset": 91.1,
+  "description": "شوكولاتة في سوبر ماركت جنبها ٩٩ نوع، ولا إزازة مية في الصحرا؟ نفس البنت، وإنت اللي بتقرر إنت مين فيهم. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+  "pinned_comment": "البنت اللي في بالك: شوكولاتة، ولا مية؟ 👇",
+  "course_day": 8,
+  "source_moment": "Screen 2, the supermarket and the desert"
+}

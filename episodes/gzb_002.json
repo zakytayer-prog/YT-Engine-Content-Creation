@@ -1,0 +1,43 @@
+{
+  "id": "gzb_002",
+  "slug": "screen_2_identity_intake_and_its_five_questi",
+  "title": "سؤال واحد بيكشفك قدام نفسك",
+  "publish_time": "Day 01 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "moment_of_shock",
+  "thumbnail_text": "بتحس بإيه؟",
+  "subject_setup": "A man alone at a small cafe table at night, a paper form and a pen in front of him, warm bokeh behind",
+  "focal_tension": "The pen hovering a few millimetres above the first empty answer line",
+  "stamp": "IDENTITY INTAKE",
+  "labels": [
+    "QUESTION",
+    "INPUT",
+    "SCAN",
+    "ANSWER"
+  ],
+  "beats": [
+    "خمس أسئلة هتعرف منها إيه اللي بيوقفك.",
+    "بس لازم تجاوب بصراحة، من غير ما تجمّل نفسك. أولهم بسيط جداً.",
+    "لو بنت حلوة دخلت المكان دلوقتي، إيه أول حاجة بتحسها في جسمك؟ مش في دماغك، في جسمك.",
+    "جاوب في سرك قبل ما تكمل. حسيت بحاجة، ولا محستش؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_002/beat_1.wav",
+    "assets/gzb_002/beat_2.wav",
+    "assets/gzb_002/beat_3.wav",
+    "assets/gzb_002/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_002/scene_01.jpg",
+    "assets/gzb_002/scene_02.jpg",
+    "assets/gzb_002/scene_03.jpg",
+    "assets/gzb_002/scene_04.jpg"
+  ],
+  "music_offset": 13.7,
+  "description": "خمس أسئلة لو جاوبتها بصراحة هتعرف إيه اللي بيوقفك. أولهم: لو بنت حلوة دخلت المكان، بتحس بإيه؟ #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+  "pinned_comment": "لما بنت حلوة بتدخل المكان: بتحس بحاجة في جسمك، ولا لأ؟ 👇",
+  "course_day": 1,
+  "source_moment": "Screen 2, Identity Intake and its five questions"
+}

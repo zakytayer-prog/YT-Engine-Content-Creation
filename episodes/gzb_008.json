@@ -1,0 +1,43 @@
+{
+  "id": "gzb_008",
+  "slug": "screen_6_the_quiz_on_watching_versus_suppres",
+  "title": "ليه الخوف بيكبر لما تكتمه؟",
+  "publish_time": "Day 03 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "راقبه",
+  "subject_setup": "A clenched fist pressing down on the lid of a boiling pot on a dark stove, steam escaping the edges",
+  "focal_tension": "A thin jet of steam forcing its way out from under the fingers",
+  "stamp": "WATCH VS SUPPRESS",
+  "labels": [
+    "INPUT",
+    "SUPPRESS",
+    "WATCH",
+    "CHECK"
+  ],
+  "beats": [
+    "اللي بيكبت الخوف جواه بيكبّره أكتر.",
+    "كل ما تقول لنفسك متخافش، جسمك بيسمع إن في خطر حقيقي، فبيزوّد الخوف بدل ما يهديه.",
+    "واللي بيراقبه بيهدى. بيقول لنفسه: أهو، قلبي بيدق، وده عادي. ويسيبه يعدي لوحده.",
+    "إنت بتكتم الخوف، ولا بتتفرج عليه؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_008/beat_1.wav",
+    "assets/gzb_008/beat_2.wav",
+    "assets/gzb_008/beat_3.wav",
+    "assets/gzb_008/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_008/scene_01.jpg",
+    "assets/gzb_008/scene_02.jpg",
+    "assets/gzb_008/scene_03.jpg",
+    "assets/gzb_008/scene_04.jpg"
+  ],
+  "music_offset": 95.9,
+  "description": "اللي بيكبت الخوف بيكبره، واللي بيراقبه بيهدى. الفرق ده هو أول يوم في الأكاديمية. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+  "pinned_comment": "لما بتخاف: بتكتم، ولا بتتفرج؟ 👇",
+  "course_day": 1,
+  "source_moment": "Screen 6, the quiz on watching versus suppressing"
+}

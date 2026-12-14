@@ -1,0 +1,43 @@
+{
+  "id": "gzb_037",
+  "slug": "daily_weapon_flipping_the_frame",
+  "title": "مين ماسك القعدة؟",
+  "publish_time": "Day 13 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "forensic_expose",
+  "thumbnail_text": "مايل لقدام",
+  "subject_setup": "Two people at a cafe table seen from across the street through a window, one leaning far forward, one sitting back",
+  "focal_tension": "The gap between the leaning man's chest and the table edge",
+  "stamp": "FLIPPING THE FRAME",
+  "labels": [
+    "WEAPON",
+    "OBSERVE",
+    "FRAME",
+    "CHECK"
+  ],
+  "beats": [
+    "بص على أي اتنين قاعدين في كافيه.",
+    "مش على كلامهم، على أجسامهم. مين مايل لقدام، ومين قاعد مسنود لورا ومرتاح.",
+    "اللي مايل بجسمه ناحية التاني هو اللي ماسك أقل من نص الإطار. جسمه بيطلب، والتاني بيدي.",
+    "آخر قعدة ليك: كنت مايل لقدام، ولا مسنود لورا؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_037/beat_1.wav",
+    "assets/gzb_037/beat_2.wav",
+    "assets/gzb_037/beat_3.wav",
+    "assets/gzb_037/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_037/scene_01.jpg",
+    "assets/gzb_037/scene_02.jpg",
+    "assets/gzb_037/scene_03.jpg",
+    "assets/gzb_037/scene_04.jpg"
+  ],
+  "music_offset": 89.2,
+  "description": "بص على أي اتنين قاعدين في كافيه. اللي مايل بجسمه ناحية التاني هو اللي ماسك أقل من نص الإطار. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+  "pinned_comment": "آخر قعدة: كنت مايل لقدام، ولا مسنود لورا؟ 👇",
+  "course_day": 4,
+  "source_moment": "Daily weapon, flipping the frame"
+}

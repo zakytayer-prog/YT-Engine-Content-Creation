@@ -1,0 +1,43 @@
+{
+  "id": "gzb_024",
+  "slug": "screen_2_first_experiences_as_false_evidence",
+  "title": "دليل على إيه بالظبط؟",
+  "publish_time": "Day 08 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "forensic_expose",
+  "thumbnail_text": "مرة واحدة",
+  "subject_setup": "A school corridor at dusk, a teenage boy standing alone by the lockers, a group laughing far down the hall",
+  "focal_tension": "A single evidence tag lying on the floor at the boy's feet",
+  "stamp": "FALSE EVIDENCE",
+  "labels": [
+    "MEMORY",
+    "EVIDENCE",
+    "VERDICT",
+    "CHECK"
+  ],
+  "beats": [
+    "مرة واحدة اتكلمت واتضحك عليك.",
+    "ودماغك خزّنتها دليل. وبقت تطلعها كل ما تيجي تتكلم: فاكر اللي حصل؟",
+    "طب دليل على إيه بالظبط؟ إنك كنت صغير وانت بتجرب. ده كل اللي بتثبته.",
+    "لسه بتصدق الدليل ده، ولا شفت قد إيه هو ضعيف؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_024/beat_1.wav",
+    "assets/gzb_024/beat_2.wav",
+    "assets/gzb_024/beat_3.wav",
+    "assets/gzb_024/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_024/scene_01.jpg",
+    "assets/gzb_024/scene_02.jpg",
+    "assets/gzb_024/scene_03.jpg",
+    "assets/gzb_024/scene_04.jpg"
+  ],
+  "music_offset": 12.1,
+  "description": "مرة واحدة اتكلمت واتضحك عليك، ودماغك خزنتها دليل. دليل على إيه بالظبط؟ إنك كنت صغير وانت بتجرب. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+  "pinned_comment": "الذكرى دي: دليل عليك، ولا على إنك كنت صغير؟ 👇",
+  "course_day": 3,
+  "source_moment": "Screen 2, first experiences as false evidence"
+}

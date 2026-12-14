@@ -1,0 +1,43 @@
+{
+  "id": "gzb_087",
+  "slug": "framework_3_leading_the_interaction",
+  "title": "بطل تسألها إيه رأيك نخرج",
+  "publish_time": "Day 29 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "عندي وقت",
+  "subject_setup": "A small restaurant table set for two by a window, a reserved card in front of the empty chairs",
+  "focal_tension": "The reserved card standing upright at the centre of the table",
+  "stamp": "LEADING",
+  "labels": [
+    "FRAMEWORK",
+    "ASK",
+    "LEAD",
+    "CHECK"
+  ],
+  "beats": [
+    "بطّل تقولها إيه رأيك نخرج؟",
+    "السؤال ده بيرمي عليها كل القرار والتخطيط، وبيقولها إنك مستني موافقتها على كل خطوة.",
+    "قولها: عندي وقت يوم الخميس بعد سبعة، تعرفي مطعم كذا؟ ده مش تحكم، ده اتجاه واضح.",
+    "إنت بتسأل، ولا بتقترح وتسيبلها الرد؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_087/beat_1.wav",
+    "assets/gzb_087/beat_2.wav",
+    "assets/gzb_087/beat_3.wav",
+    "assets/gzb_087/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_087/scene_01.jpg",
+    "assets/gzb_087/scene_02.jpg",
+    "assets/gzb_087/scene_03.jpg",
+    "assets/gzb_087/scene_04.jpg"
+  ],
+  "music_offset": 67.2,
+  "description": "بدل ما تقولها إيه رأيك نخرج، قولها: عندي وقت يوم الخميس بعد ٧، تعرفي مطعم كذا؟ ده مش تحكم، ده اتجاه. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+  "pinned_comment": "لما تعزمها: بتسأل، ولا بتقترح؟ 👇",
+  "course_day": 9,
+  "source_moment": "Framework 3, leading the interaction"
+}

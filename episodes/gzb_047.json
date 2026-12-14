@@ -1,0 +1,43 @@
+{
+  "id": "gzb_047",
+  "slug": "daily_weapon_the_unfinished_story",
+  "title": "القصة الناقصة أقوى",
+  "publish_time": "Day 16 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "forensic_expose",
+  "thumbnail_text": "هكملها بكره",
+  "subject_setup": "An open book lying face down on a cafe table at night, a bookmark sticking out halfway through",
+  "focal_tension": "The bookmark ribbon hanging off the edge of the table",
+  "stamp": "UNFINISHED STORY",
+  "labels": [
+    "WEAPON",
+    "CUT",
+    "EFFECT",
+    "CHECK"
+  ],
+  "beats": [
+    "أنا هكملها بكره، دلوقتي مش وقتها.",
+    "قول الجملة دي وانت في نص قصة حلوة، في اللحظة اللي هي فيها عايزة تعرف حصل إيه.",
+    "القصة الناقصة بتفضل شغالة في دماغها بعد ما تمشي. والقصة الكاملة بتخلص مكانها.",
+    "إنت بتحكي للآخر، ولا بتعرف تقف في النص؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_047/beat_1.wav",
+    "assets/gzb_047/beat_2.wav",
+    "assets/gzb_047/beat_3.wav",
+    "assets/gzb_047/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_047/scene_01.jpg",
+    "assets/gzb_047/scene_02.jpg",
+    "assets/gzb_047/scene_03.jpg",
+    "assets/gzb_047/scene_04.jpg"
+  ],
+  "music_offset": 24.2,
+  "description": "أنا هكملها بكره، دلوقتي مش وقتها. القصة الناقصة أقوى من القصة الكاملة. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+  "pinned_comment": "إنت بتحكي القصة للآخر، ولا بتعرف تقف في النص؟ 👇",
+  "course_day": 5,
+  "source_moment": "Daily weapon, the unfinished story"
+}

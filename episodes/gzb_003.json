@@ -1,0 +1,43 @@
+{
+  "id": "gzb_003",
+  "slug": "screen_3_the_two_circle_animation",
+  "title": "اللي بيحصل في جسمك مش إنت",
+  "publish_time": "Day 01 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "x_ray_cutaway",
+  "thumbnail_text": "دايرتين",
+  "subject_setup": "Two thin glowing rings drawn in light over a dark city rooftop at night, a man standing between them",
+  "focal_tension": "The small gap of black space where the two rings almost touch but do not",
+  "stamp": "TWO CIRCLES",
+  "labels": [
+    "INPUT",
+    "REACTION",
+    "SEPARATION",
+    "CHECK"
+  ],
+  "beats": [
+    "في فرق بينك وبين اللي بيحصل في جسمك.",
+    "لما واحدة حلوة تقرب، قلبك بيدق وإيدك بتعرق. ده رد فعل، مش قرار.",
+    "إنت الدايرة اللي بتتفرج، وجسمك الدايرة اللي بتتحرك. الفرق ده أول حاجة هتتعلمها.",
+    "المرة الجاية لما قلبك يدق: هتبقى الدايرة اللي بتتحرك، ولا اللي بتتفرج؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_003/beat_1.wav",
+    "assets/gzb_003/beat_2.wav",
+    "assets/gzb_003/beat_3.wav",
+    "assets/gzb_003/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_003/scene_01.jpg",
+    "assets/gzb_003/scene_02.jpg",
+    "assets/gzb_003/scene_03.jpg",
+    "assets/gzb_003/scene_04.jpg"
+  ],
+  "music_offset": 27.4,
+  "description": "في فرق بينك وبين اللي بيحصل في جسمك لما واحدة حلوة تقرب. الفرق ده هو أول حاجة هتتعلمها. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+  "pinned_comment": "إنت الدايرة اللي بتتحرك، ولا اللي بتتفرج؟ 👇",
+  "course_day": 1,
+  "source_moment": "Screen 3, the two-circle animation"
+}

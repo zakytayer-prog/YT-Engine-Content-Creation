@@ -1,0 +1,43 @@
+{
+  "id": "gzb_066",
+  "slug": "screen_5_you_will_fail_first",
+  "title": "أول أسبوع هتفشل",
+  "publish_time": "Day 22 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "moment_of_shock",
+  "thumbnail_text": "١٠٠٪",
+  "subject_setup": "A boxer sitting on the canvas in an empty gym, gloves on, one hand on the rope, looking up",
+  "focal_tension": "His eyes clear and focused despite being knocked down",
+  "stamp": "YOU WILL FAIL FIRST",
+  "labels": [
+    "WARNING",
+    "FAIL",
+    "SEE",
+    "CHECK"
+  ],
+  "beats": [
+    "في أول أسبوع هتفشل أكتر ما هتنجح.",
+    "١٠٠٪. هتلاقي نفسك عملت رد الفعل القديم، وبعدها بس هتاخد بالك إنك عملته.",
+    "وده مش هزيمة. ده أول مرة في حياتك بتشوف البرنامج وهو شغال. قبل كده ما كنتش بتشوفه خالص.",
+    "لما تفشل: هتبطل، ولا هتعتبرها أول مرة تشوف؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_066/beat_1.wav",
+    "assets/gzb_066/beat_2.wav",
+    "assets/gzb_066/beat_3.wav",
+    "assets/gzb_066/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_066/scene_01.jpg",
+    "assets/gzb_066/scene_02.jpg",
+    "assets/gzb_066/scene_03.jpg",
+    "assets/gzb_066/scene_04.jpg"
+  ],
+  "music_offset": 82.5,
+  "description": "في أول أسبوع هتفشل أكتر ما هتنجح. ١٠٠٪. وده مش هزيمة، ده أول مرة بتشوف. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+  "pinned_comment": "لما تفشل أول أسبوع: هتبطل، ولا هتكمل؟ 👇",
+  "course_day": 7,
+  "source_moment": "Screen 5, you will fail first"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gzb_025",
+  "slug": "screen_3_the_compassion_mirror",
+  "title": "لو الطفل ده جالك دلوقتي",
+  "publish_time": "Day 09 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "moment_of_shock",
+  "thumbnail_text": "عشر سنين",
+  "subject_setup": "A grown man kneeling in a dim hallway at eye level with a ten-year-old boy, the boy's face in soft shadow",
+  "focal_tension": "The man's hand stopped in mid-air halfway to the boy's shoulder",
+  "stamp": "COMPASSION MIRROR",
+  "labels": [
+    "QUESTION",
+    "MEMORY",
+    "MIRROR",
+    "CHECK"
+  ],
+  "beats": [
+    "الطفل اللي عنده عشر سنين جالك دلوقتي.",
+    "نفس الطفل اللي اتربى في نفس البيت، واتعلم نفس الحاجات، وشاف نفس اللي انت شفته.",
+    "هتلومه إنه خاف؟ إنه سكت؟ إنه حاول يرضي الكل عشان يتحب؟ ولا هتفهمه؟",
+    "هتلومه على اللي عمله، ولا هتطبطب عليه؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_025/beat_1.wav",
+    "assets/gzb_025/beat_2.wav",
+    "assets/gzb_025/beat_3.wav",
+    "assets/gzb_025/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_025/scene_01.jpg",
+    "assets/gzb_025/scene_02.jpg",
+    "assets/gzb_025/scene_03.jpg",
+    "assets/gzb_025/scene_04.jpg"
+  ],
+  "music_offset": 25.8,
+  "description": "لو الطفل اللي عنده عشر سنين، اللي اتربى في نفس البيت، جالك دلوقتي — هتلومه على حاجة؟ #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+  "pinned_comment": "لو الطفل ده جالك: هتلومه، ولا هتطبطب عليه؟ 👇",
+  "course_day": 3,
+  "source_moment": "Screen 3, the Compassion Mirror"
+}

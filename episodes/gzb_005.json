@@ -1,0 +1,43 @@
+{
+  "id": "gzb_005",
+  "slug": "screen_3_the_planet_that_does_not_react",
+  "title": "الكوكب مش بيجري ورا حد",
+  "publish_time": "Day 02 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "الثقل",
+  "subject_setup": "A single dark planet with a faint warm rim of light, small stones and dust slowly orbiting it in black space",
+  "focal_tension": "One small glowing stone at the moment it bends its path toward the planet",
+  "stamp": "THE PLANET",
+  "labels": [
+    "INPUT",
+    "PHYSICS",
+    "GRAVITY",
+    "CHECK"
+  ],
+  "beats": [
+    "الكوكب مش بيتأثر بالنجوم اللي حواليه.",
+    "مش بيجري وراهم، ولا بيغير مكانه عشان حد يشوفه. هو ثابت في مكانه.",
+    "ثقله هو اللي بيخلي كل حاجة تلف حواليه. مش لأنه بيشد، لأنه موجود بجد.",
+    "وإنت دلوقتي: إنت الكوكب، ولا الحجر اللي بيلف؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_005/beat_1.wav",
+    "assets/gzb_005/beat_2.wav",
+    "assets/gzb_005/beat_3.wav",
+    "assets/gzb_005/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_005/scene_01.jpg",
+    "assets/gzb_005/scene_02.jpg",
+    "assets/gzb_005/scene_03.jpg",
+    "assets/gzb_005/scene_04.jpg"
+  ],
+  "music_offset": 54.8,
+  "description": "الكوكب مش بيتأثر بالنجوم اللي حواليه. ثقله هو اللي بيخلي كل حاجة تلف حواليه. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+  "pinned_comment": "إنت الكوكب، ولا الحجر اللي بيلف حوالين غيره؟ 👇",
+  "course_day": 1,
+  "source_moment": "Screen 3, the planet that does not react"
+}

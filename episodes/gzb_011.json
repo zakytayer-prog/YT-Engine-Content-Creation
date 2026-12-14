@@ -1,0 +1,43 @@
+{
+  "id": "gzb_011",
+  "slug": "screen_2_validation_seeking",
+  "title": "إنت بترد على سؤال محدش سأله",
+  "publish_time": "Day 04 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "mask_slip",
+  "thumbnail_text": "مرضي عني؟",
+  "subject_setup": "A man in a meeting room laughing politely with colleagues, the scene lit by a cold window",
+  "focal_tension": "His smile holding while his eyes flick sideways to check one person's face",
+  "stamp": "VALIDATION SEEKING",
+  "labels": [
+    "PROGRAMMING",
+    "INPUT",
+    "LOOP",
+    "CHECK"
+  ],
+  "beats": [
+    "في سؤال بيتسأل جواك في كل موقف.",
+    "من غير ما تاخد بالك، ومن غير ما حد ينطقه: هل أنا مرضي عني؟",
+    "وإنت بترد عليه طول الوقت. بالضحكة، بالموافقة، بالكلمة اللي بتلطّفها. كل ده رد.",
+    "النهارده بالذات: رديت على السؤال ده، ولا سبته يعدي؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_011/beat_1.wav",
+    "assets/gzb_011/beat_2.wav",
+    "assets/gzb_011/beat_3.wav",
+    "assets/gzb_011/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_011/scene_01.jpg",
+    "assets/gzb_011/scene_02.jpg",
+    "assets/gzb_011/scene_03.jpg",
+    "assets/gzb_011/scene_04.jpg"
+  ],
+  "music_offset": 36.0,
+  "description": "في سؤال بيتسأل جواك في كل موقف من غير ما تاخد بالك: هل أنا مرضي عني؟ وإنت بترد عليه طول الوقت. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+  "pinned_comment": "النهارده: رديت على سؤال «أنا مرضي عني؟» ولا لأ؟ 👇",
+  "course_day": 2,
+  "source_moment": "Screen 2, Validation Seeking"
+}

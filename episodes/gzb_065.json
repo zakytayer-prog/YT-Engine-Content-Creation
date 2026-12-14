@@ -1,0 +1,43 @@
+{
+  "id": "gzb_065",
+  "slug": "screen_4_choose_rather_than_choose_correctly",
+  "title": "مش مطلوب منك تختار الصح",
+  "publish_time": "Day 22 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "بوعي",
+  "subject_setup": "Two identical doors side by side in a dark corridor, a man standing between them with his hand on one handle",
+  "focal_tension": "His hand turning the handle slowly",
+  "stamp": "JUST CHOOSE",
+  "labels": [
+    "INSIGHT",
+    "PRESSURE",
+    "WIN",
+    "CHECK"
+  ],
+  "beats": [
+    "مش مطلوب منك تختار الصح. مطلوب تختار.",
+    "معظمنا بيتجمد لأنه خايف ياخد القرار الغلط، فمبيختارش خالص، والبرنامج يختار بداله.",
+    "حتى لو اخترت نفس الحاجة الأوتوماتيكية بس وانت واعي إنك اخترتها، ده انتصار.",
+    "النهارده: إنت اخترت بنفسك، ولا البرنامج اختار بدالك؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_065/beat_1.wav",
+    "assets/gzb_065/beat_2.wav",
+    "assets/gzb_065/beat_3.wav",
+    "assets/gzb_065/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_065/scene_01.jpg",
+    "assets/gzb_065/scene_02.jpg",
+    "assets/gzb_065/scene_03.jpg",
+    "assets/gzb_065/scene_04.jpg"
+  ],
+  "music_offset": 68.8,
+  "description": "مش مطلوب منك تختار الصح، مطلوب إنك تختار. حتى لو اخترت نفس الأوتوماتيك بس بوعي، ده انتصار. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+  "pinned_comment": "النهارده: إنت اخترت، ولا البرنامج اختار بدالك؟ 👇",
+  "course_day": 7,
+  "source_moment": "Screen 4, choose rather than choose correctly"
+}

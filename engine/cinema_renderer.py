@@ -153,7 +153,7 @@ def render_cinema_video(
 
     font_cap = ImageFont.truetype(font_bold, 56)
     font_brand = ImageFont.truetype(font_reg, 22)
-    font_stamp = ImageFont.truetype(font_bold, 24)
+    font_stamp = ImageFont.truetype(channel_cfg.get("font_label", font_bold), 24)
     font_hud = ImageFont.truetype(font_bold, 34)
     logo_stamp = Image.open(logo_path).convert("RGBA").resize((76, 76), Image.Resampling.LANCZOS) if logo_path else None
 

@@ -1,0 +1,43 @@
+{
+  "id": "gzb_016",
+  "slug": "daily_weapon_the_law_of_assumption",
+  "title": "بطّل تسألها بتحبي السفر",
+  "publish_time": "Day 06 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "الافتراض",
+  "subject_setup": "A worn leather backpack and a paper map with a coffee cup on a wooden table near a window",
+  "focal_tension": "A small handwritten circle on the map, far from the marked tourist spots",
+  "stamp": "LAW OF ASSUMPTION",
+  "labels": [
+    "WEAPON",
+    "INTERVIEW",
+    "ASSUME",
+    "CHECK"
+  ],
+  "beats": [
+    "بطّل تسألها أسئلة الإنترفيو دي.",
+    "بتحبي السفر؟ سؤال بيخليها ترد بأه أو لأ، وبس. وبيحسسها إنها في مقابلة شغل.",
+    "قولها بدل كده: شكلك من النوع اللي بيسافر ومش بيروح الأماكن السياحية. لو غلط، هي هتصححلك.",
+    "إنت لسه بتسأل، ولا هتبدأ تفترض؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_016/beat_1.wav",
+    "assets/gzb_016/beat_2.wav",
+    "assets/gzb_016/beat_3.wav",
+    "assets/gzb_016/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_016/scene_01.jpg",
+    "assets/gzb_016/scene_02.jpg",
+    "assets/gzb_016/scene_03.jpg",
+    "assets/gzb_016/scene_04.jpg"
+  ],
+  "music_offset": 3.5,
+  "description": "بدل ما تسألها بتحبي السفر، قولها: إنتي شكلك من النوع اللي بيسافر ومش بيروح الأماكن السياحية. لو غلط، هي هتصححلك. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+  "pinned_comment": "هتفضل تسأل أسئلة الإنترفيو، ولا هتجرب الافتراض؟ 👇",
+  "course_day": 2,
+  "source_moment": "Daily weapon, the law of assumption"
+}

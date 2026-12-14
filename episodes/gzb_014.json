@@ -1,0 +1,43 @@
+{
+  "id": "gzb_014",
+  "slug": "screen_3_the_mirror_moment",
+  "title": "آخر مرة انكمشت فيها",
+  "publish_time": "Day 05 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "moment_of_shock",
+  "thumbnail_text": "المراية",
+  "subject_setup": "A man in front of a bathroom mirror at night, only one weak bulb on, the edges of the room black",
+  "focal_tension": "His reflection a beat late, still looking down while he looks up",
+  "stamp": "MIRROR MOMENT",
+  "labels": [
+    "QUESTION",
+    "MEMORY",
+    "SCAN",
+    "CHECK"
+  ],
+  "beats": [
+    "فاكر آخر مرة انكمشت فيها؟",
+    "مش محتاج تحلل، ولا تلوم نفسك. افتكر اللحظة بس، زي ما حصلت بالظبط.",
+    "واسأل سؤال واحد: أنهي برنامج كان شغال ساعتها؟ طلب الرضا؟ المقارنة؟ ولا الفيلم؟",
+    "عرفت أنهي برنامج كان شغال ساعتها، ولا لسه مش متأكد؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_014/beat_1.wav",
+    "assets/gzb_014/beat_2.wav",
+    "assets/gzb_014/beat_3.wav",
+    "assets/gzb_014/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_014/scene_01.jpg",
+    "assets/gzb_014/scene_02.jpg",
+    "assets/gzb_014/scene_03.jpg",
+    "assets/gzb_014/scene_04.jpg"
+  ],
+  "music_offset": 77.1,
+  "description": "فاكر آخر مرة انكمشت فيها؟ مش محتاج تحلل. سؤال واحد: أنهي برنامج كان شغال؟ #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+  "pinned_comment": "آخر مرة انكمشت فيها: أنهي برنامج كان شغال؟ 👇",
+  "course_day": 2,
+  "source_moment": "Screen 3, the Mirror Moment"
+}

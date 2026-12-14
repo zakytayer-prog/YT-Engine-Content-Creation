@@ -1,0 +1,43 @@
+{
+  "id": "gzb_062",
+  "slug": "screen_2_the_gap",
+  "title": "المسافة اللي بتفرق بين العبد والحر",
+  "publish_time": "Day 21 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "forensic_expose",
+  "thumbnail_text": "ميكروثانية",
+  "subject_setup": "Two hands almost touching in front of a black background, a thin bright line of space between the fingertips",
+  "focal_tension": "The thin bright gap between the two fingertips",
+  "stamp": "THE GAP",
+  "labels": [
+    "INSIGHT",
+    "GAP",
+    "STRETCH",
+    "CHECK"
+  ],
+  "beats": [
+    "في مسافة بين اللي بتحسه واللي بتعمله.",
+    "المسافة دي عند معظم الناس ميكروثانية. جسمك يحس، وإنت تتصرف على طول من غير ما تختار.",
+    "لو كبّرتها لثانية واحدة بس، بتبقى حر. ثانية كفاية إنك تشوف، وبعدين تقرر إنت.",
+    "المسافة عندك دلوقتي: ميكروثانية، ولا ثانية؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_062/beat_1.wav",
+    "assets/gzb_062/beat_2.wav",
+    "assets/gzb_062/beat_3.wav",
+    "assets/gzb_062/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_062/scene_01.jpg",
+    "assets/gzb_062/scene_02.jpg",
+    "assets/gzb_062/scene_03.jpg",
+    "assets/gzb_062/scene_04.jpg"
+  ],
+  "music_offset": 27.7,
+  "description": "بين اللي بيحصل في جسمك واللي بتعمله في ميكروثانية. لو كبّرتها لثانية واحدة، بتبقى حر. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+  "pinned_comment": "المسافة عندك: ميكروثانية، ولا ثانية؟ 👇",
+  "course_day": 7,
+  "source_moment": "Screen 2, the gap"
+}

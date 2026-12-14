@@ -1,0 +1,43 @@
+{
+  "id": "gzb_080",
+  "slug": "insight_five_seconds_and_five_signals",
+  "title": "أول خمس ثواني",
+  "publish_time": "Day 27 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "x_ray_cutaway",
+  "thumbnail_text": "بتقراك",
+  "subject_setup": "A man approaching a woman at a bookshop shelf, seen from behind her shoulder, his figure softly lit",
+  "focal_tension": "Her eyes, sharp in focus, reading him as he steps closer",
+  "stamp": "FIVE SIGNALS",
+  "labels": [
+    "INSIGHT",
+    "SCAN",
+    "SIGNALS",
+    "CHECK"
+  ],
+  "beats": [
+    "في أول خمس ثواني هي بتقرا خمس حاجات.",
+    "نفَسك، وجسمك، ونظرتك، وصوتك، وسرعة كلامك. كل ده قبل ما تفهم إنت قلت إيه.",
+    "لو الخمسة هاديين، أي كلام بعدها هيتسمع. ولو واحد فيهم متوتر، الكلام مش هيلحق ينقذك.",
+    "أنهي واحد فيهم عندك الأضعف: نفسك، ولا صوتك؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_080/beat_1.wav",
+    "assets/gzb_080/beat_2.wav",
+    "assets/gzb_080/beat_3.wav",
+    "assets/gzb_080/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_080/scene_01.jpg",
+    "assets/gzb_080/scene_02.jpg",
+    "assets/gzb_080/scene_03.jpg",
+    "assets/gzb_080/scene_04.jpg"
+  ],
+  "music_offset": 72.3,
+  "description": "في أول خمس ثواني هي بتقرا خمس حاجات: نَفَسك، جسمك، نظرتك، صوتك، وسرعة كلامك. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+  "pinned_comment": "أضعف إشارة عندك: نفسك، جسمك، نظرتك، صوتك، ولا سرعة كلامك؟ 👇",
+  "course_day": 8,
+  "source_moment": "Insight, five seconds and five signals"
+}

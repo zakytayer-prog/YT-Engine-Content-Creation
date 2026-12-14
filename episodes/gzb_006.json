@@ -1,0 +1,43 @@
+{
+  "id": "gzb_006",
+  "slug": "screen_4_the_stillness_audit",
+  "title": "دقيقتين بس من غير موبايل",
+  "publish_time": "Day 02 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "moment_of_shock",
+  "thumbnail_text": "الصوت الداخلي",
+  "subject_setup": "A man sitting on the edge of a bed in a dim room, his phone face down on the floor next to his foot",
+  "focal_tension": "His eyes open wide at the exact moment he notices his own thought",
+  "stamp": "STILLNESS AUDIT",
+  "labels": [
+    "DRILL",
+    "SILENCE",
+    "INPUT",
+    "CHECK"
+  ],
+  "beats": [
+    "دقيقتين من غير موبايل ولا مزيكا.",
+    "هتقعد ساكت في أوضة لوحدك، وتسمع اللي دماغك بتقوله لوحدها. ومعاك ورقة وقلم بس.",
+    "كل جملة تسمعها هتكتبها زي ما هي. اللي هتسمعه هو اللي بيمشيك طول اليوم.",
+    "جربتها النهارده، ولا لسه خايف تسمع؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_006/beat_1.wav",
+    "assets/gzb_006/beat_2.wav",
+    "assets/gzb_006/beat_3.wav",
+    "assets/gzb_006/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_006/scene_01.jpg",
+    "assets/gzb_006/scene_02.jpg",
+    "assets/gzb_006/scene_03.jpg",
+    "assets/gzb_006/scene_04.jpg"
+  ],
+  "music_offset": 68.5,
+  "description": "دقيقتين من غير موبايل ولا مزيكا. هتقعد تسمع اللي دماغك بتقوله، وهتكتبه. اللي هتسمعه هو اللي بيمشيك. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+  "pinned_comment": "جربت الدقيقتين، ولا لسه؟ قولي أول جملة سمعتها 👇",
+  "course_day": 1,
+  "source_moment": "Screen 4, the Stillness Audit"
+}

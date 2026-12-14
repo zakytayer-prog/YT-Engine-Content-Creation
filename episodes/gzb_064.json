@@ -1,0 +1,43 @@
+{
+  "id": "gzb_064",
+  "slug": "screen_4_feel_breathe_choose",
+  "title": "تلات خطوات في ثانيتين",
+  "publish_time": "Day 22 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "stress_test",
+  "thumbnail_text": "تحس تتنفس",
+  "subject_setup": "A man standing at a crossroads of a quiet night street, three faint lines painted on the asphalt ahead of him",
+  "focal_tension": "His foot lifted mid-step above the first painted line",
+  "stamp": "FEEL BREATHE CHOOSE",
+  "labels": [
+    "DRILL",
+    "FEEL",
+    "BREATHE",
+    "CHECK"
+  ],
+  "beats": [
+    "تحس، تتنفس، تختار. تلات خطوات بس.",
+    "تحس اللي بيحصل في جسمك وتسميه. تاخد نفس واحد. وبعدين تختار هتعمل إيه.",
+    "التلاتة بياخدوا ثانيتين، وبيفصلوك عن أي رد فعل أوتوماتيك اتعودت عليه من سنين طويلة.",
+    "هتجربهم في أول موقف بكره الصبح، ولا هتستنى؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_064/beat_1.wav",
+    "assets/gzb_064/beat_2.wav",
+    "assets/gzb_064/beat_3.wav",
+    "assets/gzb_064/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_064/scene_01.jpg",
+    "assets/gzb_064/scene_02.jpg",
+    "assets/gzb_064/scene_03.jpg",
+    "assets/gzb_064/scene_04.jpg"
+  ],
+  "music_offset": 55.1,
+  "description": "تحس، تتنفس، تختار. تلات خطوات بتاخد ثانيتين وبيفصلوك عن أي رد فعل أوتوماتيك. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+  "pinned_comment": "تحس، تتنفس، تختار: هتجربها بكره، ولا لأ؟ 👇",
+  "course_day": 7,
+  "source_moment": "Screen 4, feel, breathe, choose"
+}

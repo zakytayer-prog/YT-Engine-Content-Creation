@@ -1,0 +1,43 @@
+{
+  "id": "gzb_083",
+  "slug": "framework_1_the_mall_example",
+  "title": "اسأل وامشي",
+  "publish_time": "Day 28 · slot 2 · 18:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "زارا فين؟",
+  "subject_setup": "A wide modern mall atrium with an escalator, a man walking away from the camera after a short exchange",
+  "focal_tension": "His back already turned while she is still looking after him",
+  "stamp": "THE MALL",
+  "labels": [
+    "FRAMEWORK",
+    "OPEN",
+    "EXIT",
+    "CHECK"
+  ],
+  "beats": [
+    "في المول، اسأل أحلى واحدة حواليك سؤال.",
+    "سؤال عادي جداً: محل زارا فين؟ تسمع الرد، تقولها شكراً، وتمشي على طول.",
+    "الرد مش مهم، والنتيجة مش مهمة. الفتح نفسه هو الهدف، لأنه بيعلّم جسمك إن القرب مش خطر.",
+    "هتعملها الجمعة الجاية، ولا هتتفرج من بعيد؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_083/beat_1.wav",
+    "assets/gzb_083/beat_2.wav",
+    "assets/gzb_083/beat_3.wav",
+    "assets/gzb_083/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_083/scene_01.jpg",
+    "assets/gzb_083/scene_02.jpg",
+    "assets/gzb_083/scene_03.jpg",
+    "assets/gzb_083/scene_04.jpg"
+  ],
+  "music_offset": 12.4,
+  "description": "في المول، اسأل أحلى واحدة حواليك زارا فين، وامشي. الرد مش مهم، الفتح هو الهدف. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+  "pinned_comment": "هتجربها في المول الجمعة الجاية، ولا لأ؟ 👇",
+  "course_day": 9,
+  "source_moment": "Framework 1, the mall example"
+}

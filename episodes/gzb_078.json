@@ -1,0 +1,43 @@
+{
+  "id": "gzb_078",
+  "slug": "screen_5_scarcity_and_abundance",
+  "title": "الفرق مش في عدد اللي تعرفهم",
+  "publish_time": "Day 26 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "ندرة ولا وفرة",
+  "subject_setup": "The same man photographed twice in the same cafe chair, once hunched over his phone, once leaning back watching the street",
+  "focal_tension": "The phone face down on the table in the second frame",
+  "stamp": "SCARCITY VS ABUNDANCE",
+  "labels": [
+    "INSIGHT",
+    "SAME",
+    "CHOICE",
+    "CHECK"
+  ],
+  "beats": [
+    "نفس الراجل، نفس البنت، نفس الموقف.",
+    "واحد بيحس إنها الوحيدة في الدنيا، والتاني بيحس إنها حد حلو قابله النهارده.",
+    "الفرق بين الندرة والوفرة مش في عدد البنات اللي بتعرفهم. ده اختيار جواك، بتاخده كل يوم.",
+    "النهارده إنت عايش بالندرة، ولا بالوفرة؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_078/beat_1.wav",
+    "assets/gzb_078/beat_2.wav",
+    "assets/gzb_078/beat_3.wav",
+    "assets/gzb_078/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_078/scene_01.jpg",
+    "assets/gzb_078/scene_02.jpg",
+    "assets/gzb_078/scene_03.jpg",
+    "assets/gzb_078/scene_04.jpg"
+  ],
+  "music_offset": 44.9,
+  "description": "نفس الراجل، نفس البنت، نفس الموقف. الفرق بين الندرة والوفرة مش في عدد اللي بتعرفهم، ده اختيار جواك. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+  "pinned_comment": "النهارده: عايش بالندرة، ولا بالوفرة؟ 👇",
+  "course_day": 8,
+  "source_moment": "Screen 5, scarcity and abundance"
+}

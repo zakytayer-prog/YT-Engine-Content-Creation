@@ -1,0 +1,43 @@
+{
+  "id": "gzb_088",
+  "slug": "screen_5_the_messaging_rules",
+  "title": "قاعدتين في الرسايل",
+  "publish_time": "Day 30 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "forensic_expose",
+  "thumbnail_text": "الرسالة التانية",
+  "subject_setup": "A phone screen on a dark table with a single sent message and a second one half typed, the cursor blinking",
+  "focal_tension": "The blinking cursor at the end of the unsent message",
+  "stamp": "MESSAGING RULES",
+  "labels": [
+    "FRAMEWORK",
+    "SPEED",
+    "DOUBLE",
+    "CHECK"
+  ],
+  "beats": [
+    "الرد في ثانية بيقولها إنك فاضي.",
+    "فاضي ومستني، وماسك الموبايل طول اليوم. حتى لو ده مش حقيقي، ده اللي بيوصل.",
+    "والرسالة التانية اللي بتبعتها بعد ما ما ردتش، بتبوّظ كل اللي بنيته في القعدة اللي فاتت.",
+    "إنت بتبعت التانية، ولا بتستنى؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_088/beat_1.wav",
+    "assets/gzb_088/beat_2.wav",
+    "assets/gzb_088/beat_3.wav",
+    "assets/gzb_088/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_088/scene_01.jpg",
+    "assets/gzb_088/scene_02.jpg",
+    "assets/gzb_088/scene_03.jpg",
+    "assets/gzb_088/scene_04.jpg"
+  ],
+  "music_offset": 80.9,
+  "description": "الرد في ثانية بيقولها إنك فاضي، والرسالة التانية اللي بعد ما ردتش بتبوّظ كل اللي بنيته. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+  "pinned_comment": "لو ما ردتش: بتبعت رسالة تانية، ولا بتستنى؟ 👇",
+  "course_day": 9,
+  "source_moment": "Screen 5, the messaging rules"
+}

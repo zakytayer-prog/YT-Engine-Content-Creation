@@ -1,0 +1,43 @@
+{
+  "id": "gzb_058",
+  "slug": "daily_weapon_qualification",
+  "title": "الاهتمام اللي بيتشرط",
+  "publish_time": "Day 20 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "authority_trap",
+  "thumbnail_text": "آخر كتاب",
+  "subject_setup": "A stack of worn books on a cafe table, a woman's hand resting on the top cover",
+  "focal_tension": "A folded page corner sticking out of the top book",
+  "stamp": "QUALIFICATION",
+  "labels": [
+    "WEAPON",
+    "QUESTION",
+    "STANDARD",
+    "CHECK"
+  ],
+  "beats": [
+    "قالتلي بقرا كتير. سألتها: آخر كتاب إيه؟",
+    "فاهماه، ولا بس قريتيه؟ مش امتحان، ومش تريقة. فضول حقيقي عن اللي بتقوله.",
+    "الاهتمام اللي بيتشرط بيتحترم. لما بتسأل بجد، بتقولها إن كلامها ليه وزن عندك، مش أي كلام.",
+    "إنت بتسأل بجد، ولا بتهز راسك وخلاص؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_058/beat_1.wav",
+    "assets/gzb_058/beat_2.wav",
+    "assets/gzb_058/beat_3.wav",
+    "assets/gzb_058/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_058/scene_01.jpg",
+    "assets/gzb_058/scene_02.jpg",
+    "assets/gzb_058/scene_03.jpg",
+    "assets/gzb_058/scene_04.jpg"
+  ],
+  "music_offset": 73.9,
+  "description": "قالتلي بقرا كتير. سألتها: آخر كتاب قريتيه إيه، فاهماه وال بس قريتيه؟ الاهتمام اللي بيتشرط بيتحترم. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+  "pinned_comment": "لما بتتكلم: بتسأل بجد، ولا بتهز راسك؟ 👇",
+  "course_day": 6,
+  "source_moment": "Daily weapon, qualification"
+}

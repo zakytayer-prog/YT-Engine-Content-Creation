@@ -1,0 +1,43 @@
+{
+  "id": "gzb_084",
+  "slug": "framework_1_observation_over_a_pickup_line",
+  "title": "الجملة الذكية بتقفلها",
+  "publish_time": "Day 28 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "forensic_expose",
+  "thumbnail_text": "ملاحظة",
+  "subject_setup": "A woman's hand holding a paperback with a creased spine at a train station, the title hidden by her thumb",
+  "focal_tension": "The heavily creased spine of the book",
+  "stamp": "OBSERVATION",
+  "labels": [
+    "FRAMEWORK",
+    "LINE",
+    "OBSERVE",
+    "CHECK"
+  ],
+  "beats": [
+    "الجملة الذكية المحفوظة بتحطها في وضع الدفاع.",
+    "لأنها سمعتها قبل كده، وعارفة إنها متحضّرة. فبتقفل، وبترد بأقل كلام ممكن.",
+    "أما الملاحظة البشرية العادية، زي الكتاب ده شكله اتقرا مية مرة، بتخليها تفتح وتحكي.",
+    "إنت بتحفظ جمل، ولا بتلاحظ اللي قدامك؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_084/beat_1.wav",
+    "assets/gzb_084/beat_2.wav",
+    "assets/gzb_084/beat_3.wav",
+    "assets/gzb_084/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_084/scene_01.jpg",
+    "assets/gzb_084/scene_02.jpg",
+    "assets/gzb_084/scene_03.jpg",
+    "assets/gzb_084/scene_04.jpg"
+  ],
+  "music_offset": 26.1,
+  "description": "الجملة الذكية بتحطها في وضع الدفاع. الملاحظة البشرية العادية بتخليها تفتح. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+  "pinned_comment": "إنت بتحفظ جمل، ولا بتلاحظ اللي قدامك؟ 👇",
+  "course_day": 9,
+  "source_moment": "Framework 1, observation over a pickup line"
+}

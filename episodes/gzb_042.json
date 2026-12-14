@@ -1,0 +1,43 @@
+{
+  "id": "gzb_042",
+  "slug": "screen_3_the_pharmacy_story",
+  "title": "اتهموني إني هسرق",
+  "publish_time": "Day 14 · slot 3 · 21:30 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "authority_trap",
+  "thumbnail_text": "دقيقة سكوت",
+  "subject_setup": "Two men facing each other across a pharmacy counter at night, shelves of medicine boxes blurred behind",
+  "focal_tension": "The younger man's steady eyes locked on the older man's face",
+  "stamp": "THE PHARMACY",
+  "labels": [
+    "STORY",
+    "ACCUSATION",
+    "SILENCE",
+    "CHECK"
+  ],
+  "beats": [
+    "مديري اتهمني قدام الكاشير إني هسرق.",
+    "أي حد مكاني كان هيعلّي صوته ويدافع، أو كان هيتكسر ويعتذر عن حاجة ما عملهاش.",
+    "أنا وقفت دقيقة كاملة ساكت، عيني في عينه، من غير زعل ولا خوف. وتاني يوم جه اعتذر.",
+    "إنت مكاني: كنت هتدافع، ولا هتسكت؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_042/beat_1.wav",
+    "assets/gzb_042/beat_2.wav",
+    "assets/gzb_042/beat_3.wav",
+    "assets/gzb_042/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_042/scene_01.jpg",
+    "assets/gzb_042/scene_02.jpg",
+    "assets/gzb_042/scene_03.jpg",
+    "assets/gzb_042/scene_04.jpg"
+  ],
+  "music_offset": 56.7,
+  "description": "مديري في الصيدلية اتهمني قدام الكاشير إني هسرق. وقفت دقيقة كاملة ساكت، بعيني في عينه. تاني يوم جه اعتذر. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+  "pinned_comment": "لو اتهموك كده: هتدافع، ولا هتسكت؟ 👇",
+  "course_day": 5,
+  "source_moment": "Screen 3, the pharmacy story"
+}

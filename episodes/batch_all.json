@@ -1,0 +1,3872 @@
+[
+  {
+    "id": "gzb_001",
+    "slug": "screen_1_the_entry_gate",
+    "title": "ليه بتتوتر لما بنت حلوة تدخل المكان؟",
+    "publish_time": "Day 01 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "الطابور",
+    "subject_setup": "A man standing inside a long queue of identical men on a dark street at night, all facing the same lit doorway",
+    "focal_tension": "His face is the only one turned a few degrees away from the doorway, eyes down",
+    "stamp": "THE QUEUE",
+    "labels": [
+      "INPUT",
+      "PROGRAMMING",
+      "REACTION",
+      "REWRITE"
+    ],
+    "beats": [
+      "إنت واقف في طابور ما اخترتوش.",
+      "معظم الرجالة بيقضوا حياتهم يحاولوا يثبتوا إنهم يستاهلوا. والمشكلة مش في البنت.",
+      "المشكلة إنك دخلت الطابور ده من غير ما تختار، وبقيت مستني دورك زي الباقيين.",
+      "أول ما تخرج منه، مش هتحتاج تثبت حاجة. إنت لسه جوه، ولا خرجت؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_001/beat_1.wav",
+      "assets/gzb_001/beat_2.wav",
+      "assets/gzb_001/beat_3.wav",
+      "assets/gzb_001/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_001/scene_01.jpg",
+      "assets/gzb_001/scene_02.jpg",
+      "assets/gzb_001/scene_03.jpg",
+      "assets/gzb_001/scene_04.jpg"
+    ],
+    "music_offset": 0.0,
+    "description": "٩٥٪ من الرجالة بيقضوا حياتهم يحاولوا يثبتوا إنهم يستاهلوا. المشكلة مش فيها، المشكلة إنك دخلت الطابور من غير ما تختار. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "انت لسه واقف في الطابور، ولا خرجت منه؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 1, the entry gate"
+  },
+  {
+    "id": "gzb_002",
+    "slug": "screen_2_identity_intake_and_its_five_questi",
+    "title": "سؤال واحد بيكشفك قدام نفسك",
+    "publish_time": "Day 01 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "بتحس بإيه؟",
+    "subject_setup": "A man alone at a small cafe table at night, a paper form and a pen in front of him, warm bokeh behind",
+    "focal_tension": "The pen hovering a few millimetres above the first empty answer line",
+    "stamp": "IDENTITY INTAKE",
+    "labels": [
+      "QUESTION",
+      "INPUT",
+      "SCAN",
+      "ANSWER"
+    ],
+    "beats": [
+      "خمس أسئلة هتعرف منها إيه اللي بيوقفك.",
+      "بس لازم تجاوب بصراحة، من غير ما تجمّل نفسك. أولهم بسيط جداً.",
+      "لو بنت حلوة دخلت المكان دلوقتي، إيه أول حاجة بتحسها في جسمك؟ مش في دماغك، في جسمك.",
+      "جاوب في سرك قبل ما تكمل. حسيت بحاجة، ولا محستش؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_002/beat_1.wav",
+      "assets/gzb_002/beat_2.wav",
+      "assets/gzb_002/beat_3.wav",
+      "assets/gzb_002/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_002/scene_01.jpg",
+      "assets/gzb_002/scene_02.jpg",
+      "assets/gzb_002/scene_03.jpg",
+      "assets/gzb_002/scene_04.jpg"
+    ],
+    "music_offset": 13.7,
+    "description": "خمس أسئلة لو جاوبتها بصراحة هتعرف إيه اللي بيوقفك. أولهم: لو بنت حلوة دخلت المكان، بتحس بإيه؟ #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "لما بنت حلوة بتدخل المكان: بتحس بحاجة في جسمك، ولا لأ؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 2, Identity Intake and its five questions"
+  },
+  {
+    "id": "gzb_003",
+    "slug": "screen_3_the_two_circle_animation",
+    "title": "اللي بيحصل في جسمك مش إنت",
+    "publish_time": "Day 01 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "دايرتين",
+    "subject_setup": "Two thin glowing rings drawn in light over a dark city rooftop at night, a man standing between them",
+    "focal_tension": "The small gap of black space where the two rings almost touch but do not",
+    "stamp": "TWO CIRCLES",
+    "labels": [
+      "INPUT",
+      "REACTION",
+      "SEPARATION",
+      "CHECK"
+    ],
+    "beats": [
+      "في فرق بينك وبين اللي بيحصل في جسمك.",
+      "لما واحدة حلوة تقرب، قلبك بيدق وإيدك بتعرق. ده رد فعل، مش قرار.",
+      "إنت الدايرة اللي بتتفرج، وجسمك الدايرة اللي بتتحرك. الفرق ده أول حاجة هتتعلمها.",
+      "المرة الجاية لما قلبك يدق: هتبقى الدايرة اللي بتتحرك، ولا اللي بتتفرج؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_003/beat_1.wav",
+      "assets/gzb_003/beat_2.wav",
+      "assets/gzb_003/beat_3.wav",
+      "assets/gzb_003/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_003/scene_01.jpg",
+      "assets/gzb_003/scene_02.jpg",
+      "assets/gzb_003/scene_03.jpg",
+      "assets/gzb_003/scene_04.jpg"
+    ],
+    "music_offset": 27.4,
+    "description": "في فرق بينك وبين اللي بيحصل في جسمك لما واحدة حلوة تقرب. الفرق ده هو أول حاجة هتتعلمها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "إنت الدايرة اللي بتتحرك، ولا اللي بتتفرج؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 3, the two-circle animation"
+  },
+  {
+    "id": "gzb_004",
+    "slug": "screen_3_the_programs_installed_without_perm",
+    "title": "مين اللي بيقرر بدالك؟",
+    "publish_time": "Day 02 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "برامج",
+    "subject_setup": "An old family photograph of a small boy on a balcony, lying on a dark wooden table under one lamp",
+    "focal_tension": "A thin crack running across the glass of the frame, right over the boy's face",
+    "stamp": "INSTALLED PROGRAMS",
+    "labels": [
+      "PROGRAMMING",
+      "INPUT",
+      "DEFENCE",
+      "REWRITE"
+    ],
+    "beats": [
+      "إنت مش شخصيتك. إنت برامج اتحطت جواك.",
+      "اتحطت وانت صغير، من غير ما حد يستأذنك. من البيت، والمدرسة، والشارع.",
+      "والغريب إنك كبرت وعايش تدافع عنها كأنها إنت. بتتخانق عشان حاجة إنت ما اخترتهاش.",
+      "طب لو مش إنت اللي اخترتها، هتفضل تدافع عنها، ولا هتبص عليها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_004/beat_1.wav",
+      "assets/gzb_004/beat_2.wav",
+      "assets/gzb_004/beat_3.wav",
+      "assets/gzb_004/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_004/scene_01.jpg",
+      "assets/gzb_004/scene_02.jpg",
+      "assets/gzb_004/scene_03.jpg",
+      "assets/gzb_004/scene_04.jpg"
+    ],
+    "music_offset": 41.1,
+    "description": "إنت مش شخصيتك. إنت برامج اتحطت جواك وانت صغير، وعايش تدافع عنها كأنها إنت. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "الحاجة اللي بتدافع عنها دي: إنت اخترتها، ولا اتحطت فيك؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 3, the programs installed without permission"
+  },
+  {
+    "id": "gzb_005",
+    "slug": "screen_3_the_planet_that_does_not_react",
+    "title": "الكوكب مش بيجري ورا حد",
+    "publish_time": "Day 02 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "الثقل",
+    "subject_setup": "A single dark planet with a faint warm rim of light, small stones and dust slowly orbiting it in black space",
+    "focal_tension": "One small glowing stone at the moment it bends its path toward the planet",
+    "stamp": "THE PLANET",
+    "labels": [
+      "INPUT",
+      "PHYSICS",
+      "GRAVITY",
+      "CHECK"
+    ],
+    "beats": [
+      "الكوكب مش بيتأثر بالنجوم اللي حواليه.",
+      "مش بيجري وراهم، ولا بيغير مكانه عشان حد يشوفه. هو ثابت في مكانه.",
+      "ثقله هو اللي بيخلي كل حاجة تلف حواليه. مش لأنه بيشد، لأنه موجود بجد.",
+      "وإنت دلوقتي: إنت الكوكب، ولا الحجر اللي بيلف؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_005/beat_1.wav",
+      "assets/gzb_005/beat_2.wav",
+      "assets/gzb_005/beat_3.wav",
+      "assets/gzb_005/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_005/scene_01.jpg",
+      "assets/gzb_005/scene_02.jpg",
+      "assets/gzb_005/scene_03.jpg",
+      "assets/gzb_005/scene_04.jpg"
+    ],
+    "music_offset": 54.8,
+    "description": "الكوكب مش بيتأثر بالنجوم اللي حواليه. ثقله هو اللي بيخلي كل حاجة تلف حواليه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "إنت الكوكب، ولا الحجر اللي بيلف حوالين غيره؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 3, the planet that does not react"
+  },
+  {
+    "id": "gzb_006",
+    "slug": "screen_4_the_stillness_audit",
+    "title": "دقيقتين بس من غير موبايل",
+    "publish_time": "Day 02 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "الصوت الداخلي",
+    "subject_setup": "A man sitting on the edge of a bed in a dim room, his phone face down on the floor next to his foot",
+    "focal_tension": "His eyes open wide at the exact moment he notices his own thought",
+    "stamp": "STILLNESS AUDIT",
+    "labels": [
+      "DRILL",
+      "SILENCE",
+      "INPUT",
+      "CHECK"
+    ],
+    "beats": [
+      "دقيقتين من غير موبايل ولا مزيكا.",
+      "هتقعد ساكت في أوضة لوحدك، وتسمع اللي دماغك بتقوله لوحدها. ومعاك ورقة وقلم بس.",
+      "كل جملة تسمعها هتكتبها زي ما هي. اللي هتسمعه هو اللي بيمشيك طول اليوم.",
+      "جربتها النهارده، ولا لسه خايف تسمع؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_006/beat_1.wav",
+      "assets/gzb_006/beat_2.wav",
+      "assets/gzb_006/beat_3.wav",
+      "assets/gzb_006/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_006/scene_01.jpg",
+      "assets/gzb_006/scene_02.jpg",
+      "assets/gzb_006/scene_03.jpg",
+      "assets/gzb_006/scene_04.jpg"
+    ],
+    "music_offset": 68.5,
+    "description": "دقيقتين من غير موبايل ولا مزيكا. هتقعد تسمع اللي دماغك بتقوله، وهتكتبه. اللي هتسمعه هو اللي بيمشيك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "جربت الدقيقتين، ولا لسه؟ قولي أول جملة سمعتها 👇",
+    "course_day": 1,
+    "source_moment": "Screen 4, the Stillness Audit"
+  },
+  {
+    "id": "gzb_007",
+    "slug": "screen_5_the_zero_scan_drill",
+    "title": "الضيق ده بيتحكم فيك",
+    "publish_time": "Day 03 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "نظرك قدام",
+    "subject_setup": "A man standing still in the middle of a busy metro platform, people blurred as they rush past on both sides",
+    "focal_tension": "His eyes locked straight ahead while every other head in the frame is turned",
+    "stamp": "ZERO SCAN",
+    "labels": [
+      "DRILL",
+      "INPUT",
+      "PRESSURE",
+      "CHECK"
+    ],
+    "beats": [
+      "دقيقتين في أي مكان، ونظرك قدام.",
+      "مش هتبص على الموبايل، ولا على الناس، ولا على أي حاجة بتلهيك.",
+      "هتحس بضيق في صدرك، وإيدك عايزة تعمل أي حاجة. الضيق ده هو اللي بيتحكم فيك.",
+      "قدرت تكمل الدقيقتين، ولا إيدك راحت على جيبك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_007/beat_1.wav",
+      "assets/gzb_007/beat_2.wav",
+      "assets/gzb_007/beat_3.wav",
+      "assets/gzb_007/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_007/scene_01.jpg",
+      "assets/gzb_007/scene_02.jpg",
+      "assets/gzb_007/scene_03.jpg",
+      "assets/gzb_007/scene_04.jpg"
+    ],
+    "music_offset": 82.2,
+    "description": "دقيقتين في أي مكان ونظرك قدام. هتحس بالضيق، والضيق ده هو اللي بيتحكم فيك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "كملت الدقيقتين، ولا إيدك راحت على الموبايل؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 5, the Zero-Scan drill"
+  },
+  {
+    "id": "gzb_008",
+    "slug": "screen_6_the_quiz_on_watching_versus_suppres",
+    "title": "ليه الخوف بيكبر لما تكتمه؟",
+    "publish_time": "Day 03 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "راقبه",
+    "subject_setup": "A clenched fist pressing down on the lid of a boiling pot on a dark stove, steam escaping the edges",
+    "focal_tension": "A thin jet of steam forcing its way out from under the fingers",
+    "stamp": "WATCH VS SUPPRESS",
+    "labels": [
+      "INPUT",
+      "SUPPRESS",
+      "WATCH",
+      "CHECK"
+    ],
+    "beats": [
+      "اللي بيكبت الخوف جواه بيكبّره أكتر.",
+      "كل ما تقول لنفسك متخافش، جسمك بيسمع إن في خطر حقيقي، فبيزوّد الخوف بدل ما يهديه.",
+      "واللي بيراقبه بيهدى. بيقول لنفسه: أهو، قلبي بيدق، وده عادي. ويسيبه يعدي لوحده.",
+      "إنت بتكتم الخوف، ولا بتتفرج عليه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_008/beat_1.wav",
+      "assets/gzb_008/beat_2.wav",
+      "assets/gzb_008/beat_3.wav",
+      "assets/gzb_008/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_008/scene_01.jpg",
+      "assets/gzb_008/scene_02.jpg",
+      "assets/gzb_008/scene_03.jpg",
+      "assets/gzb_008/scene_04.jpg"
+    ],
+    "music_offset": 95.9,
+    "description": "اللي بيكبت الخوف بيكبره، واللي بيراقبه بيهدى. الفرق ده هو أول يوم في الأكاديمية. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "لما بتخاف: بتكتم، ولا بتتفرج؟ 👇",
+    "course_day": 1,
+    "source_moment": "Screen 6, the quiz on watching versus suppressing"
+  },
+  {
+    "id": "gzb_009",
+    "slug": "daily_weapon_the_one_question",
+    "title": "خليها تتكلم عشر دقايق",
+    "publish_time": "Day 03 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "سؤال واحد",
+    "subject_setup": "Two coffee cups on a small cafe table at night, one cup close to the camera, the other blurred across the table",
+    "focal_tension": "A single unlit candle between the cups, the only sharp object in the frame",
+    "stamp": "THE ONE QUESTION",
+    "labels": [
+      "WEAPON",
+      "INPUT",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "سؤال واحد بيخلي أي بنت تتكلم عشر دقايق.",
+      "قوليلي حاجة فيكي محدش بياخد باله منها. وبعدين اسكت، وسيبها تفكر.",
+      "السؤال ده بيقولها إنك شايف أبعد من شكلها، وإنك مش مستعجل. وده نادر.",
+      "عمرك سألت السؤال ده قبل كده، ولا أول مرة تسمعه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_009/beat_1.wav",
+      "assets/gzb_009/beat_2.wav",
+      "assets/gzb_009/beat_3.wav",
+      "assets/gzb_009/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_009/scene_01.jpg",
+      "assets/gzb_009/scene_02.jpg",
+      "assets/gzb_009/scene_03.jpg",
+      "assets/gzb_009/scene_04.jpg"
+    ],
+    "music_offset": 8.6,
+    "description": "سؤال واحد بيخلي أي بنت تتكلم عشر دقايق: قوليلي حاجة فيكي محدش بياخد باله منها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "هتجرب السؤال ده الأسبوع ده، ولا لأ؟ 👇",
+    "course_day": 1,
+    "source_moment": "Daily weapon, the one question"
+  },
+  {
+    "id": "gzb_010",
+    "slug": "insight_she_hears_your_body_first",
+    "title": "هي عرفت قبل ما تتكلم",
+    "publish_time": "Day 04 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "جسمك",
+    "subject_setup": "A man's silhouette standing at a bar counter, shot from behind and low, warm light on his shoulders",
+    "focal_tension": "His right hand gripping the edge of the counter, knuckles pale",
+    "stamp": "SHE READS FIRST",
+    "labels": [
+      "INPUT",
+      "SIGNAL",
+      "READ",
+      "CHECK"
+    ],
+    "beats": [
+      "قبل ما تفتح بقك، هي قرأت جسمك.",
+      "واقف إزاي، كتفك فين، إيدك بتعمل إيه. كل ده بيوصلها قبل أول كلمة.",
+      "مرتاح ولا مشدود، محتاج ولا مش محتاج. ده اللي بتقراه، مش الجملة اللي حضّرتها.",
+      "جسمك دلوقتي وانت بتتفرج: مرتاح، ولا مشدود؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_010/beat_1.wav",
+      "assets/gzb_010/beat_2.wav",
+      "assets/gzb_010/beat_3.wav",
+      "assets/gzb_010/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_010/scene_01.jpg",
+      "assets/gzb_010/scene_02.jpg",
+      "assets/gzb_010/scene_03.jpg",
+      "assets/gzb_010/scene_04.jpg"
+    ],
+    "music_offset": 22.3,
+    "description": "قبل ما تفتح بقك بكلمة، هي قرأت جسمك. واقف إزاي، مرتاح ولا مشدود، محتاج ولا مش محتاج. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+    "pinned_comment": "جسمك دلوقتي: مرتاح، ولا مشدود؟ 👇",
+    "course_day": 1,
+    "source_moment": "Insight, she hears your body first"
+  },
+  {
+    "id": "gzb_011",
+    "slug": "screen_2_validation_seeking",
+    "title": "إنت بترد على سؤال محدش سأله",
+    "publish_time": "Day 04 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "مرضي عني؟",
+    "subject_setup": "A man in a meeting room laughing politely with colleagues, the scene lit by a cold window",
+    "focal_tension": "His smile holding while his eyes flick sideways to check one person's face",
+    "stamp": "VALIDATION SEEKING",
+    "labels": [
+      "PROGRAMMING",
+      "INPUT",
+      "LOOP",
+      "CHECK"
+    ],
+    "beats": [
+      "في سؤال بيتسأل جواك في كل موقف.",
+      "من غير ما تاخد بالك، ومن غير ما حد ينطقه: هل أنا مرضي عني؟",
+      "وإنت بترد عليه طول الوقت. بالضحكة، بالموافقة، بالكلمة اللي بتلطّفها. كل ده رد.",
+      "النهارده بالذات: رديت على السؤال ده، ولا سبته يعدي؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_011/beat_1.wav",
+      "assets/gzb_011/beat_2.wav",
+      "assets/gzb_011/beat_3.wav",
+      "assets/gzb_011/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_011/scene_01.jpg",
+      "assets/gzb_011/scene_02.jpg",
+      "assets/gzb_011/scene_03.jpg",
+      "assets/gzb_011/scene_04.jpg"
+    ],
+    "music_offset": 36.0,
+    "description": "في سؤال بيتسأل جواك في كل موقف من غير ما تاخد بالك: هل أنا مرضي عني؟ وإنت بترد عليه طول الوقت. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "النهارده: رديت على سؤال «أنا مرضي عني؟» ولا لأ؟ 👇",
+    "course_day": 2,
+    "source_moment": "Screen 2, Validation Seeking"
+  },
+  {
+    "id": "gzb_012",
+    "slug": "screen_2_the_comparison_machine",
+    "title": "ترتيبك اتحدد في نص ثانية",
+    "publish_time": "Day 04 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "الماكينة",
+    "subject_setup": "A man stepping through the door of a crowded rooftop party, faces around him soft and out of focus",
+    "focal_tension": "Faint glowing gear teeth visible through his temple as if the skull were glass",
+    "stamp": "COMPARISON MACHINE",
+    "labels": [
+      "PROGRAMMING",
+      "SCAN",
+      "RANK",
+      "CHECK"
+    ],
+    "beats": [
+      "أول ما تدخل أي مكان، ماكينة بتشتغل جواك.",
+      "في نص ثانية بتبص على كل راجل في المكان، وبتقارن: أطول، أغنى، أحلى.",
+      "وفي الآخر بتطلعلك رقم: ترتيبك هنا. وإنت بتتصرف طول القعدة على أساس الرقم ده.",
+      "الماكينة دي اشتغلت آخر مرة خرجت، ولا لأ؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_012/beat_1.wav",
+      "assets/gzb_012/beat_2.wav",
+      "assets/gzb_012/beat_3.wav",
+      "assets/gzb_012/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_012/scene_01.jpg",
+      "assets/gzb_012/scene_02.jpg",
+      "assets/gzb_012/scene_03.jpg",
+      "assets/gzb_012/scene_04.jpg"
+    ],
+    "music_offset": 49.7,
+    "description": "أول ما تدخل أي مكان، ماكينة بتشتغل جواك في نص ثانية وبتقولك ترتيبك فيه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "آخر مرة خرجت: الماكينة اشتغلت، ولا لأ؟ 👇",
+    "course_day": 2,
+    "source_moment": "Screen 2, the comparison machine"
+  },
+  {
+    "id": "gzb_013",
+    "slug": "screen_2_failure_cinema",
+    "title": "الفيلم اللي بتشوفه قبل ما تقرب",
+    "publish_time": "Day 05 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "سينما",
+    "subject_setup": "An empty old cinema hall, one man sitting alone in the middle row, the screen glowing in front of him",
+    "focal_tension": "The flickering beam of the projector cutting through the dark above his head",
+    "stamp": "FAILURE CINEMA",
+    "labels": [
+      "PROGRAMMING",
+      "PROJECTION",
+      "REALITY",
+      "CHECK"
+    ],
+    "beats": [
+      "دماغك بتعرض فيلم قبل ما تقرب.",
+      "فيلم كامل إنك اتهزأت: هي بتضحك، وصحابها بيبصوا، وانت واقف مش عارف تقول إيه.",
+      "الفيلم ده مش حقيقي. محدش صوّره، ولا حصل. بس جسمك بيتفرج عليه كأنه حصل.",
+      "آخر مرة اتراجعت: كان بسبب اللي حصل، ولا بسبب الفيلم؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_013/beat_1.wav",
+      "assets/gzb_013/beat_2.wav",
+      "assets/gzb_013/beat_3.wav",
+      "assets/gzb_013/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_013/scene_01.jpg",
+      "assets/gzb_013/scene_02.jpg",
+      "assets/gzb_013/scene_03.jpg",
+      "assets/gzb_013/scene_04.jpg"
+    ],
+    "music_offset": 63.4,
+    "description": "قبل ما تقرب من أي حد، دماغك بتعرض فيلم كامل إنك اتهزأت. الفيلم ده مش حقيقي. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "آخر مرة اتراجعت: بسبب حاجة حصلت، ولا بسبب الفيلم؟ 👇",
+    "course_day": 2,
+    "source_moment": "Screen 2, failure cinema"
+  },
+  {
+    "id": "gzb_014",
+    "slug": "screen_3_the_mirror_moment",
+    "title": "آخر مرة انكمشت فيها",
+    "publish_time": "Day 05 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "المراية",
+    "subject_setup": "A man in front of a bathroom mirror at night, only one weak bulb on, the edges of the room black",
+    "focal_tension": "His reflection a beat late, still looking down while he looks up",
+    "stamp": "MIRROR MOMENT",
+    "labels": [
+      "QUESTION",
+      "MEMORY",
+      "SCAN",
+      "CHECK"
+    ],
+    "beats": [
+      "فاكر آخر مرة انكمشت فيها؟",
+      "مش محتاج تحلل، ولا تلوم نفسك. افتكر اللحظة بس، زي ما حصلت بالظبط.",
+      "واسأل سؤال واحد: أنهي برنامج كان شغال ساعتها؟ طلب الرضا؟ المقارنة؟ ولا الفيلم؟",
+      "عرفت أنهي برنامج كان شغال ساعتها، ولا لسه مش متأكد؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_014/beat_1.wav",
+      "assets/gzb_014/beat_2.wav",
+      "assets/gzb_014/beat_3.wav",
+      "assets/gzb_014/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_014/scene_01.jpg",
+      "assets/gzb_014/scene_02.jpg",
+      "assets/gzb_014/scene_03.jpg",
+      "assets/gzb_014/scene_04.jpg"
+    ],
+    "music_offset": 77.1,
+    "description": "فاكر آخر مرة انكمشت فيها؟ مش محتاج تحلل. سؤال واحد: أنهي برنامج كان شغال؟ #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "آخر مرة انكمشت فيها: أنهي برنامج كان شغال؟ 👇",
+    "course_day": 2,
+    "source_moment": "Screen 3, the Mirror Moment"
+  },
+  {
+    "id": "gzb_015",
+    "slug": "screen_3_when_did_they_last_run_in_you",
+    "title": "مش مهم إن البرامج موجودة",
+    "publish_time": "Day 05 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "امتى؟",
+    "subject_setup": "A desk calendar with crossed-out days under a lamp, a man's hand resting next to it",
+    "focal_tension": "One date circled in faint orange while the rest are crossed in grey",
+    "stamp": "LAST RUN",
+    "labels": [
+      "INPUT",
+      "QUESTION",
+      "LOG",
+      "CHECK"
+    ],
+    "beats": [
+      "السؤال مش إذا كانت البرامج دي فيك.",
+      "كلنا فينا برامج. اللي بيقول إنه معندوش، هو أكتر واحد شغالة عليه.",
+      "السؤال الحقيقي: امتى آخر مرة اشتغلت فيك؟ النهارده؟ امبارح؟ وكانت فين بالظبط؟",
+      "تقدر تحدد اليوم والمكان، ولا لسه مش واخد بالك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_015/beat_1.wav",
+      "assets/gzb_015/beat_2.wav",
+      "assets/gzb_015/beat_3.wav",
+      "assets/gzb_015/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_015/scene_01.jpg",
+      "assets/gzb_015/scene_02.jpg",
+      "assets/gzb_015/scene_03.jpg",
+      "assets/gzb_015/scene_04.jpg"
+    ],
+    "music_offset": 90.8,
+    "description": "السؤال مش إذا كانت البرامج دي موجودة فيك. السؤال: امتى آخر مرة اشتغلت فيك؟ #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "تقدر تقول امتى آخر مرة البرنامج اشتغل فيك، ولا لأ؟ 👇",
+    "course_day": 2,
+    "source_moment": "Screen 3, when did they last run in you"
+  },
+  {
+    "id": "gzb_016",
+    "slug": "daily_weapon_the_law_of_assumption",
+    "title": "بطّل تسألها بتحبي السفر",
+    "publish_time": "Day 06 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "الافتراض",
+    "subject_setup": "A worn leather backpack and a paper map with a coffee cup on a wooden table near a window",
+    "focal_tension": "A small handwritten circle on the map, far from the marked tourist spots",
+    "stamp": "LAW OF ASSUMPTION",
+    "labels": [
+      "WEAPON",
+      "INTERVIEW",
+      "ASSUME",
+      "CHECK"
+    ],
+    "beats": [
+      "بطّل تسألها أسئلة الإنترفيو دي.",
+      "بتحبي السفر؟ سؤال بيخليها ترد بأه أو لأ، وبس. وبيحسسها إنها في مقابلة شغل.",
+      "قولها بدل كده: شكلك من النوع اللي بيسافر ومش بيروح الأماكن السياحية. لو غلط، هي هتصححلك.",
+      "إنت لسه بتسأل، ولا هتبدأ تفترض؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_016/beat_1.wav",
+      "assets/gzb_016/beat_2.wav",
+      "assets/gzb_016/beat_3.wav",
+      "assets/gzb_016/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_016/scene_01.jpg",
+      "assets/gzb_016/scene_02.jpg",
+      "assets/gzb_016/scene_03.jpg",
+      "assets/gzb_016/scene_04.jpg"
+    ],
+    "music_offset": 3.5,
+    "description": "بدل ما تسألها بتحبي السفر، قولها: إنتي شكلك من النوع اللي بيسافر ومش بيروح الأماكن السياحية. لو غلط، هي هتصححلك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "هتفضل تسأل أسئلة الإنترفيو، ولا هتجرب الافتراض؟ 👇",
+    "course_day": 2,
+    "source_moment": "Daily weapon, the law of assumption"
+  },
+  {
+    "id": "gzb_017",
+    "slug": "insight_anticipation_beats_the_event",
+    "title": "ليه اللي بيبعت عشر رسايل بيخسر؟",
+    "publish_time": "Day 06 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "الانتظار",
+    "subject_setup": "A phone lying face up on a dark nightstand, its screen dark, a woman's hand resting near it",
+    "focal_tension": "Her thumb hovering just above the dark screen, not touching",
+    "stamp": "ANTICIPATION",
+    "labels": [
+      "INSIGHT",
+      "CHEMISTRY",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "الدماغ بتفرح وقت الانتظار، مش وقت الحدث.",
+      "هرمون المكافأة بيطلع وهي مستنية رسالتك، مش لما توصلها. ده علم أعصاب، مش لعب.",
+      "عشان كده اللي بيسيبها مستنية أقوى بكتير من اللي بيبعت عشر رسايل ورا بعض.",
+      "إنت من اللي بيبعتوا عشرة، ولا من اللي بيسيبوا مساحة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_017/beat_1.wav",
+      "assets/gzb_017/beat_2.wav",
+      "assets/gzb_017/beat_3.wav",
+      "assets/gzb_017/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_017/scene_01.jpg",
+      "assets/gzb_017/scene_02.jpg",
+      "assets/gzb_017/scene_03.jpg",
+      "assets/gzb_017/scene_04.jpg"
+    ],
+    "music_offset": 17.2,
+    "description": "الدماغ بتطلع هرمون المكافأة وقت الانتظار، مش وقت الحدث. عشان كده اللي بيسيبها مستنية أقوى من اللي بيبعت عشر رسايل. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "إنت بتبعت عشر رسايل، ولا بتسيب مساحة؟ 👇",
+    "course_day": 2,
+    "source_moment": "Insight, anticipation beats the event"
+  },
+  {
+    "id": "gzb_018",
+    "slug": "insight_leave_while_she_is_still_enjoying_it",
+    "title": "امتى تقوم من القعدة؟",
+    "publish_time": "Day 06 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "وهي مبسوطة",
+    "subject_setup": "A man standing up from a small cafe table, his jacket half on, a woman's laughing face soft behind him",
+    "focal_tension": "His chair already pushed back while her coffee is still full",
+    "stamp": "LEAVE EARLY",
+    "labels": [
+      "INSIGHT",
+      "TIMING",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "أحلى وقت تقوم فيه وهي لسه مبسوطة.",
+      "معظم الرجالة بيفضلوا قاعدين لحد ما الكلام يخلص، والقعدة تبرد، والسكوت يتقل.",
+      "اللي بيمشي في النص بيسيب سؤال في دماغها. واللي بيستنى للآخر بيسيب نقطة.",
+      "آخر مرة: قمت وهي مبسوطة، ولا لحد ما الكلام خلص؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_018/beat_1.wav",
+      "assets/gzb_018/beat_2.wav",
+      "assets/gzb_018/beat_3.wav",
+      "assets/gzb_018/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_018/scene_01.jpg",
+      "assets/gzb_018/scene_02.jpg",
+      "assets/gzb_018/scene_03.jpg",
+      "assets/gzb_018/scene_04.jpg"
+    ],
+    "music_offset": 30.9,
+    "description": "أحلى وقت تقوم فيه من القعدة هو وهي لسه مبسوطة. اللي بيمشي في النص بيسيب سؤال. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "آخر قعدة: قمت وهي مبسوطة، ولا لحد ما الكلام خلص؟ 👇",
+    "course_day": 2,
+    "source_moment": "Insight, leave while she is still enjoying it"
+  },
+  {
+    "id": "gzb_019",
+    "slug": "daily_weapon_three_questions_that_open_her",
+    "title": "من غير مجاملة واحدة",
+    "publish_time": "Day 07 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "تلات أسئلة",
+    "subject_setup": "A notebook open on a cafe table with three short lines written in it, a pen lying across the page",
+    "focal_tension": "The pen tip resting at the end of the first line",
+    "stamp": "THREE QUESTIONS",
+    "labels": [
+      "WEAPON",
+      "QUESTION",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "تلات أسئلة بتخليها تتكلم عن نفسها.",
+      "من غير مجاملة واحدة منك. مش هتقولها إنتي حلوة، ولا إنتي مميزة.",
+      "أولهم: إيه أكتر حاجة بتعمليها وبتشوفي إنك مش واخدة عليها الاهتمام اللي تستاهليه؟ وبعدين اسمع.",
+      "عايز التاني والتالت، ولا الأول كفاية عليك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_019/beat_1.wav",
+      "assets/gzb_019/beat_2.wav",
+      "assets/gzb_019/beat_3.wav",
+      "assets/gzb_019/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_019/scene_01.jpg",
+      "assets/gzb_019/scene_02.jpg",
+      "assets/gzb_019/scene_03.jpg",
+      "assets/gzb_019/scene_04.jpg"
+    ],
+    "music_offset": 44.6,
+    "description": "تلات أسئلة بتخليها تتكلم عن نفسها من غير مجاملة واحدة. أولهم: إيه أكتر حاجة بتعمليها وبتشوفي إنك مش بتاخدي عليها الاهتمام اللي تستاهليه؟ #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "عايز السؤال التاني والتالت؟ اكتب «أيوه» 👇",
+    "course_day": 2,
+    "source_moment": "Daily weapon, three questions that open her"
+  },
+  {
+    "id": "gzb_020",
+    "slug": "screen_4_the_quiz_on_the_three_algorithms",
+    "title": "ليه دايماً حاسس إنك مش كفاية؟",
+    "publish_time": "Day 07 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "تلات برامج",
+    "subject_setup": "Three interlocking metal gears on a black workbench, lit from one side by a narrow beam",
+    "focal_tension": "The point where all three gears bite into each other",
+    "stamp": "THREE ALGORITHMS",
+    "labels": [
+      "PROGRAMMING",
+      "SYSTEM",
+      "OUTPUT",
+      "CHECK"
+    ],
+    "beats": [
+      "تلات برامج بيشتغلوا مع بعض جواك.",
+      "طلب الرضا، وماكينة المقارنة، وسينما الفشل. كل واحد بيسلّم التاني.",
+      "وهما مع بعض مسؤولين عن الإحساس اللي ملازمك: إنك مش كفاية. الإحساس ده ناتج، مش حقيقة.",
+      "أنهي واحد فيهم الأعلى صوتاً عندك: الرضا، ولا المقارنة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_020/beat_1.wav",
+      "assets/gzb_020/beat_2.wav",
+      "assets/gzb_020/beat_3.wav",
+      "assets/gzb_020/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_020/scene_01.jpg",
+      "assets/gzb_020/scene_02.jpg",
+      "assets/gzb_020/scene_03.jpg",
+      "assets/gzb_020/scene_04.jpg"
+    ],
+    "music_offset": 58.3,
+    "description": "طلب الرضا، ماكينة المقارنة، سينما الفشل. تلات برامج بتشتغل مع بعض، ومسؤولين إنك تحس إنك مش كفاية. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, تقدير الذات, برامج نفسية",
+    "pinned_comment": "أعلى برنامج صوتاً عندك: طلب الرضا، ولا المقارنة، ولا سينما الفشل؟ 👇",
+    "course_day": 2,
+    "source_moment": "Screen 4, the quiz on the three algorithms"
+  },
+  {
+    "id": "gzb_021",
+    "slug": "screen_2_the_father_as_the_first_mirror",
+    "title": "أول تعريف للرجولة اتعلمته",
+    "publish_time": "Day 07 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "أبوك",
+    "subject_setup": "A small boy's hand holding a grown man's thick finger on a narrow street in old Cairo, shot from knee height",
+    "focal_tension": "The man's other hand closed in a fist at his side",
+    "stamp": "FIRST MIRROR",
+    "labels": [
+      "MEMORY",
+      "INPUT",
+      "PROGRAMMING",
+      "CHECK"
+    ],
+    "beats": [
+      "أول مرة حاولت تفهم يعني إيه راجل.",
+      "كان قدامك شخص واحد بس. ما كانش في كتاب، ولا كورس، ولا حد يشرحلك.",
+      "اللي عمله، واللي ما عملوش، اتسجل فيك كتعريف للرجولة. ولسه شغال لحد النهارده.",
+      "التعريف ده اخترته إنت، ولا ورثته؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_021/beat_1.wav",
+      "assets/gzb_021/beat_2.wav",
+      "assets/gzb_021/beat_3.wav",
+      "assets/gzb_021/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_021/scene_01.jpg",
+      "assets/gzb_021/scene_02.jpg",
+      "assets/gzb_021/scene_03.jpg",
+      "assets/gzb_021/scene_04.jpg"
+    ],
+    "music_offset": 72.0,
+    "description": "أول مرة في حياتك حاولت تفهم يعني إيه راجل، كان قدامك شخص واحد. اللي عمله واللي ما عملوش اتسجل فيك كتعريف. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "تعريفك للرجولة: اخترته، ولا ورثته؟ 👇",
+    "course_day": 3,
+    "source_moment": "Screen 2, the father as the first mirror"
+  },
+  {
+    "id": "gzb_022",
+    "slug": "screen_2_the_egyptian_ranking_system",
+    "title": "المسطرة اللي بيقيسوك بيها",
+    "publish_time": "Day 08 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "بتاخد كام؟",
+    "subject_setup": "A crowded family dinner table, plates and hands everywhere, one young man seated in the middle",
+    "focal_tension": "An older relative's finger pointing at him across the table",
+    "stamp": "RANKING SYSTEM",
+    "labels": [
+      "PROGRAMMING",
+      "SOCIETY",
+      "INTERNAL",
+      "CHECK"
+    ],
+    "beats": [
+      "بتشتغل إيه؟ امتى هتتجوز؟ بتقبض كام؟",
+      "تلات أسئلة بيقيسوك بيها من وانت صغير، في كل عزومة وكل فرح وكل مناسبة.",
+      "والمشكلة إنك مع الوقت بقيت بتقيس نفسك بيهم كمان، حتى وانت لوحدك.",
+      "المسطرة اللي بتقيس بيها نفسك دي بتاعتك، ولا بتاعتهم؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_022/beat_1.wav",
+      "assets/gzb_022/beat_2.wav",
+      "assets/gzb_022/beat_3.wav",
+      "assets/gzb_022/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_022/scene_01.jpg",
+      "assets/gzb_022/scene_02.jpg",
+      "assets/gzb_022/scene_03.jpg",
+      "assets/gzb_022/scene_04.jpg"
+    ],
+    "music_offset": 85.7,
+    "description": "بتشتغل إيه، امتى هتتجوز، بتاخد كام. تلات أسئلة بيقيسوك بيها، وإنت بقت بتقيس نفسك بيهم. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "المسطرة اللي بتقيس بيها نفسك: بتاعتك، ولا بتاعتهم؟ 👇",
+    "course_day": 3,
+    "source_moment": "Screen 2, the Egyptian ranking system"
+  },
+  {
+    "id": "gzb_023",
+    "slug": "screen_2_the_wrong_algorithm_from_films",
+    "title": "الأفلام كدبت عليك",
+    "publish_time": "Day 08 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "صاحبها",
+    "subject_setup": "A man running in the rain after a taxi at night, red tail lights blurred, puddles reflecting neon",
+    "focal_tension": "The taxi's rear window, too dark to see who is inside",
+    "stamp": "FILM ALGORITHM",
+    "labels": [
+      "PROGRAMMING",
+      "MYTH",
+      "REALITY",
+      "CHECK"
+    ],
+    "beats": [
+      "الأفلام علمتك إن اللي بيجري وراها بيكسبها.",
+      "يجري في المطر، ويستنى تحت البيت، ويعمل كل حاجة. وفي الآخر هي بتقتنع.",
+      "الواقع بيقول العكس. والنتيجة إن أحسن رجالة بيلاقوا نفسهم في خانة الصاحب.",
+      "إنت لسه بتجري وراها، ولا وقفت تتفرج على نفسك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_023/beat_1.wav",
+      "assets/gzb_023/beat_2.wav",
+      "assets/gzb_023/beat_3.wav",
+      "assets/gzb_023/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_023/scene_01.jpg",
+      "assets/gzb_023/scene_02.jpg",
+      "assets/gzb_023/scene_03.jpg",
+      "assets/gzb_023/scene_04.jpg"
+    ],
+    "music_offset": 99.4,
+    "description": "كل الأفلام علمتك إن اللي بيجري ورا البنت هو اللي بيكسبها. الواقع بيقول العكس، والنتيجة إن أحسن رجالة بيلاقوا نفسهم صحاب. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "إنت لسه بتجري ورا، ولا وقفت؟ 👇",
+    "course_day": 3,
+    "source_moment": "Screen 2, the wrong algorithm from films"
+  },
+  {
+    "id": "gzb_024",
+    "slug": "screen_2_first_experiences_as_false_evidence",
+    "title": "دليل على إيه بالظبط؟",
+    "publish_time": "Day 08 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "مرة واحدة",
+    "subject_setup": "A school corridor at dusk, a teenage boy standing alone by the lockers, a group laughing far down the hall",
+    "focal_tension": "A single evidence tag lying on the floor at the boy's feet",
+    "stamp": "FALSE EVIDENCE",
+    "labels": [
+      "MEMORY",
+      "EVIDENCE",
+      "VERDICT",
+      "CHECK"
+    ],
+    "beats": [
+      "مرة واحدة اتكلمت واتضحك عليك.",
+      "ودماغك خزّنتها دليل. وبقت تطلعها كل ما تيجي تتكلم: فاكر اللي حصل؟",
+      "طب دليل على إيه بالظبط؟ إنك كنت صغير وانت بتجرب. ده كل اللي بتثبته.",
+      "لسه بتصدق الدليل ده، ولا شفت قد إيه هو ضعيف؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_024/beat_1.wav",
+      "assets/gzb_024/beat_2.wav",
+      "assets/gzb_024/beat_3.wav",
+      "assets/gzb_024/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_024/scene_01.jpg",
+      "assets/gzb_024/scene_02.jpg",
+      "assets/gzb_024/scene_03.jpg",
+      "assets/gzb_024/scene_04.jpg"
+    ],
+    "music_offset": 12.1,
+    "description": "مرة واحدة اتكلمت واتضحك عليك، ودماغك خزنتها دليل. دليل على إيه بالظبط؟ إنك كنت صغير وانت بتجرب. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "الذكرى دي: دليل عليك، ولا على إنك كنت صغير؟ 👇",
+    "course_day": 3,
+    "source_moment": "Screen 2, first experiences as false evidence"
+  },
+  {
+    "id": "gzb_025",
+    "slug": "screen_3_the_compassion_mirror",
+    "title": "لو الطفل ده جالك دلوقتي",
+    "publish_time": "Day 09 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "عشر سنين",
+    "subject_setup": "A grown man kneeling in a dim hallway at eye level with a ten-year-old boy, the boy's face in soft shadow",
+    "focal_tension": "The man's hand stopped in mid-air halfway to the boy's shoulder",
+    "stamp": "COMPASSION MIRROR",
+    "labels": [
+      "QUESTION",
+      "MEMORY",
+      "MIRROR",
+      "CHECK"
+    ],
+    "beats": [
+      "الطفل اللي عنده عشر سنين جالك دلوقتي.",
+      "نفس الطفل اللي اتربى في نفس البيت، واتعلم نفس الحاجات، وشاف نفس اللي انت شفته.",
+      "هتلومه إنه خاف؟ إنه سكت؟ إنه حاول يرضي الكل عشان يتحب؟ ولا هتفهمه؟",
+      "هتلومه على اللي عمله، ولا هتطبطب عليه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_025/beat_1.wav",
+      "assets/gzb_025/beat_2.wav",
+      "assets/gzb_025/beat_3.wav",
+      "assets/gzb_025/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_025/scene_01.jpg",
+      "assets/gzb_025/scene_02.jpg",
+      "assets/gzb_025/scene_03.jpg",
+      "assets/gzb_025/scene_04.jpg"
+    ],
+    "music_offset": 25.8,
+    "description": "لو الطفل اللي عنده عشر سنين، اللي اتربى في نفس البيت، جالك دلوقتي — هتلومه على حاجة؟ #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "لو الطفل ده جالك: هتلومه، ولا هتطبطب عليه؟ 👇",
+    "course_day": 3,
+    "source_moment": "Screen 3, the Compassion Mirror"
+  },
+  {
+    "id": "gzb_026",
+    "slug": "screen_4_the_three_breaths",
+    "title": "عشرين ثانية قبل أي موقف",
+    "publish_time": "Day 09 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "تلات أنفاس",
+    "subject_setup": "A man standing on a dark street outside a lit restaurant door, his breath visible in the cold air",
+    "focal_tension": "The cloud of breath leaving his mouth, caught in the doorway light",
+    "stamp": "THREE BREATHS",
+    "labels": [
+      "DRILL",
+      "PAUSE",
+      "CHOICE",
+      "CHECK"
+    ],
+    "beats": [
+      "تلات أنفاس قبل أي موقف.",
+      "شهيق بطيء من مناخيرك، وزفير أطول منه من بقك. تلات مرات بس، مش أكتر.",
+      "عشرين ثانية بس، بتفصل البرنامج عن قرارك. من غيرهم، البرنامج هو اللي بيقرر.",
+      "المرة الجاية: هتاخد التلات أنفاس، ولا هتدخل على طول؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_026/beat_1.wav",
+      "assets/gzb_026/beat_2.wav",
+      "assets/gzb_026/beat_3.wav",
+      "assets/gzb_026/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_026/scene_01.jpg",
+      "assets/gzb_026/scene_02.jpg",
+      "assets/gzb_026/scene_03.jpg",
+      "assets/gzb_026/scene_04.jpg"
+    ],
+    "music_offset": 39.5,
+    "description": "تلات أنفاس قبل أي موقف. عشرين ثانية بتفصل البرنامج عن قرارك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "المرة الجاية: هتاخد التلات أنفاس، ولا هتدخل على طول؟ 👇",
+    "course_day": 3,
+    "source_moment": "Screen 4, the three breaths"
+  },
+  {
+    "id": "gzb_027",
+    "slug": "daily_weapon_push_and_pull",
+    "title": "جملة بتدي وتاخد",
+    "publish_time": "Day 09 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "خسارة",
+    "subject_setup": "Two hands on a cafe table, a man's hand sliding a sugar cube toward a woman's hand, then pulling it back",
+    "focal_tension": "The sugar cube halfway between the two hands",
+    "stamp": "PUSH AND PULL",
+    "labels": [
+      "WEAPON",
+      "PUSH",
+      "PULL",
+      "CHECK"
+    ],
+    "beats": [
+      "إنتي جميلة، خسارة إنك مش التايب بتاعي.",
+      "جملة واحدة بتدي وتاخد في نفس الوقت. بتديها مجاملة، وبتسحب منها التأكيد اللي متعودة عليه.",
+      "وبتتقال بابتسامة وهزار، مش بجد. الهدف إنك متبقاش متوقع، مش إنك تجرحها.",
+      "هتقولها بهزار وثقة، ولا هتتكسف وتسكت زي كل مرة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_027/beat_1.wav",
+      "assets/gzb_027/beat_2.wav",
+      "assets/gzb_027/beat_3.wav",
+      "assets/gzb_027/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_027/scene_01.jpg",
+      "assets/gzb_027/scene_02.jpg",
+      "assets/gzb_027/scene_03.jpg",
+      "assets/gzb_027/scene_04.jpg"
+    ],
+    "music_offset": 53.2,
+    "description": "إنتي جميلة… خسارة إنك مش التايب بتاعي. جملة واحدة بتدي وتاخد في نفس الوقت. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "الجملة دي: هتقولها بهزار، ولا هتتكسف؟ 👇",
+    "course_day": 3,
+    "source_moment": "Daily weapon, push and pull"
+  },
+  {
+    "id": "gzb_028",
+    "slug": "insight_she_is_not_looking_for_the_perfect_m",
+    "title": "هي مش عايزة راجل مثالي",
+    "publish_time": "Day 10 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "عيوبه",
+    "subject_setup": "Two men side by side in a dark gallery, one in a flawless suit standing rigid, the other in a creased shirt leaning easy",
+    "focal_tension": "The second man's small scar on his chin catching the light",
+    "stamp": "NOT PERFECT",
+    "labels": [
+      "INSIGHT",
+      "CONTRAST",
+      "CHOICE",
+      "CHECK"
+    ],
+    "beats": [
+      "هي مش بتدور على راجل مش بيغلط.",
+      "بين راجل كامل مش بيغلط، وراجل عنده عيوب عارفها ومش خايف منها.",
+      "هي بتختار التاني. في كل مرة. لأن اللي مش خايف من عيوبه، مش هيخاف من حاجة.",
+      "إنت بتخبي عيوبك، ولا عارفها ومرتاح معاها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_028/beat_1.wav",
+      "assets/gzb_028/beat_2.wav",
+      "assets/gzb_028/beat_3.wav",
+      "assets/gzb_028/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_028/scene_01.jpg",
+      "assets/gzb_028/scene_02.jpg",
+      "assets/gzb_028/scene_03.jpg",
+      "assets/gzb_028/scene_04.jpg"
+    ],
+    "music_offset": 66.9,
+    "description": "بين راجل كامل مش بيغلط، وراجل عنده عيوب عارفها ومش خايف منها، هي بتختار التاني. في كل مرة. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "عيوبك: بتخبيها، ولا عارفها ومرتاح؟ 👇",
+    "course_day": 3,
+    "source_moment": "Insight, she is not looking for the perfect man"
+  },
+  {
+    "id": "gzb_029",
+    "slug": "daily_weapon_the_hardest_thing_question",
+    "title": "سؤال بيوصل لحتة محدش وصلها",
+    "publish_time": "Day 10 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "أصعب حاجة",
+    "subject_setup": "A woman's hand holding a cup at a window table at night, the rest of her face out of frame, rain on the glass",
+    "focal_tension": "Her thumb pressed hard against the rim of the cup",
+    "stamp": "HARDEST THING",
+    "labels": [
+      "WEAPON",
+      "QUESTION",
+      "DEPTH",
+      "CHECK"
+    ],
+    "beats": [
+      "إيه أصعب حاجة اتعلمتيها لوحدك؟",
+      "اتعلمتيها في حياتك من غير ما حد يعلمهالك، لا أهلك ولا مدرسة ولا حد.",
+      "سؤال بيوصل لحتة محدش وصلها، لأن معظم الناس بيسألوا عن الشغل والدراسة وبس.",
+      "هتسأله وتسكت وتسمع للآخر، ولا هتقاطعها بقصتك إنت؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_029/beat_1.wav",
+      "assets/gzb_029/beat_2.wav",
+      "assets/gzb_029/beat_3.wav",
+      "assets/gzb_029/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_029/scene_01.jpg",
+      "assets/gzb_029/scene_02.jpg",
+      "assets/gzb_029/scene_03.jpg",
+      "assets/gzb_029/scene_04.jpg"
+    ],
+    "music_offset": 80.6,
+    "description": "إيه أصعب حاجة اتعلمتيها في حياتك من غير ما حد علمهالك؟ سؤال بيوصل لحتة محدش وصلها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "لو سألت السؤال ده: هتسكت وتسمع، ولا هتقاطع؟ 👇",
+    "course_day": 3,
+    "source_moment": "Daily weapon, the hardest-thing question"
+  },
+  {
+    "id": "gzb_030",
+    "slug": "daily_weapon_the_younger_self_question",
+    "title": "رسالة لنفسي الصغير",
+    "publish_time": "Day 10 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "وشها اتغير",
+    "subject_setup": "A handwritten letter folded once on a dark desk, an envelope with no name next to it, one lamp",
+    "focal_tension": "The first line of the letter visible but blurred, the ink still wet",
+    "stamp": "YOUNGER SELF",
+    "labels": [
+      "WEAPON",
+      "LETTER",
+      "QUESTION",
+      "CHECK"
+    ],
+    "beats": [
+      "كتبت امبارح رسالة طويلة لنفسي الصغير.",
+      "قلتله الحاجات اللي كان محتاج يسمعها وهو صغير، وما حدش قالهاله ساعتها.",
+      "النهارده هسألها نفس السؤال: لو هتكتبي رسالة لنفسك الصغيرة، هتقوليلها إيه؟ وهشوف وشها بيتغير إزاي.",
+      "وإنت، كتبت الرسالة بتاعتك لنفسك الصغير، ولا لسه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_030/beat_1.wav",
+      "assets/gzb_030/beat_2.wav",
+      "assets/gzb_030/beat_3.wav",
+      "assets/gzb_030/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_030/scene_01.jpg",
+      "assets/gzb_030/scene_02.jpg",
+      "assets/gzb_030/scene_03.jpg",
+      "assets/gzb_030/scene_04.jpg"
+    ],
+    "music_offset": 94.3,
+    "description": "كتبت رسالة لنفسي الصغير امبارح. النهارده هسألها نفس السؤال، وهشوف وشها بيتغير إزاي. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+    "pinned_comment": "كتبت رسالة لنفسك الصغير، ولا لسه؟ 👇",
+    "course_day": 3,
+    "source_moment": "Daily weapon, the younger-self question"
+  },
+  {
+    "id": "gzb_031",
+    "slug": "screen_3_the_point_in_the_centre_of_the_ches",
+    "title": "حاجة عمرك ما حسيتها",
+    "publish_time": "Day 11 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "قد الحمصاية",
+    "subject_setup": "A man's chest in a plain dark t-shirt, close up, one hand resting flat over the sternum",
+    "focal_tension": "A tiny warm point of light glowing faintly through the fabric under his palm",
+    "stamp": "CENTRE POINT",
+    "labels": [
+      "DRILL",
+      "FOCUS",
+      "SENSATION",
+      "CHECK"
+    ],
+    "beats": [
+      "نقطة صغيرة قد الحمصاية في وسط صدرك.",
+      "اقعد مرتاح، وغمّض عينك، وحط تركيزك كله عليها هي بس. ستين ثانية من غير ما تتحرك.",
+      "هتحس بحاجة عمرك ما حسيتها قبل كده. دفا، أو تقل، أو حاجة ثابتة مش بتتهز.",
+      "جربتها وحسيت بحاجة، ولا لسه مستني تجربها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_031/beat_1.wav",
+      "assets/gzb_031/beat_2.wav",
+      "assets/gzb_031/beat_3.wav",
+      "assets/gzb_031/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_031/scene_01.jpg",
+      "assets/gzb_031/scene_02.jpg",
+      "assets/gzb_031/scene_03.jpg",
+      "assets/gzb_031/scene_04.jpg"
+    ],
+    "music_offset": 7.0,
+    "description": "نقطة قد الحمصاية في وسط صدرك. ٦٠ ثانية تركيز عليها، وهتحس بحاجة عمرك ما حسيتها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "الستين ثانية دول: حسيت بحاجة، ولا لأ؟ 👇",
+    "course_day": 4,
+    "source_moment": "Screen 3, the point in the centre of the chest"
+  },
+  {
+    "id": "gzb_032",
+    "slug": "screen_2_you_are_already_complete",
+    "title": "الجملة اللي بتغير كل حاجة",
+    "publish_time": "Day 11 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "كامل أصلاً",
+    "subject_setup": "A man sitting on a stone step at dawn by the sea, nothing in his hands, the horizon flat behind him",
+    "focal_tension": "His open empty palms resting on his knees, facing up",
+    "stamp": "ALREADY COMPLETE",
+    "labels": [
+      "INPUT",
+      "BELIEF",
+      "REWRITE",
+      "CHECK"
+    ],
+    "beats": [
+      "مش محتاج تبقى أحسن. إنت كامل أصلاً.",
+      "كل اللي محتاجه إنك تفتكر ده. مش تتعلمه من الأول، ولا تكسبه من حد.",
+      "الفرق بين الجملتين هو الفرق بين حياة بتجري فيها ورا حاجة، وحياة بتعيشها من مكانك.",
+      "إنت عايش بجملة محتاج أبقى أحسن، ولا أنا كامل؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_032/beat_1.wav",
+      "assets/gzb_032/beat_2.wav",
+      "assets/gzb_032/beat_3.wav",
+      "assets/gzb_032/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_032/scene_01.jpg",
+      "assets/gzb_032/scene_02.jpg",
+      "assets/gzb_032/scene_03.jpg",
+      "assets/gzb_032/scene_04.jpg"
+    ],
+    "music_offset": 20.7,
+    "description": "مش محتاج تبقى أحسن. إنت كامل أصلاً ومحتاج تفتكر. الفرق بين الجملتين هو الفرق بين حياة وحياة. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "الجملة اللي عايش بيها: «محتاج أبقى أحسن» ولا «أنا كامل»؟ 👇",
+    "course_day": 4,
+    "source_moment": "Screen 2, you are already complete"
+  },
+  {
+    "id": "gzb_033",
+    "slug": "screen_2_approval_is_a_bonus",
+    "title": "مين اللي بيحدد يومك؟",
+    "publish_time": "Day 11 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "بونس",
+    "subject_setup": "A phone on a desk showing a blurred social feed, a man's hand pushing it away to the edge of the table",
+    "focal_tension": "The phone at the very edge of the desk, about to tip",
+    "stamp": "APPROVAL IS A BONUS",
+    "labels": [
+      "INPUT",
+      "VALUE",
+      "SHIFT",
+      "CHECK"
+    ],
+    "beats": [
+      "لحد ما قيمتك تبقى في إيدك إنت.",
+      "كل رأي من برة هيحدد يومك. لايك قليل يزعّلك، وكلمة حلوة تفرّحك طول اليوم.",
+      "الموافقة دي بونس، مش الأصل. لو جت، أهلاً بيها. ولو ما جتش، يومك مكمل عادي.",
+      "قيمتك النهارده كانت في إيدك، ولا في إيد غيرك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_033/beat_1.wav",
+      "assets/gzb_033/beat_2.wav",
+      "assets/gzb_033/beat_3.wav",
+      "assets/gzb_033/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_033/scene_01.jpg",
+      "assets/gzb_033/scene_02.jpg",
+      "assets/gzb_033/scene_03.jpg",
+      "assets/gzb_033/scene_04.jpg"
+    ],
+    "music_offset": 34.4,
+    "description": "لحد ما قيمتك تبقى في إيدك، كل رأي من برة هيحدد يومك. الموافقة بونس، مش الأصل. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "قيمتك النهارده: في إيدك، ولا في إيد غيرك؟ 👇",
+    "course_day": 4,
+    "source_moment": "Screen 2, approval is a bonus"
+  },
+  {
+    "id": "gzb_034",
+    "slug": "screen_4_the_reality_test",
+    "title": "قبل ما تدخل أي قعدة",
+    "publish_time": "Day 12 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "دقيقة واحدة",
+    "subject_setup": "A man sitting alone in a parked car at night outside a lit house party, the engine off",
+    "focal_tension": "His hand resting still on the door handle, not pulling it",
+    "stamp": "REALITY TEST",
+    "labels": [
+      "DRILL",
+      "PAUSE",
+      "ENTRY",
+      "CHECK"
+    ],
+    "beats": [
+      "دقيقة واحدة قبل أي موقف اجتماعي.",
+      "مش هتعمل حاجة، ولا هتحضّر كلام، ولا هتراجع إنت هتقول إيه. هتقعد وتتنفس وبس.",
+      "وبعدين ادخل، وشوف الفرق في صوتك وفي جسمك وفي الطريقة اللي الناس بيبصولك بيها.",
+      "هتديها الدقيقة دي المرة الجاية، ولا هتدخل على طول؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_034/beat_1.wav",
+      "assets/gzb_034/beat_2.wav",
+      "assets/gzb_034/beat_3.wav",
+      "assets/gzb_034/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_034/scene_01.jpg",
+      "assets/gzb_034/scene_02.jpg",
+      "assets/gzb_034/scene_03.jpg",
+      "assets/gzb_034/scene_04.jpg"
+    ],
+    "music_offset": 48.1,
+    "description": "دقيقة واحدة قبل أي موقف اجتماعي. مش هتعمل حاجة، هتقعد وتتنفس. وبعدين ادخل وشوف الفرق. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "المرة الجاية: هتاخد الدقيقة، ولا هتدخل على طول؟ 👇",
+    "course_day": 4,
+    "source_moment": "Screen 4, the reality test"
+  },
+  {
+    "id": "gzb_035",
+    "slug": "screen_5_the_body_language_that_speaks_first",
+    "title": "الغرفة كلها عرفت إنك هنا",
+    "publish_time": "Day 12 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "كتفين لورا",
+    "subject_setup": "A man walking down a long hotel corridor toward the camera, shot at chest height, soft lights on both walls",
+    "focal_tension": "His shoulders set back and level while his steps stay unhurried",
+    "stamp": "BODY SPEAKS FIRST",
+    "labels": [
+      "SIGNAL",
+      "POSTURE",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "كتفين لورا، نظر قدام، خطوة عادية.",
+      "مش مشية عرض، ولا صدر منفوخ. مجرد جسم مش خايف ياخد مساحته الطبيعية.",
+      "تلات حاجات بس بتقول للغرفة كلها إنك هنا، من غير ما تفتح بقك ولا تعمل أي مجهود.",
+      "دلوقتي وانت بتتفرج: كتفك لورا، ولا لقدام؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_035/beat_1.wav",
+      "assets/gzb_035/beat_2.wav",
+      "assets/gzb_035/beat_3.wav",
+      "assets/gzb_035/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_035/scene_01.jpg",
+      "assets/gzb_035/scene_02.jpg",
+      "assets/gzb_035/scene_03.jpg",
+      "assets/gzb_035/scene_04.jpg"
+    ],
+    "music_offset": 61.8,
+    "description": "كتفين لورا، نظر قدام، خطوة عادية. تلات حاجات بتقول للغرفة كلها إنك هنا من غير ما تتكلم. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "كتفك دلوقتي: لورا، ولا لقدام؟ 👇",
+    "course_day": 4,
+    "source_moment": "Screen 5, the body language that speaks first"
+  },
+  {
+    "id": "gzb_036",
+    "slug": "screen_5_the_circle_k_story",
+    "title": "مشيت من غير ما آخد رقمها",
+    "publish_time": "Day 12 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "الكافيه",
+    "subject_setup": "A small cafe table seen from the doorway at night, two cups, one chair pushed back and empty",
+    "focal_tension": "The empty chair still turning slightly after someone stood up",
+    "stamp": "THE CAFE STORY",
+    "labels": [
+      "STORY",
+      "MOMENT",
+      "FEELING",
+      "CHECK"
+    ],
+    "beats": [
+      "قمت مشيت من غير ما آخد رقمها.",
+      "كنت قاعد مع بنت جامعة في كافيه، والكلام ماشي حلو، وكل حاجة بتقول كمّل.",
+      "وقفت، وابتسمت، ومشيت. اللي حسيته في اللحظة دي مش هقدر أوصفه، لأني ما كنتش محتاج حاجة منها.",
+      "لو مكاني: كنت هتاخد الرقم، ولا هتمشي؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_036/beat_1.wav",
+      "assets/gzb_036/beat_2.wav",
+      "assets/gzb_036/beat_3.wav",
+      "assets/gzb_036/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_036/scene_01.jpg",
+      "assets/gzb_036/scene_02.jpg",
+      "assets/gzb_036/scene_03.jpg",
+      "assets/gzb_036/scene_04.jpg"
+    ],
+    "music_offset": 75.5,
+    "description": "قعدت مع بنت جامعة في كافيه، وقمت مشيت من غير ما آخد رقمها. اللي حسيته في اللحظة دي مش هقدر أوصفه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "لو مكاني: كنت هتاخد الرقم، ولا هتمشي؟ 👇",
+    "course_day": 4,
+    "source_moment": "Screen 5, the Circle K story"
+  },
+  {
+    "id": "gzb_037",
+    "slug": "daily_weapon_flipping_the_frame",
+    "title": "مين ماسك القعدة؟",
+    "publish_time": "Day 13 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "مايل لقدام",
+    "subject_setup": "Two people at a cafe table seen from across the street through a window, one leaning far forward, one sitting back",
+    "focal_tension": "The gap between the leaning man's chest and the table edge",
+    "stamp": "FLIPPING THE FRAME",
+    "labels": [
+      "WEAPON",
+      "OBSERVE",
+      "FRAME",
+      "CHECK"
+    ],
+    "beats": [
+      "بص على أي اتنين قاعدين في كافيه.",
+      "مش على كلامهم، على أجسامهم. مين مايل لقدام، ومين قاعد مسنود لورا ومرتاح.",
+      "اللي مايل بجسمه ناحية التاني هو اللي ماسك أقل من نص الإطار. جسمه بيطلب، والتاني بيدي.",
+      "آخر قعدة ليك: كنت مايل لقدام، ولا مسنود لورا؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_037/beat_1.wav",
+      "assets/gzb_037/beat_2.wav",
+      "assets/gzb_037/beat_3.wav",
+      "assets/gzb_037/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_037/scene_01.jpg",
+      "assets/gzb_037/scene_02.jpg",
+      "assets/gzb_037/scene_03.jpg",
+      "assets/gzb_037/scene_04.jpg"
+    ],
+    "music_offset": 89.2,
+    "description": "بص على أي اتنين قاعدين في كافيه. اللي مايل بجسمه ناحية التاني هو اللي ماسك أقل من نص الإطار. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "آخر قعدة: كنت مايل لقدام، ولا مسنود لورا؟ 👇",
+    "course_day": 4,
+    "source_moment": "Daily weapon, flipping the frame"
+  },
+  {
+    "id": "gzb_038",
+    "slug": "daily_weapon_the_thing_nobody_notices",
+    "title": "الباب اللي محدش فتحه",
+    "publish_time": "Day 13 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "لاحظها",
+    "subject_setup": "A half-open wooden door at the end of a dark corridor, warm light spilling through the gap",
+    "focal_tension": "The thin bright line of light across the floor tiles",
+    "stamp": "UNNOTICED THING",
+    "labels": [
+      "WEAPON",
+      "QUESTION",
+      "DOOR",
+      "CHECK"
+    ],
+    "beats": [
+      "في حاجة فيكي عمرك ما قلتيها لحد.",
+      "ونفسك حد يلاحظها من غير ما تقوليها. السؤال ده بيقولها إنك شايف إن جواها أكتر من اللي باين.",
+      "ومش محتاج تخمن الحاجة دي. السؤال لوحده بيفتح الباب، وهي اللي بتقرر تدخل ولا لأ.",
+      "هتسأل وتستنى، ولا هتحاول تخمن بدالها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_038/beat_1.wav",
+      "assets/gzb_038/beat_2.wav",
+      "assets/gzb_038/beat_3.wav",
+      "assets/gzb_038/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_038/scene_01.jpg",
+      "assets/gzb_038/scene_02.jpg",
+      "assets/gzb_038/scene_03.jpg",
+      "assets/gzb_038/scene_04.jpg"
+    ],
+    "music_offset": 1.9,
+    "description": "في حاجة فيكي عمرك ما قلتيها لحد، ونفسك حد يلاحظها من غير ما تقوليها. السؤال ده بيفتح الباب. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "هتسأل السؤال وتستنى، ولا هتخمن بدالها؟ 👇",
+    "course_day": 4,
+    "source_moment": "Daily weapon, the thing nobody notices"
+  },
+  {
+    "id": "gzb_039",
+    "slug": "daily_weapon_when_were_you_last_truly_happy",
+    "title": "سؤال معظم الناس مش هيعرفوا يجاوبوه",
+    "publish_time": "Day 13 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "مبسوطة بجد",
+    "subject_setup": "A woman on a balcony at night looking at the city, her face turned three-quarters away, hair moving in wind",
+    "focal_tension": "Her lips just parted as if she is about to answer",
+    "stamp": "TRULY HAPPY",
+    "labels": [
+      "WEAPON",
+      "QUESTION",
+      "PAUSE",
+      "CHECK"
+    ],
+    "beats": [
+      "امتى آخر مرة حسيتي إنك مبسوطة بجد؟",
+      "سؤال جريء، لأن معظم الناس مش هيعرفوا يجاوبوا عليه من أول مرة.",
+      "وهي بتفكر، اسكت. السكوت ده بيقولها إنك عايز إجابة حقيقية، مش أي كلام يعدّي القعدة.",
+      "إنت نفسك تعرف تجاوب السؤال ده، ولا لأ؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_039/beat_1.wav",
+      "assets/gzb_039/beat_2.wav",
+      "assets/gzb_039/beat_3.wav",
+      "assets/gzb_039/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_039/scene_01.jpg",
+      "assets/gzb_039/scene_02.jpg",
+      "assets/gzb_039/scene_03.jpg",
+      "assets/gzb_039/scene_04.jpg"
+    ],
+    "music_offset": 15.6,
+    "description": "امتى آخر مرة حسيتي إنك مبسوطة بجد؟ سؤال جريء لأن معظم الناس مش هيعرفوا يجاوبوا. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "إنت نفسك: تعرف امتى آخر مرة كنت مبسوط بجد، ولا لأ؟ 👇",
+    "course_day": 4,
+    "source_moment": "Daily weapon, when were you last truly happy"
+  },
+  {
+    "id": "gzb_040",
+    "slug": "insight_she_likes_being_the_one_who_runs",
+    "title": "ليه بتفكر في اللي تعبها؟",
+    "publish_time": "Day 14 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "على طبق",
+    "subject_setup": "A silver serving tray on a white tablecloth holding a single red rose, under a hard spotlight",
+    "focal_tension": "One fallen petal on the cloth beside the tray",
+    "stamp": "THE CHASE",
+    "labels": [
+      "INSIGHT",
+      "CONTRAST",
+      "DESIGN",
+      "CHECK"
+    ],
+    "beats": [
+      "اللي بيجيلها على طبق بتاخده عادي.",
+      "بتقول شكراً، وبتمشي، ومش بتفكر فيه تاني بالليل. لأنه ما كلفهاش حاجة خالص.",
+      "واللي بتتعب عشانه بتفكر فيه. ده مش لعب ولا تقل مصطنع، ده التركيب الطبيعي للدماغ.",
+      "إنت بتديها كل حاجة على طبق، ولا بتسيب مساحة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_040/beat_1.wav",
+      "assets/gzb_040/beat_2.wav",
+      "assets/gzb_040/beat_3.wav",
+      "assets/gzb_040/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_040/scene_01.jpg",
+      "assets/gzb_040/scene_02.jpg",
+      "assets/gzb_040/scene_03.jpg",
+      "assets/gzb_040/scene_04.jpg"
+    ],
+    "music_offset": 29.3,
+    "description": "اللي بيجيلها على طبق بتاخده عادي. اللي بتتعب عشانه بتفكر فيه. ده مش لعب، ده التركيب. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاكتمال الداخلي, لغة الجسد",
+    "pinned_comment": "إنت بتدي كل حاجة على طبق، ولا بتسيب مساحة؟ 👇",
+    "course_day": 4,
+    "source_moment": "Insight, she likes being the one who runs"
+  },
+  {
+    "id": "gzb_041",
+    "slug": "screen_2_the_foundation_under_the_building",
+    "title": "ليه في عماير بتقع وعماير لأ؟",
+    "publish_time": "Day 14 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "الأساس",
+    "subject_setup": "A cutaway view of a building standing during an earthquake, the ground cracked, deep concrete pillars visible below the surface",
+    "focal_tension": "The deep underground pillars glowing faintly while the ground above shakes",
+    "stamp": "THE FOUNDATION",
+    "labels": [
+      "INPUT",
+      "STRUCTURE",
+      "GROUND",
+      "CHECK"
+    ],
+    "beats": [
+      "العمارة اللي بتقف في الزلزال مش بحيطانها.",
+      "الحيطان بتتشرخ، والشبابيك بتتكسر، والدهان بيقع. كل اللي فوق الأرض بيتهز.",
+      "بتقف بحاجة تحت الأرض محدش شايفها. وإنت كمان، ثباتك في الحاجة اللي الناس مش شايفاها.",
+      "إنت بتشتغل على الحيطان، ولا على الأساس؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_041/beat_1.wav",
+      "assets/gzb_041/beat_2.wav",
+      "assets/gzb_041/beat_3.wav",
+      "assets/gzb_041/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_041/scene_01.jpg",
+      "assets/gzb_041/scene_02.jpg",
+      "assets/gzb_041/scene_03.jpg",
+      "assets/gzb_041/scene_04.jpg"
+    ],
+    "music_offset": 43.0,
+    "description": "العمارة اللي بتقف في الزلزال مش بتقف بحيطانها. بتقف بحاجة تحت الأرض محدش شايفها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "بتشتغل على الحيطان، ولا على الأساس؟ 👇",
+    "course_day": 5,
+    "source_moment": "Screen 2, the foundation under the building"
+  },
+  {
+    "id": "gzb_042",
+    "slug": "screen_3_the_pharmacy_story",
+    "title": "اتهموني إني هسرق",
+    "publish_time": "Day 14 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "دقيقة سكوت",
+    "subject_setup": "Two men facing each other across a pharmacy counter at night, shelves of medicine boxes blurred behind",
+    "focal_tension": "The younger man's steady eyes locked on the older man's face",
+    "stamp": "THE PHARMACY",
+    "labels": [
+      "STORY",
+      "ACCUSATION",
+      "SILENCE",
+      "CHECK"
+    ],
+    "beats": [
+      "مديري اتهمني قدام الكاشير إني هسرق.",
+      "أي حد مكاني كان هيعلّي صوته ويدافع، أو كان هيتكسر ويعتذر عن حاجة ما عملهاش.",
+      "أنا وقفت دقيقة كاملة ساكت، عيني في عينه، من غير زعل ولا خوف. وتاني يوم جه اعتذر.",
+      "إنت مكاني: كنت هتدافع، ولا هتسكت؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_042/beat_1.wav",
+      "assets/gzb_042/beat_2.wav",
+      "assets/gzb_042/beat_3.wav",
+      "assets/gzb_042/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_042/scene_01.jpg",
+      "assets/gzb_042/scene_02.jpg",
+      "assets/gzb_042/scene_03.jpg",
+      "assets/gzb_042/scene_04.jpg"
+    ],
+    "music_offset": 56.7,
+    "description": "مديري في الصيدلية اتهمني قدام الكاشير إني هسرق. وقفت دقيقة كاملة ساكت، بعيني في عينه. تاني يوم جه اعتذر. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "لو اتهموك كده: هتدافع، ولا هتسكت؟ 👇",
+    "course_day": 5,
+    "source_moment": "Screen 3, the pharmacy story"
+  },
+  {
+    "id": "gzb_043",
+    "slug": "screen_4_the_ego_needs_a_reaction",
+    "title": "ليه السكوت بيكسر الإيجو؟",
+    "publish_time": "Day 15 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "المرايا",
+    "subject_setup": "A loud man mid-shout pointing his finger, reflected in a tall mirror while the person he shouts at stands calm",
+    "focal_tension": "The shouting man's own face in the mirror, suddenly uncertain",
+    "stamp": "EGO NEEDS A REACTION",
+    "labels": [
+      "INSIGHT",
+      "EGO",
+      "MIRROR",
+      "CHECK"
+    ],
+    "beats": [
+      "الإيجو مش بيتكسر بالرد، بيتكسر بالسكوت.",
+      "اللي بيستفزك عايز رد. زعيق أو تبرير، أي حاجة تأكدله إنه أقوى منك وإنه ماسكك.",
+      "لما متديش رد، بيلاقي نفسه واقف قدام مرايا. ومش بيستحمل يشوف اللي فيها.",
+      "آخر مرة حد استفزك: رديت، ولا سبته قدام المرايا؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_043/beat_1.wav",
+      "assets/gzb_043/beat_2.wav",
+      "assets/gzb_043/beat_3.wav",
+      "assets/gzb_043/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_043/scene_01.jpg",
+      "assets/gzb_043/scene_02.jpg",
+      "assets/gzb_043/scene_03.jpg",
+      "assets/gzb_043/scene_04.jpg"
+    ],
+    "music_offset": 70.4,
+    "description": "الإيجو مش بيتكسر بالرد، بيتكسر بالسكوت. لما متديش رد، اللي قدامك بيلاقي نفسه واقف قدام مرايا. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "آخر مرة حد استفزك: رديت، ولا سكت؟ 👇",
+    "course_day": 5,
+    "source_moment": "Screen 4, the ego needs a reaction"
+  },
+  {
+    "id": "gzb_044",
+    "slug": "screen_4_silence_as_presence",
+    "title": "أنا مش محتاج أثبت حاجة",
+    "publish_time": "Day 15 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "حضور",
+    "subject_setup": "A man sitting completely still in a crowded, noisy cafe, everyone around him talking and gesturing in motion blur",
+    "focal_tension": "His hands resting still on the table while every other hand is moving",
+    "stamp": "SILENCE AS PRESENCE",
+    "labels": [
+      "INSIGHT",
+      "SILENCE",
+      "MEANING",
+      "CHECK"
+    ],
+    "beats": [
+      "السكوت مش سلاح هجوم، ده سلاح حضور.",
+      "مش بتسكت عشان تعاقب حد، ولا عشان تبان غامض أو تقيل. بتسكت لأنك موجود فعلاً.",
+      "السكوت ده بيقول جملة واحدة من غير صوت: أنا مش محتاج أثبت حاجة لحد هنا.",
+      "سكوتك عادة بيبقى حضور، ولا هروب؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_044/beat_1.wav",
+      "assets/gzb_044/beat_2.wav",
+      "assets/gzb_044/beat_3.wav",
+      "assets/gzb_044/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_044/scene_01.jpg",
+      "assets/gzb_044/scene_02.jpg",
+      "assets/gzb_044/scene_03.jpg",
+      "assets/gzb_044/scene_04.jpg"
+    ],
+    "music_offset": 84.1,
+    "description": "السكوت مش سلاح هجوم، ده سلاح حضور. بيقول: أنا مش محتاج أثبت حاجة. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "سكوتك عادة: حضور، ولا هروب؟ 👇",
+    "course_day": 5,
+    "source_moment": "Screen 4, silence as presence"
+  },
+  {
+    "id": "gzb_045",
+    "slug": "screen_5_the_return_point",
+    "title": "ارجع لأرضيتك وانت بتتكلم",
+    "publish_time": "Day 15 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "نقطة الرجوع",
+    "subject_setup": "A man mid-conversation at a party, glass in hand, shot from the side with the background blurred",
+    "focal_tension": "A faint warm point of light at the centre of his chest under his shirt",
+    "stamp": "RETURN POINT",
+    "labels": [
+      "DRILL",
+      "ANCHOR",
+      "RETURN",
+      "CHECK"
+    ],
+    "beats": [
+      "نفس واحد، والنقطة في وسط صدرك.",
+      "ثانية واحدة بس، وانت لسه في وسط الكلام. محدش هياخد باله إنك عملت أي حاجة.",
+      "الحركة الصغيرة دي بترجّعك لأرضيتك لما تحس إنك بتتسحب، أو بتتكلم بسرعة، أو بتحاول تبهر.",
+      "هتجربها في أول كلام النهارده، ولا هتنساها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_045/beat_1.wav",
+      "assets/gzb_045/beat_2.wav",
+      "assets/gzb_045/beat_3.wav",
+      "assets/gzb_045/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_045/scene_01.jpg",
+      "assets/gzb_045/scene_02.jpg",
+      "assets/gzb_045/scene_03.jpg",
+      "assets/gzb_045/scene_04.jpg"
+    ],
+    "music_offset": 97.8,
+    "description": "نفس واحد، النقطة في وسط صدرك، ثانية واحدة — وانت لسه في وسط الكلام. الحركة دي بترجعك لأرضيتك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "هتجرب نقطة الرجوع النهارده، ولا هتنساها؟ 👇",
+    "course_day": 5,
+    "source_moment": "Screen 5, the Return Point"
+  },
+  {
+    "id": "gzb_046",
+    "slug": "screen_1_ground_is_how_fast_you_return",
+    "title": "مش مهم إنك تتهز",
+    "publish_time": "Day 16 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "كام ثانية؟",
+    "subject_setup": "A small sailing boat tilted hard by a wave on a dark sea, the mast swinging back upright",
+    "focal_tension": "The mast at the exact moment it passes back through vertical",
+    "stamp": "SPEED OF RETURN",
+    "labels": [
+      "INSIGHT",
+      "SHAKE",
+      "RETURN",
+      "CHECK"
+    ],
+    "beats": [
+      "مش مهم إنك تتهز. الدنيا هتهزك.",
+      "كلمة من مديرك، رفض من بنت، خبر وحش الصبح. ده هيحصل لأي حد، وهيحصل كتير.",
+      "الأرضية مش إنك ما تتهزش أبداً. الأرضية هي إنت بترجع لنفسك في كام ثانية.",
+      "آخر مرة اتهزيت: رجعت في ثواني، ولا في أيام؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_046/beat_1.wav",
+      "assets/gzb_046/beat_2.wav",
+      "assets/gzb_046/beat_3.wav",
+      "assets/gzb_046/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_046/scene_01.jpg",
+      "assets/gzb_046/scene_02.jpg",
+      "assets/gzb_046/scene_03.jpg",
+      "assets/gzb_046/scene_04.jpg"
+    ],
+    "music_offset": 10.5,
+    "description": "مش مهم إنك تتهز. الدنيا هتتهز. المهم ترجع لأرضيتك في كام ثانية. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "آخر مرة اتهزيت: رجعت في ثواني، ولا في أيام؟ 👇",
+    "course_day": 5,
+    "source_moment": "Screen 1, ground is how fast you return"
+  },
+  {
+    "id": "gzb_047",
+    "slug": "daily_weapon_the_unfinished_story",
+    "title": "القصة الناقصة أقوى",
+    "publish_time": "Day 16 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "هكملها بكره",
+    "subject_setup": "An open book lying face down on a cafe table at night, a bookmark sticking out halfway through",
+    "focal_tension": "The bookmark ribbon hanging off the edge of the table",
+    "stamp": "UNFINISHED STORY",
+    "labels": [
+      "WEAPON",
+      "CUT",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "أنا هكملها بكره، دلوقتي مش وقتها.",
+      "قول الجملة دي وانت في نص قصة حلوة، في اللحظة اللي هي فيها عايزة تعرف حصل إيه.",
+      "القصة الناقصة بتفضل شغالة في دماغها بعد ما تمشي. والقصة الكاملة بتخلص مكانها.",
+      "إنت بتحكي للآخر، ولا بتعرف تقف في النص؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_047/beat_1.wav",
+      "assets/gzb_047/beat_2.wav",
+      "assets/gzb_047/beat_3.wav",
+      "assets/gzb_047/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_047/scene_01.jpg",
+      "assets/gzb_047/scene_02.jpg",
+      "assets/gzb_047/scene_03.jpg",
+      "assets/gzb_047/scene_04.jpg"
+    ],
+    "music_offset": 24.2,
+    "description": "أنا هكملها بكره، دلوقتي مش وقتها. القصة الناقصة أقوى من القصة الكاملة. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "إنت بتحكي القصة للآخر، ولا بتعرف تقف في النص؟ 👇",
+    "course_day": 5,
+    "source_moment": "Daily weapon, the unfinished story"
+  },
+  {
+    "id": "gzb_048",
+    "slug": "daily_weapon_if_there_were_no_laws",
+    "title": "سؤال بيشيل كل الأقنعة",
+    "publish_time": "Day 16 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "مفيش قوانين",
+    "subject_setup": "A carnival mask lying on a dark table, a woman's hand lifting it away from the frame",
+    "focal_tension": "The empty eye holes of the mask catching a sliver of light",
+    "stamp": "NO LAWS",
+    "labels": [
+      "WEAPON",
+      "QUESTION",
+      "MASKS",
+      "CHECK"
+    ],
+    "beats": [
+      "لو مفيش قوانين، إيه أول حاجة هتعمليها؟",
+      "السؤال ده بيشيل كل الأقنعة مرة واحدة، لأنه بيسألها عن نفسها هي، مش عن اللي متوقع منها.",
+      "الإجابة اللي هتقولها في أول ثانية دي الحقيقية. اللي بعدها هي اللي اتعلمت تقولها.",
+      "هتسمع أول إجابة، ولا هتستنى اللي بعدها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_048/beat_1.wav",
+      "assets/gzb_048/beat_2.wav",
+      "assets/gzb_048/beat_3.wav",
+      "assets/gzb_048/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_048/scene_01.jpg",
+      "assets/gzb_048/scene_02.jpg",
+      "assets/gzb_048/scene_03.jpg",
+      "assets/gzb_048/scene_04.jpg"
+    ],
+    "music_offset": 37.9,
+    "description": "لو مفيش قوانين، إيه أول حاجة هتعمليها؟ السؤال ده بيشيل كل الأقنعة مرة واحدة. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "هتصدق أول إجابة، ولا اللي بعدها؟ 👇",
+    "course_day": 5,
+    "source_moment": "Daily weapon, if there were no laws"
+  },
+  {
+    "id": "gzb_049",
+    "slug": "insight_emotional_colouring",
+    "title": "مش كلام رومانسي",
+    "publish_time": "Day 17 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "الأغنية دي",
+    "subject_setup": "A car dashboard at night, a radio display glowing orange, city lights streaking past the windshield",
+    "focal_tension": "The glowing radio display, the only warm light in the car",
+    "stamp": "EMOTIONAL COLOURING",
+    "labels": [
+      "INSIGHT",
+      "MEMORY",
+      "LINK",
+      "CHECK"
+    ],
+    "beats": [
+      "الأغنية دي هتفضل تفكرك بيا.",
+      "مش جملة رومانسية ولا سطر من فيلم. ده اسمه التلوين العاطفي، وبيشتغل في دماغها لوحده.",
+      "أي إحساس حلو بيتربط بحاجة موجودة في اللحظة، أغنية أو ريحة أو مكان. وبيرجع كل ما تقابلها.",
+      "عندك أغنية بتفكرك بحد، ولا لأ؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_049/beat_1.wav",
+      "assets/gzb_049/beat_2.wav",
+      "assets/gzb_049/beat_3.wav",
+      "assets/gzb_049/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_049/scene_01.jpg",
+      "assets/gzb_049/scene_02.jpg",
+      "assets/gzb_049/scene_03.jpg",
+      "assets/gzb_049/scene_04.jpg"
+    ],
+    "music_offset": 51.6,
+    "description": "الأغنية دي هتفضل تفكرك بيا. مش كلام رومانسي، ده التلوين العاطفي بيشتغل في دماغها من غير ما تعرف. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "عندك أغنية بتفكرك بحد معين، ولا لأ؟ 👇",
+    "course_day": 5,
+    "source_moment": "Insight, emotional colouring"
+  },
+  {
+    "id": "gzb_050",
+    "slug": "insight_full_presence_is_forgotten",
+    "title": "القاعدة اللي ورا كل التقنيات",
+    "publish_time": "Day 17 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "الناقص بيتحفظ",
+    "subject_setup": "Two glasses on a bar, one filled to the brim and untouched, the other half full with a lipstick mark",
+    "focal_tension": "The lipstick mark on the rim of the half-full glass",
+    "stamp": "PRESENCE RULE",
+    "labels": [
+      "INSIGHT",
+      "RULE",
+      "CONTRAST",
+      "CHECK"
+    ],
+    "beats": [
+      "اللي حاضر ومكتمل في القعدة بيتنسي.",
+      "قعدة حلوة كاملة من أولها لآخرها بتخلص في دماغها أول ما تقوم، وتبقى ذكرى عادية.",
+      "واللي حاضر وناقص بيتحفظ. كل تقنيات الجاذبية مبنية على القاعدة دي، مش على الكلام الحلو.",
+      "قعداتك بتخلص كاملة، ولا بتسيب حاجة ناقصة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_050/beat_1.wav",
+      "assets/gzb_050/beat_2.wav",
+      "assets/gzb_050/beat_3.wav",
+      "assets/gzb_050/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_050/scene_01.jpg",
+      "assets/gzb_050/scene_02.jpg",
+      "assets/gzb_050/scene_03.jpg",
+      "assets/gzb_050/scene_04.jpg"
+    ],
+    "music_offset": 65.3,
+    "description": "اللي حاضر ومكتمل بينسى، واللي حاضر وناقص بيتحفظ. القاعدة دي كل تقنيات الجاذبية مبنية عليها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الثبات, الهدوء",
+    "pinned_comment": "قعداتك: بتخلص كاملة، ولا بتسيب حاجة ناقصة؟ 👇",
+    "course_day": 5,
+    "source_moment": "Insight, full presence is forgotten"
+  },
+  {
+    "id": "gzb_051",
+    "slug": "screen_2_validation_is_physical",
+    "title": "مش فكرة في دماغك",
+    "publish_time": "Day 17 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "حالة جسمية",
+    "subject_setup": "A man's face in extreme close-up under hard side light, eyebrows lifting slightly, throat visible",
+    "focal_tension": "His eyebrows caught at the exact moment they rise",
+    "stamp": "PHYSICAL VALIDATION",
+    "labels": [
+      "PROGRAMMING",
+      "BODY",
+      "LOCATION",
+      "CHECK"
+    ],
+    "beats": [
+      "طلب الرضا مش فكرة، ده حالة في جسمك.",
+      "بيحصل قبل ما تفكر أصلاً. وقبل ما تاخد بالك إنك بتحاول تعجب حد.",
+      "في صدرك، أو في بطنك، أو في حلقك. أو في حواجبك وهي بتطلع لفوق وانت بتسمع حد مهم.",
+      "عندك بيحصل في صدرك، ولا في حواجبك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_051/beat_1.wav",
+      "assets/gzb_051/beat_2.wav",
+      "assets/gzb_051/beat_3.wav",
+      "assets/gzb_051/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_051/scene_01.jpg",
+      "assets/gzb_051/scene_02.jpg",
+      "assets/gzb_051/scene_03.jpg",
+      "assets/gzb_051/scene_04.jpg"
+    ],
+    "music_offset": 79.0,
+    "description": "طلب الرضا مش فكرة، ده حالة جسمية بتحصل قبل ما تفكر. في صدرك، في بطنك، في حلقك، أو حواجبك وهي بتطلع. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "طلب الرضا عندك بيبان فين: صدرك، بطنك، حلقك، ولا حواجبك؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 2, validation is physical"
+  },
+  {
+    "id": "gzb_052",
+    "slug": "screen_2_the_faces_of_the_program",
+    "title": "غيرت رأيك ليه؟",
+    "publish_time": "Day 18 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "حجة ولا وش؟",
+    "subject_setup": "A group discussion around a table, one man mid-sentence with his hand raised, the faces around him frowning",
+    "focal_tension": "His raised hand starting to fall back down",
+    "stamp": "FACES OF THE PROGRAM",
+    "labels": [
+      "PROGRAMMING",
+      "DEBATE",
+      "SWITCH",
+      "CHECK"
+    ],
+    "beats": [
+      "غيّرت رأيك في نقاش النهارده؟",
+      "لو غيّرته عشان حد جاب حجة أقوى، ده عقل شغال، وده كويس.",
+      "بس لو غيّرته عشان وش حد اتقلب، أو ضحكة اتسحبت، ده مش إنت. ده البرنامج اللي بيتكلم بلسانك.",
+      "آخر مرة غيّرت رأيك: عشان حجة، ولا عشان وش؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_052/beat_1.wav",
+      "assets/gzb_052/beat_2.wav",
+      "assets/gzb_052/beat_3.wav",
+      "assets/gzb_052/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_052/scene_01.jpg",
+      "assets/gzb_052/scene_02.jpg",
+      "assets/gzb_052/scene_03.jpg",
+      "assets/gzb_052/scene_04.jpg"
+    ],
+    "music_offset": 92.7,
+    "description": "غيّرت رأيك في نقاش؟ لو غيّرته عشان وش حد اتغير مش عشان حجة، ده مش إنت. ده البرنامج. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "آخر مرة غيرت رأيك: عشان حجة، ولا عشان وش؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 2, the faces of the program"
+  },
+  {
+    "id": "gzb_053",
+    "slug": "screen_2_filling_the_silence",
+    "title": "ليه بتتكلم في أي حاجة؟",
+    "publish_time": "Day 18 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "الصمت الطويل",
+    "subject_setup": "Two people sitting on a bench at night facing a dark river, a gap of space between them",
+    "focal_tension": "The man's mouth just opening to break the silence",
+    "stamp": "FILLING THE SILENCE",
+    "labels": [
+      "PROGRAMMING",
+      "SILENCE",
+      "FEAR",
+      "CHECK"
+    ],
+    "beats": [
+      "أول ما الصمت يطول، بتتكلم في أي حاجة.",
+      "الجو، الشغل، أي موضوع يسد الفراغ. وبتحس إنك لو سكت ثانية كمان هتخسر القعدة.",
+      "الصمت عمره ما كان المشكلة. الخوف منه هو المشكلة، وهو اللي بيخليك تقول كلام ملوش لازمة.",
+      "هتقدر تسيب الصمت يكمل، ولا هتملاه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_053/beat_1.wav",
+      "assets/gzb_053/beat_2.wav",
+      "assets/gzb_053/beat_3.wav",
+      "assets/gzb_053/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_053/scene_01.jpg",
+      "assets/gzb_053/scene_02.jpg",
+      "assets/gzb_053/scene_03.jpg",
+      "assets/gzb_053/scene_04.jpg"
+    ],
+    "music_offset": 5.4,
+    "description": "أول ما الصمت يطول، بتلاقي نفسك بتتكلم عن أي حاجة. الصمت مش المشكلة، الخوف منه هو المشكلة. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "لما الصمت يطول: بتسيبه، ولا بتملاه؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 2, filling the silence"
+  },
+  {
+    "id": "gzb_054",
+    "slug": "screen_2_the_automatic_smile",
+    "title": "الابتسامة اللي مش بتاعتك",
+    "publish_time": "Day 18 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "أوتوماتيك",
+    "subject_setup": "A man passing a stranger in an elevator, his polite smile reflected in the brushed steel doors",
+    "focal_tension": "The smile in the reflection a fraction wider than the one on his face",
+    "stamp": "AUTOMATIC SMILE",
+    "labels": [
+      "PROGRAMMING",
+      "REFLEX",
+      "SAFETY",
+      "CHECK"
+    ],
+    "beats": [
+      "كل ما حد يبصلك، بتبتسم أوتوماتيك.",
+      "حتى لو مش عارفه، وحتى لو مفيش أي حاجة تضحك. الابتسامة بتطلع لوحدها.",
+      "مش لأنك مبسوط، لأن جسمك اختار الأمان. بيقول للي قدامك: أنا مش خطر، متزعلش مني.",
+      "ابتسامتك النهارده كانت بتاعتك، ولا أوتوماتيك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_054/beat_1.wav",
+      "assets/gzb_054/beat_2.wav",
+      "assets/gzb_054/beat_3.wav",
+      "assets/gzb_054/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_054/scene_01.jpg",
+      "assets/gzb_054/scene_02.jpg",
+      "assets/gzb_054/scene_03.jpg",
+      "assets/gzb_054/scene_04.jpg"
+    ],
+    "music_offset": 19.1,
+    "description": "كل مرة حد بيبصلك بتبتسم أوتوماتيك. مش لأنك مبسوط، لأن جسمك اختار الأمان. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "ابتسامتك النهارده: كانت بتاعتك، ولا أوتوماتيك؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 2, the automatic smile"
+  },
+  {
+    "id": "gzb_055",
+    "slug": "screen_3_the_live_experiment",
+    "title": "متحاربش البرنامج",
+    "publish_time": "Day 19 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "اصطاده",
+    "subject_setup": "A man in a busy office pausing mid-step, one hand pressed flat against his stomach, colleagues blurred around him",
+    "focal_tension": "His hand on his stomach, fingers spread",
+    "stamp": "LIVE EXPERIMENT",
+    "labels": [
+      "DRILL",
+      "HUNT",
+      "MARK",
+      "CHECK"
+    ],
+    "beats": [
+      "النهارده مش هتحارب البرنامج خالص.",
+      "مش هتقاومه، ولا هتلوم نفسك عليه. هتصطاده بس، تلات مرات خلال اليوم.",
+      "وكل مرة تمسكه، حط إيدك على المكان اللي حسيت بيه في جسمك. صدرك، بطنك، رقبتك. وسيبه يعدي.",
+      "النهارده هتصطاد البرنامج، ولا هو اللي هيصطادك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_055/beat_1.wav",
+      "assets/gzb_055/beat_2.wav",
+      "assets/gzb_055/beat_3.wav",
+      "assets/gzb_055/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_055/scene_01.jpg",
+      "assets/gzb_055/scene_02.jpg",
+      "assets/gzb_055/scene_03.jpg",
+      "assets/gzb_055/scene_04.jpg"
+    ],
+    "music_offset": 32.8,
+    "description": "النهارده مش هتحارب البرنامج. هتصطاده تلات مرات، وتحط إيدك على المكان اللي حسيت بيه في جسمك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "النهارده: هتصطاد البرنامج، ولا هو اللي هيصطادك؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 3, the live experiment"
+  },
+  {
+    "id": "gzb_056",
+    "slug": "screen_4_light_is_the_weapon",
+    "title": "أول ما تشغل النور",
+    "publish_time": "Day 19 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "الضلمة",
+    "subject_setup": "A dark basement floor with small insects scattering at the edge of a sudden cone of light from a doorway",
+    "focal_tension": "The sharp edge where the light ends and the darkness begins",
+    "stamp": "LIGHT IS THE WEAPON",
+    "labels": [
+      "INSIGHT",
+      "DARK",
+      "LIGHT",
+      "CHECK"
+    ],
+    "beats": [
+      "في حشرات بتعيش في الضلمة بس.",
+      "أول ما تشغل النور بتختفي. مش لأنك ضربتها، لأنها مش بتعرف تعيش في الضوء.",
+      "طلب الرضا كده بالظبط. مش محتاج تحاربه، محتاج تشوفه. أول ما تشوفه، بيضعف لوحده.",
+      "إنت بتحاربه في الضلمة، ولا بتشغل النور؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_056/beat_1.wav",
+      "assets/gzb_056/beat_2.wav",
+      "assets/gzb_056/beat_3.wav",
+      "assets/gzb_056/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_056/scene_01.jpg",
+      "assets/gzb_056/scene_02.jpg",
+      "assets/gzb_056/scene_03.jpg",
+      "assets/gzb_056/scene_04.jpg"
+    ],
+    "music_offset": 46.5,
+    "description": "في حشرات بتعيش في الضلمة، أول ما تشغل النور بتختفي. طلب الرضا كده بالظبط. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "مع طلب الرضا: بتحاربه، ولا بتشغل النور؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 4, light is the weapon"
+  },
+  {
+    "id": "gzb_057",
+    "slug": "screen_2_the_lighter_story",
+    "title": "طلبت مني والعة",
+    "publish_time": "Day 19 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "كسر النمط",
+    "subject_setup": "A metal lighter held out between two hands on a dark street corner, a small flame just catching",
+    "focal_tension": "The small orange flame between the two hands",
+    "stamp": "THE LIGHTER",
+    "labels": [
+      "STORY",
+      "PATTERN",
+      "BREAK",
+      "CHECK"
+    ],
+    "beats": [
+      "واحدة طلبت مني والعة في البريك.",
+      "قلتلها بجدية زي ناظر مدرسة: إنتي إزاي ماشية من غير والعة؟ واتصدمت ثانيتين.",
+      "وبعدها ضحكت وقلتلها بهزر، واديتها. بعد ما ولّعت، ما مشيتش. فضلت واقفة. ده الفرق كله.",
+      "إنت كنت هتولعلها وتسكت، ولا هتكسر النمط؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_057/beat_1.wav",
+      "assets/gzb_057/beat_2.wav",
+      "assets/gzb_057/beat_3.wav",
+      "assets/gzb_057/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_057/scene_01.jpg",
+      "assets/gzb_057/scene_02.jpg",
+      "assets/gzb_057/scene_03.jpg",
+      "assets/gzb_057/scene_04.jpg"
+    ],
+    "music_offset": 60.2,
+    "description": "واحدة طلبت مني والعة. قلتلها إنتي إزاي ماشية من غير والعة؟ وبعدها ضحكت واديتها. اللي حصل بعدها هو الفرق كله. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "لو مكاني: كنت هتولعلها وتسكت، ولا هتكسر النمط؟ 👇",
+    "course_day": 6,
+    "source_moment": "Screen 2, the lighter story"
+  },
+  {
+    "id": "gzb_058",
+    "slug": "daily_weapon_qualification",
+    "title": "الاهتمام اللي بيتشرط",
+    "publish_time": "Day 20 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "آخر كتاب",
+    "subject_setup": "A stack of worn books on a cafe table, a woman's hand resting on the top cover",
+    "focal_tension": "A folded page corner sticking out of the top book",
+    "stamp": "QUALIFICATION",
+    "labels": [
+      "WEAPON",
+      "QUESTION",
+      "STANDARD",
+      "CHECK"
+    ],
+    "beats": [
+      "قالتلي بقرا كتير. سألتها: آخر كتاب إيه؟",
+      "فاهماه، ولا بس قريتيه؟ مش امتحان، ومش تريقة. فضول حقيقي عن اللي بتقوله.",
+      "الاهتمام اللي بيتشرط بيتحترم. لما بتسأل بجد، بتقولها إن كلامها ليه وزن عندك، مش أي كلام.",
+      "إنت بتسأل بجد، ولا بتهز راسك وخلاص؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_058/beat_1.wav",
+      "assets/gzb_058/beat_2.wav",
+      "assets/gzb_058/beat_3.wav",
+      "assets/gzb_058/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_058/scene_01.jpg",
+      "assets/gzb_058/scene_02.jpg",
+      "assets/gzb_058/scene_03.jpg",
+      "assets/gzb_058/scene_04.jpg"
+    ],
+    "music_offset": 73.9,
+    "description": "قالتلي بقرا كتير. سألتها: آخر كتاب قريتيه إيه، فاهماه وال بس قريتيه؟ الاهتمام اللي بيتشرط بيتحترم. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "لما بتتكلم: بتسأل بجد، ولا بتهز راسك؟ 👇",
+    "course_day": 6,
+    "source_moment": "Daily weapon, qualification"
+  },
+  {
+    "id": "gzb_059",
+    "slug": "insight_she_tests_you_without_knowing",
+    "title": "مش بتلعب معاك",
+    "publish_time": "Day 20 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "الاختبار",
+    "subject_setup": "A phone on a table showing a chat screen, the last bubble on the man's side, the screen otherwise empty",
+    "focal_tension": "The two grey ticks under the last message",
+    "stamp": "SILENT TEST",
+    "labels": [
+      "INSIGHT",
+      "DELAY",
+      "TEST",
+      "CHECK"
+    ],
+    "beats": [
+      "بتتأخر في الرد عشان تشوف هتزن ولا لأ.",
+      "هتبعت تاني؟ هتسأل مالك؟ هتزعل وتقفل؟ ولا هتكمل يومك عادي؟",
+      "هي مش بتلعب، وغالباً مش واخدة بالها. ده برنامجها بيختبر ثباتك من غير ما هي تقرر.",
+      "آخر مرة اتأخرت: زنيت، ولا كملت يومك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_059/beat_1.wav",
+      "assets/gzb_059/beat_2.wav",
+      "assets/gzb_059/beat_3.wav",
+      "assets/gzb_059/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_059/scene_01.jpg",
+      "assets/gzb_059/scene_02.jpg",
+      "assets/gzb_059/scene_03.jpg",
+      "assets/gzb_059/scene_04.jpg"
+    ],
+    "music_offset": 87.6,
+    "description": "بتتأخر في الرد عشان تشوف هتزن ولا لأ. مش بتلعب، برنامجها بيختبر ثباتك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "آخر مرة اتأخرت في الرد: زنيت، ولا كملت يومك؟ 👇",
+    "course_day": 6,
+    "source_moment": "Insight, she tests you without knowing"
+  },
+  {
+    "id": "gzb_060",
+    "slug": "insight_safety_means_he_knows_who_he_is",
+    "title": "الأمان عند البنت مش اللي إنت فاكره",
+    "publish_time": "Day 20 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "عارف نفسه",
+    "subject_setup": "A man standing calmly in heavy rain at a bus stop while others huddle and rush, his posture loose",
+    "focal_tension": "Rain running off his shoulders while his face stays relaxed",
+    "stamp": "SAFETY",
+    "labels": [
+      "INSIGHT",
+      "MYTH",
+      "TRUTH",
+      "CHECK"
+    ],
+    "beats": [
+      "الأمان عند البنت مش حماية بالعضلات.",
+      "مش إنك تقف في وش حد، ولا إنك تبان قوي في الصور. ده جزء صغير جداً من الحكاية.",
+      "الأمان إن الراجل ده عارف مين هو، ومش هيتغير عشانها، ولا عشان أي حد.",
+      "إنت بتتغير على حسب اللي قدامك، ولا ثابت؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_060/beat_1.wav",
+      "assets/gzb_060/beat_2.wav",
+      "assets/gzb_060/beat_3.wav",
+      "assets/gzb_060/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_060/scene_01.jpg",
+      "assets/gzb_060/scene_02.jpg",
+      "assets/gzb_060/scene_03.jpg",
+      "assets/gzb_060/scene_04.jpg"
+    ],
+    "music_offset": 0.3,
+    "description": "الأمان عند البنت مش حماية جسدية. الأمان إن الراجل ده عارف مين هو ومش هيتغير عشانها. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, طلب الرضا, الثقة",
+    "pinned_comment": "إنت بتتغير على حسب اللي قدامك، ولا ثابت؟ 👇",
+    "course_day": 6,
+    "source_moment": "Insight, safety means he knows who he is"
+  },
+  {
+    "id": "gzb_061",
+    "slug": "screen_2_the_three_part_loop",
+    "title": "النقطة الوحيدة اللي في إيدك",
+    "publish_time": "Day 21 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "الحلقة",
+    "subject_setup": "A glowing circular loop of light hanging in a dark room, three small nodes evenly spaced on it, a man's hand reaching in",
+    "focal_tension": "His fingertip almost touching the third node of the loop",
+    "stamp": "THE LOOP",
+    "labels": [
+      "SYSTEM",
+      "TRIGGER",
+      "CONTROL",
+      "CHECK"
+    ],
+    "beats": [
+      "كل برنامج نفسي بيشتغل في حلقة.",
+      "محفز بيحصل برة، وبعده رد فعل في جسمك، وبعده سلوك بتعمله. وتتكرر كل مرة بنفس الترتيب.",
+      "المحفز مش في إيدك، ورد فعل جسمك مش في إيدك. إنت متحكم في نقطة واحدة بس: السلوك.",
+      "عارف النقطة اللي في إيدك، ولا لسه بتحارب التانيين؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_061/beat_1.wav",
+      "assets/gzb_061/beat_2.wav",
+      "assets/gzb_061/beat_3.wav",
+      "assets/gzb_061/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_061/scene_01.jpg",
+      "assets/gzb_061/scene_02.jpg",
+      "assets/gzb_061/scene_03.jpg",
+      "assets/gzb_061/scene_04.jpg"
+    ],
+    "music_offset": 14.0,
+    "description": "كل برنامج نفسي بيشتغل في حلقة: محفز، رد فعل في جسمك، سلوك. وإنت متحكم في نقطة واحدة بس. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "إنت بتحارب المحفز ورد الفعل، ولا بتشتغل على السلوك؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 2, the three-part loop"
+  },
+  {
+    "id": "gzb_062",
+    "slug": "screen_2_the_gap",
+    "title": "المسافة اللي بتفرق بين العبد والحر",
+    "publish_time": "Day 21 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "ميكروثانية",
+    "subject_setup": "Two hands almost touching in front of a black background, a thin bright line of space between the fingertips",
+    "focal_tension": "The thin bright gap between the two fingertips",
+    "stamp": "THE GAP",
+    "labels": [
+      "INSIGHT",
+      "GAP",
+      "STRETCH",
+      "CHECK"
+    ],
+    "beats": [
+      "في مسافة بين اللي بتحسه واللي بتعمله.",
+      "المسافة دي عند معظم الناس ميكروثانية. جسمك يحس، وإنت تتصرف على طول من غير ما تختار.",
+      "لو كبّرتها لثانية واحدة بس، بتبقى حر. ثانية كفاية إنك تشوف، وبعدين تقرر إنت.",
+      "المسافة عندك دلوقتي: ميكروثانية، ولا ثانية؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_062/beat_1.wav",
+      "assets/gzb_062/beat_2.wav",
+      "assets/gzb_062/beat_3.wav",
+      "assets/gzb_062/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_062/scene_01.jpg",
+      "assets/gzb_062/scene_02.jpg",
+      "assets/gzb_062/scene_03.jpg",
+      "assets/gzb_062/scene_04.jpg"
+    ],
+    "music_offset": 27.7,
+    "description": "بين اللي بيحصل في جسمك واللي بتعمله في ميكروثانية. لو كبّرتها لثانية واحدة، بتبقى حر. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "المسافة عندك: ميكروثانية، ولا ثانية؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 2, the gap"
+  },
+  {
+    "id": "gzb_063",
+    "slug": "screen_3_the_frankl_line",
+    "title": "جملة اتكتبت من معسكر اعتقال",
+    "publish_time": "Day 21 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "المساحة",
+    "subject_setup": "Barbed wire fence in winter fog at dawn, a single thin tree behind it, everything grey except a faint warm sky line",
+    "focal_tension": "One strand of wire broken and hanging loose",
+    "stamp": "THE FRANKL LINE",
+    "labels": [
+      "QUOTE",
+      "SOURCE",
+      "MEANING",
+      "CHECK"
+    ],
+    "beats": [
+      "بين المحفز والاستجابة فيه مساحة.",
+      "وفي المساحة دي حريتك. جملة مشهورة جداً، وناس كتير بتحطها على صورها.",
+      "بس الجملة دي مكتوبة من معسكر اعتقال، مش من كتاب تطوير ذات. اللي كتبها كان فاقد كل حاجة، إلا المساحة دي.",
+      "كنت تعرف ده، ولا أول مرة تسمعه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_063/beat_1.wav",
+      "assets/gzb_063/beat_2.wav",
+      "assets/gzb_063/beat_3.wav",
+      "assets/gzb_063/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_063/scene_01.jpg",
+      "assets/gzb_063/scene_02.jpg",
+      "assets/gzb_063/scene_03.jpg",
+      "assets/gzb_063/scene_04.jpg"
+    ],
+    "music_offset": 41.4,
+    "description": "بين المحفز والاستجابة فيه مساحة، وفي المساحة دي حريتك. الجملة دي مكتوبة من معسكر اعتقال، مش من كتاب تطوير ذات. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "كنت تعرف إن الجملة دي اتكتبت من معسكر اعتقال، ولا لأ؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 3, the Frankl line"
+  },
+  {
+    "id": "gzb_064",
+    "slug": "screen_4_feel_breathe_choose",
+    "title": "تلات خطوات في ثانيتين",
+    "publish_time": "Day 22 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "تحس تتنفس",
+    "subject_setup": "A man standing at a crossroads of a quiet night street, three faint lines painted on the asphalt ahead of him",
+    "focal_tension": "His foot lifted mid-step above the first painted line",
+    "stamp": "FEEL BREATHE CHOOSE",
+    "labels": [
+      "DRILL",
+      "FEEL",
+      "BREATHE",
+      "CHECK"
+    ],
+    "beats": [
+      "تحس، تتنفس، تختار. تلات خطوات بس.",
+      "تحس اللي بيحصل في جسمك وتسميه. تاخد نفس واحد. وبعدين تختار هتعمل إيه.",
+      "التلاتة بياخدوا ثانيتين، وبيفصلوك عن أي رد فعل أوتوماتيك اتعودت عليه من سنين طويلة.",
+      "هتجربهم في أول موقف بكره الصبح، ولا هتستنى؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_064/beat_1.wav",
+      "assets/gzb_064/beat_2.wav",
+      "assets/gzb_064/beat_3.wav",
+      "assets/gzb_064/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_064/scene_01.jpg",
+      "assets/gzb_064/scene_02.jpg",
+      "assets/gzb_064/scene_03.jpg",
+      "assets/gzb_064/scene_04.jpg"
+    ],
+    "music_offset": 55.1,
+    "description": "تحس، تتنفس، تختار. تلات خطوات بتاخد ثانيتين وبيفصلوك عن أي رد فعل أوتوماتيك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "تحس، تتنفس، تختار: هتجربها بكره، ولا لأ؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 4, feel, breathe, choose"
+  },
+  {
+    "id": "gzb_065",
+    "slug": "screen_4_choose_rather_than_choose_correctly",
+    "title": "مش مطلوب منك تختار الصح",
+    "publish_time": "Day 22 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "بوعي",
+    "subject_setup": "Two identical doors side by side in a dark corridor, a man standing between them with his hand on one handle",
+    "focal_tension": "His hand turning the handle slowly",
+    "stamp": "JUST CHOOSE",
+    "labels": [
+      "INSIGHT",
+      "PRESSURE",
+      "WIN",
+      "CHECK"
+    ],
+    "beats": [
+      "مش مطلوب منك تختار الصح. مطلوب تختار.",
+      "معظمنا بيتجمد لأنه خايف ياخد القرار الغلط، فمبيختارش خالص، والبرنامج يختار بداله.",
+      "حتى لو اخترت نفس الحاجة الأوتوماتيكية بس وانت واعي إنك اخترتها، ده انتصار.",
+      "النهارده: إنت اخترت بنفسك، ولا البرنامج اختار بدالك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_065/beat_1.wav",
+      "assets/gzb_065/beat_2.wav",
+      "assets/gzb_065/beat_3.wav",
+      "assets/gzb_065/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_065/scene_01.jpg",
+      "assets/gzb_065/scene_02.jpg",
+      "assets/gzb_065/scene_03.jpg",
+      "assets/gzb_065/scene_04.jpg"
+    ],
+    "music_offset": 68.8,
+    "description": "مش مطلوب منك تختار الصح، مطلوب إنك تختار. حتى لو اخترت نفس الأوتوماتيك بس بوعي، ده انتصار. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "النهارده: إنت اخترت، ولا البرنامج اختار بدالك؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 4, choose rather than choose correctly"
+  },
+  {
+    "id": "gzb_066",
+    "slug": "screen_5_you_will_fail_first",
+    "title": "أول أسبوع هتفشل",
+    "publish_time": "Day 22 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "١٠٠٪",
+    "subject_setup": "A boxer sitting on the canvas in an empty gym, gloves on, one hand on the rope, looking up",
+    "focal_tension": "His eyes clear and focused despite being knocked down",
+    "stamp": "YOU WILL FAIL FIRST",
+    "labels": [
+      "WARNING",
+      "FAIL",
+      "SEE",
+      "CHECK"
+    ],
+    "beats": [
+      "في أول أسبوع هتفشل أكتر ما هتنجح.",
+      "١٠٠٪. هتلاقي نفسك عملت رد الفعل القديم، وبعدها بس هتاخد بالك إنك عملته.",
+      "وده مش هزيمة. ده أول مرة في حياتك بتشوف البرنامج وهو شغال. قبل كده ما كنتش بتشوفه خالص.",
+      "لما تفشل: هتبطل، ولا هتعتبرها أول مرة تشوف؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_066/beat_1.wav",
+      "assets/gzb_066/beat_2.wav",
+      "assets/gzb_066/beat_3.wav",
+      "assets/gzb_066/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_066/scene_01.jpg",
+      "assets/gzb_066/scene_02.jpg",
+      "assets/gzb_066/scene_03.jpg",
+      "assets/gzb_066/scene_04.jpg"
+    ],
+    "music_offset": 82.5,
+    "description": "في أول أسبوع هتفشل أكتر ما هتنجح. ١٠٠٪. وده مش هزيمة، ده أول مرة بتشوف. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "لما تفشل أول أسبوع: هتبطل، ولا هتكمل؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 5, you will fail first"
+  },
+  {
+    "id": "gzb_067",
+    "slug": "screen_2_the_office_as_a_gym",
+    "title": "الجيم اللي محدش بيتكلم عنه",
+    "publish_time": "Day 23 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "شركة عقارات",
+    "subject_setup": "An open-plan real estate office at evening, glass walls, a young man at a desk looking up from a laptop",
+    "focal_tension": "His hand frozen on the laptop trackpad mid-scroll",
+    "stamp": "OFFICE AS A GYM",
+    "labels": [
+      "STORY",
+      "PLACE",
+      "TRAINING",
+      "CHECK"
+    ],
+    "beats": [
+      "أول شغل ليا كان في شركة عقارات.",
+      "كل ما أقرر أروح أتكلم مع زميلة، كنت بتجمد مكاني وألاقي نفسي بتلهي في أي حاجة تانية.",
+      "المكان ده بقى أول جيم لجهازي العصبي وأنا مش واخد بالي. كل يوم تمرينة جديدة.",
+      "مكان شغلك: جيم بتتمرن فيه، ولا مكان بتهرب فيه؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_067/beat_1.wav",
+      "assets/gzb_067/beat_2.wav",
+      "assets/gzb_067/beat_3.wav",
+      "assets/gzb_067/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_067/scene_01.jpg",
+      "assets/gzb_067/scene_02.jpg",
+      "assets/gzb_067/scene_03.jpg",
+      "assets/gzb_067/scene_04.jpg"
+    ],
+    "music_offset": 96.2,
+    "description": "أول شغل ليا كان في شركة عقارات. المكان ده بقى أول جيم لجهازي العصبي وأنا مش واخد بالي. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "مكان شغلك: جيم بتتمرن فيه، ولا مكان بتهرب فيه؟ 👇",
+    "course_day": 7,
+    "source_moment": "Screen 2, the office as a gym"
+  },
+  {
+    "id": "gzb_068",
+    "slug": "daily_weapon_one_second_before_you_reply",
+    "title": "ثانية واحدة قبل ما ترد",
+    "publish_time": "Day 23 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "استنى شوية",
+    "subject_setup": "A man and a woman talking at a rooftop table at night, her mid-gesture, him still and listening",
+    "focal_tension": "His closed lips and steady eyes in the moment after she stops speaking",
+    "stamp": "ONE SECOND",
+    "labels": [
+      "WEAPON",
+      "PAUSE",
+      "EFFECT",
+      "CHECK"
+    ],
+    "beats": [
+      "هي خلصت كلامها، وإنت بترد في نص ثانية.",
+      "كأنك كنت مستني دورك من بدري، ومحضّر الرد وهي لسه بتتكلم.",
+      "خد ثانية واحدة بس قبل ما تتكلم. بص في عينها، وسيب الكلام يوصلك. وشوف اللي هيحصل في القعدة.",
+      "هتجرب الثانية دي، ولا هترد على طول؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_068/beat_1.wav",
+      "assets/gzb_068/beat_2.wav",
+      "assets/gzb_068/beat_3.wav",
+      "assets/gzb_068/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_068/scene_01.jpg",
+      "assets/gzb_068/scene_02.jpg",
+      "assets/gzb_068/scene_03.jpg",
+      "assets/gzb_068/scene_04.jpg"
+    ],
+    "music_offset": 8.9,
+    "description": "هي خلصت كلامها، وإنت بترد في نص ثانية. خد ثانية واحدة بس، وشوف اللي هيحصل. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "المرة الجاية: هتاخد ثانية، ولا هترد على طول؟ 👇",
+    "course_day": 7,
+    "source_moment": "Daily weapon, one second before you reply"
+  },
+  {
+    "id": "gzb_069",
+    "slug": "daily_weapon_the_reply_that_says_you_listene",
+    "title": "الرد اللي بيقول إنك سمعت",
+    "publish_time": "Day 23 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "الثانية الصامتة",
+    "subject_setup": "An hourglass on a dark wooden table between two coffee cups, sand frozen mid-fall",
+    "focal_tension": "A single grain of sand suspended in the narrow neck",
+    "stamp": "YOU LISTENED",
+    "labels": [
+      "WEAPON",
+      "FAST",
+      "SLOW",
+      "CHECK"
+    ],
+    "beats": [
+      "الرد السريع بيقول إنك مستني دورك.",
+      "مستني تتكلم إنت، مش سامع هي بتقول إيه. وهي بتحس بده حتى لو مقالتش.",
+      "أما السكوت لثانية قبل ما ترد، فبيقول جملة واحدة من غير صوت: أنا سمعتك بجد.",
+      "إنت بتسمع عشان تفهم، ولا عشان ترد؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_069/beat_1.wav",
+      "assets/gzb_069/beat_2.wav",
+      "assets/gzb_069/beat_3.wav",
+      "assets/gzb_069/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_069/scene_01.jpg",
+      "assets/gzb_069/scene_02.jpg",
+      "assets/gzb_069/scene_03.jpg",
+      "assets/gzb_069/scene_04.jpg"
+    ],
+    "music_offset": 22.6,
+    "description": "الرد السريع بيقول إنك مستني دورك تتكلم. الثانية الصامتة بتقول إنك سمعت. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "إنت بتسمع عشان تفهم، ولا عشان ترد؟ 👇",
+    "course_day": 7,
+    "source_moment": "Daily weapon, the reply that says you listened"
+  },
+  {
+    "id": "gzb_070",
+    "slug": "insight_silence_is_presence",
+    "title": "الكلام بيوصل معلومة",
+    "publish_time": "Day 24 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "على حسابه",
+    "subject_setup": "A crowded dinner table where everyone talks with hands moving, and one man listens with his arms resting still",
+    "focal_tension": "The listening man's face, the only still thing in the frame",
+    "stamp": "WORDS VS SILENCE",
+    "labels": [
+      "INSIGHT",
+      "WORDS",
+      "PRESENCE",
+      "CHECK"
+    ],
+    "beats": [
+      "الكلام بيوصل معلومة، والصمت بيوصل حضور.",
+      "تقدر تتكلم ساعة وما توصلش حاجة غير معلومات. وتسكت دقيقة، والكل يحس إنك موجود.",
+      "واللي بيخاف من الصمت هو اللي بيتكلم على حسابه، وبيدفع تمن كل جملة ملهاش لازمة.",
+      "إنت في القعدات بتوصل معلومة، ولا حضور؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_070/beat_1.wav",
+      "assets/gzb_070/beat_2.wav",
+      "assets/gzb_070/beat_3.wav",
+      "assets/gzb_070/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_070/scene_01.jpg",
+      "assets/gzb_070/scene_02.jpg",
+      "assets/gzb_070/scene_03.jpg",
+      "assets/gzb_070/scene_04.jpg"
+    ],
+    "music_offset": 36.3,
+    "description": "الكلام بيوصل معلومة، والصمت بيوصل حضور. واللي بيخاف من الصمت هو اللي بيتكلم على حسابه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الاستجابة, الصمت",
+    "pinned_comment": "في القعدات: بتوصل معلومة، ولا حضور؟ 👇",
+    "course_day": 7,
+    "source_moment": "Insight, silence is presence"
+  },
+  {
+    "id": "gzb_071",
+    "slug": "screen_1_fomo_as_the_last_weapon",
+    "title": "آخر سلاح عند برامجك",
+    "publish_time": "Day 24 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "الفومو",
+    "subject_setup": "A man alone in a vast desert at dusk, his footprints going in a broken circle around him",
+    "focal_tension": "The broken circle of footprints in the sand",
+    "stamp": "FOMO",
+    "labels": [
+      "PROGRAMMING",
+      "WEAPON",
+      "PANIC",
+      "CHECK"
+    ],
+    "beats": [
+      "آخر سلاح عند برامجك اسمه الفومو.",
+      "بيقولك دي الفرصة الأخيرة. لو ما اتكلمتش دلوقتي، مش هتلاقي زيها تاني أبداً.",
+      "وبيخليك تتصرف زي راجل تايه في صحرا، شايف أي حاجة مية. فبتجري، وبتخسر.",
+      "آخر مرة حسيت إنها فرصة أخيرة: جريت، ولا هديت؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_071/beat_1.wav",
+      "assets/gzb_071/beat_2.wav",
+      "assets/gzb_071/beat_3.wav",
+      "assets/gzb_071/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_071/scene_01.jpg",
+      "assets/gzb_071/scene_02.jpg",
+      "assets/gzb_071/scene_03.jpg",
+      "assets/gzb_071/scene_04.jpg"
+    ],
+    "music_offset": 50.0,
+    "description": "آخر سلاح عند برامجك اسمه الفومو. بيقولك دي الفرصة الأخيرة، وبيخليك تتصرف زي راجل تايه في صحرا. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "آخر مرة حسيت إنها الفرصة الأخيرة: جريت، ولا هديت؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 1, FOMO as the last weapon"
+  },
+  {
+    "id": "gzb_072",
+    "slug": "screen_2_the_brain_has_not_evolved",
+    "title": "دماغك عايشة في قبيلة",
+    "publish_time": "Day 24 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "map_border_shock",
+    "thumbnail_text": "٥٠ ألف سنة",
+    "subject_setup": "An aerial view of night-time Cairo stretching to the horizon, millions of lights, a tiny campfire glowing in the foreground",
+    "focal_tension": "The single small campfire against the endless city lights",
+    "stamp": "ANCIENT BRAIN",
+    "labels": [
+      "INSIGHT",
+      "HISTORY",
+      "MISMATCH",
+      "CHECK"
+    ],
+    "beats": [
+      "دماغك ما اتطورتش من خمسين ألف سنة.",
+      "لسه شغالة بقانون قبيلة فيها عشرين ست بس. لو واحدة رفضتك، تفتكر إنك اتقفلت عليك الدنيا.",
+      "وإنت عايش في القاهرة، فيها ملايين. الخوف ده كان منطقي زمان، دلوقتي ملوش مكان.",
+      "دماغك عايشة في القبيلة، ولا في القاهرة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_072/beat_1.wav",
+      "assets/gzb_072/beat_2.wav",
+      "assets/gzb_072/beat_3.wav",
+      "assets/gzb_072/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_072/scene_01.jpg",
+      "assets/gzb_072/scene_02.jpg",
+      "assets/gzb_072/scene_03.jpg",
+      "assets/gzb_072/scene_04.jpg"
+    ],
+    "music_offset": 63.7,
+    "description": "دماغك ما اتطورتش من ٥٠ ألف سنة. بتشتغل بقانون قبيلة فيها ٢٠ ست، وإنت في القاهرة فيها ملايين. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "دماغك عايشة في القبيلة، ولا في القاهرة؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 2, the brain has not evolved"
+  },
+  {
+    "id": "gzb_073",
+    "slug": "screen_2_loss_aversion",
+    "title": "ليه دماغك بتقولك متجربش؟",
+    "publish_time": "Day 25 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "الخسارة",
+    "subject_setup": "An old brass balance scale on a dark table, one side loaded and sunk low, the other side almost empty and high",
+    "focal_tension": "The tilted beam of the scale frozen at its lowest point",
+    "stamp": "LOSS AVERSION",
+    "labels": [
+      "INSIGHT",
+      "SCALE",
+      "RESULT",
+      "CHECK"
+    ],
+    "beats": [
+      "الخسارة بتوجعك ضعف ما الكسب بيفرحك.",
+      "ده مش ضعف فيك، ده تصميم في دماغ كل البشر. اتعمل عشان يحميك زمان.",
+      "عشان كده دماغك بتقولك متجربش. لأنها شايفة الرفض أكبر بكتير من أي حاجة ممكن تكسبها.",
+      "إنت بتسمع للميزان ده، ولا بتعرف إنه مايل؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_073/beat_1.wav",
+      "assets/gzb_073/beat_2.wav",
+      "assets/gzb_073/beat_3.wav",
+      "assets/gzb_073/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_073/scene_01.jpg",
+      "assets/gzb_073/scene_02.jpg",
+      "assets/gzb_073/scene_03.jpg",
+      "assets/gzb_073/scene_04.jpg"
+    ],
+    "music_offset": 77.4,
+    "description": "الخسارة بتوجعك ضعف ما الكسب بيفرحك. عشان كده دماغك بتقولك متجربش. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "الميزان اللي في دماغك: بتسمعله، ولا عارف إنه مايل؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 2, loss aversion"
+  },
+  {
+    "id": "gzb_074",
+    "slug": "screen_2_the_supermarket_and_the_desert",
+    "title": "نفس البنت، تمنين مختلفين",
+    "publish_time": "Day 25 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "شوكولاتة ولا مية؟",
+    "subject_setup": "A split frame: a bright supermarket aisle of endless chocolate bars on one side, a single water bottle in sand on the other",
+    "focal_tension": "The lone water bottle half buried in the sand",
+    "stamp": "SUPERMARKET OR DESERT",
+    "labels": [
+      "INSIGHT",
+      "SCARCITY",
+      "ABUNDANCE",
+      "CHECK"
+    ],
+    "beats": [
+      "شوكولاتة في سوبر ماركت، ولا مية في الصحرا؟",
+      "الشوكولاتة جنبها تسعة وتسعين نوع، وممكن تسيبها وتاخد غيرها. المية في الصحرا هي كل حاجة.",
+      "نفس البنت ممكن تبقى دي أو دي. وإنت اللي بتقرر إنت مين فيهم، مش هي.",
+      "البنت اللي في بالك: شوكولاتة، ولا مية؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_074/beat_1.wav",
+      "assets/gzb_074/beat_2.wav",
+      "assets/gzb_074/beat_3.wav",
+      "assets/gzb_074/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_074/scene_01.jpg",
+      "assets/gzb_074/scene_02.jpg",
+      "assets/gzb_074/scene_03.jpg",
+      "assets/gzb_074/scene_04.jpg"
+    ],
+    "music_offset": 91.1,
+    "description": "شوكولاتة في سوبر ماركت جنبها ٩٩ نوع، ولا إزازة مية في الصحرا؟ نفس البنت، وإنت اللي بتقرر إنت مين فيهم. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "البنت اللي في بالك: شوكولاتة، ولا مية؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 2, the supermarket and the desert"
+  },
+  {
+    "id": "gzb_075",
+    "slug": "screen_2_the_paradox",
+    "title": "ده مش نحس، ده قانون",
+    "publish_time": "Day 25 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "المفارقة",
+    "subject_setup": "A man gripping a handful of fine sand on a beach at night, the sand pouring out between his fingers",
+    "focal_tension": "The stream of sand escaping between his clenched fingers",
+    "stamp": "THE PARADOX",
+    "labels": [
+      "INSIGHT",
+      "EFFORT",
+      "RESULT",
+      "CHECK"
+    ],
+    "beats": [
+      "كل اللي عملته عشان متخسرهاش خلاك تخسرها.",
+      "الرسايل الكتير، والتنازلات، والخوف في كل كلمة. كنت بتحاول تمسك، فكانت بتبعد.",
+      "ده مش نحس، ولا حظ وحش. ده قانون: كل ما تقبض أكتر، كل ما الرمل يهرب من إيدك أسرع.",
+      "إنت قابض إيدك دلوقتي، ولا فاتحها؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_075/beat_1.wav",
+      "assets/gzb_075/beat_2.wav",
+      "assets/gzb_075/beat_3.wav",
+      "assets/gzb_075/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_075/scene_01.jpg",
+      "assets/gzb_075/scene_02.jpg",
+      "assets/gzb_075/scene_03.jpg",
+      "assets/gzb_075/scene_04.jpg"
+    ],
+    "music_offset": 3.8,
+    "description": "كل اللي عملته عشان متخسرهاش هو نفسه اللي خلاك تخسرها. ده مش نحس، ده قانون. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "مع اللي في بالك: قابض إيدك، ولا فاتحها؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 2, the paradox"
+  },
+  {
+    "id": "gzb_076",
+    "slug": "screen_4_the_ten_minute_chair",
+    "title": "عشر دقايق على كرسي",
+    "publish_time": "Day 26 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "أربع أسئلة",
+    "subject_setup": "A single wooden chair in the middle of an empty room, a notebook and pen on the floor beside it, one window",
+    "focal_tension": "The notebook lying open on the floor, its first page blank",
+    "stamp": "TEN MINUTE CHAIR",
+    "labels": [
+      "DRILL",
+      "CHAIR",
+      "INSIGHT",
+      "CHECK"
+    ],
+    "beats": [
+      "عشر دقايق على كرسي، وأربع أسئلة.",
+      "كلها عن البنت اللي عاجباك دلوقتي. عجبتك ليه؟ وإيه اللي إنت خايف تخسره بالظبط؟",
+      "مش هتكلم حد، ولا هتبعت رسالة لحد. هتقعد وتكتب، وهتقوم عارف حاجة عن نفسك مش عنها.",
+      "هتقعد العشر دقايق، ولا هتبعتلها بدلهم؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_076/beat_1.wav",
+      "assets/gzb_076/beat_2.wav",
+      "assets/gzb_076/beat_3.wav",
+      "assets/gzb_076/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_076/scene_01.jpg",
+      "assets/gzb_076/scene_02.jpg",
+      "assets/gzb_076/scene_03.jpg",
+      "assets/gzb_076/scene_04.jpg"
+    ],
+    "music_offset": 17.5,
+    "description": "عشر دقايق على كرسي، بأربع أسئلة عن البنت اللي عاجباك. مش هتكلم حد، وهتطلع عارف حاجة عن نفسك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "هتقعد العشر دقايق، ولا هتبعتلها رسالة بدلهم؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 4, the ten-minute chair"
+  },
+  {
+    "id": "gzb_077",
+    "slug": "screen_4_the_trait_question",
+    "title": "الإجابة هتفاجئك",
+    "publish_time": "Day 26 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "الصفة",
+    "subject_setup": "A wall of old photographs of different women's silhouettes pinned in a dark room, one string of thread linking them",
+    "focal_tension": "The single thread connecting every photo to the same pin",
+    "stamp": "THE TRAIT",
+    "labels": [
+      "QUESTION",
+      "PATTERN",
+      "SURPRISE",
+      "CHECK"
+    ],
+    "beats": [
+      "الصفة اللي خلتك تفقد عقلك فيها.",
+      "ضحكتها؟ طريقة كلامها؟ ثقتها؟ ركّز، وحدد صفة واحدة بس، وبعدين اسأل نفسك سؤال تاني.",
+      "الصفة دي شفتها قبل كده في كام بنت؟ غالباً كتير. يعني اللي شادك صفة، مش البنت نفسها.",
+      "شفتها في بنت واحدة بس، ولا في كتير؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_077/beat_1.wav",
+      "assets/gzb_077/beat_2.wav",
+      "assets/gzb_077/beat_3.wav",
+      "assets/gzb_077/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_077/scene_01.jpg",
+      "assets/gzb_077/scene_02.jpg",
+      "assets/gzb_077/scene_03.jpg",
+      "assets/gzb_077/scene_04.jpg"
+    ],
+    "music_offset": 31.2,
+    "description": "الصفة اللي خلتك تفقد عقلك فيها، شوفتها قبل كده في كام بنت؟ الإجابة هتفاجئك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "الصفة اللي شداك: شفتها في بنت واحدة، ولا في كتير؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 4, the trait question"
+  },
+  {
+    "id": "gzb_078",
+    "slug": "screen_5_scarcity_and_abundance",
+    "title": "الفرق مش في عدد اللي تعرفهم",
+    "publish_time": "Day 26 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "ندرة ولا وفرة",
+    "subject_setup": "The same man photographed twice in the same cafe chair, once hunched over his phone, once leaning back watching the street",
+    "focal_tension": "The phone face down on the table in the second frame",
+    "stamp": "SCARCITY VS ABUNDANCE",
+    "labels": [
+      "INSIGHT",
+      "SAME",
+      "CHOICE",
+      "CHECK"
+    ],
+    "beats": [
+      "نفس الراجل، نفس البنت، نفس الموقف.",
+      "واحد بيحس إنها الوحيدة في الدنيا، والتاني بيحس إنها حد حلو قابله النهارده.",
+      "الفرق بين الندرة والوفرة مش في عدد البنات اللي بتعرفهم. ده اختيار جواك، بتاخده كل يوم.",
+      "النهارده إنت عايش بالندرة، ولا بالوفرة؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_078/beat_1.wav",
+      "assets/gzb_078/beat_2.wav",
+      "assets/gzb_078/beat_3.wav",
+      "assets/gzb_078/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_078/scene_01.jpg",
+      "assets/gzb_078/scene_02.jpg",
+      "assets/gzb_078/scene_03.jpg",
+      "assets/gzb_078/scene_04.jpg"
+    ],
+    "music_offset": 44.9,
+    "description": "نفس الراجل، نفس البنت، نفس الموقف. الفرق بين الندرة والوفرة مش في عدد اللي بتعرفهم، ده اختيار جواك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "النهارده: عايش بالندرة، ولا بالوفرة؟ 👇",
+    "course_day": 8,
+    "source_moment": "Screen 5, scarcity and abundance"
+  },
+  {
+    "id": "gzb_079",
+    "slug": "daily_weapon_the_reverse_frame",
+    "title": "جملة بتقلب الكرسي",
+    "publish_time": "Day 27 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "خليني أشوف",
+    "subject_setup": "An interview room with two chairs facing each other across a table, the light falling only on the empty chair",
+    "focal_tension": "The empty chair in the light, slightly turned",
+    "stamp": "REVERSE FRAME",
+    "labels": [
+      "WEAPON",
+      "FRAME",
+      "POSITION",
+      "CHECK"
+    ],
+    "beats": [
+      "خليني أشوف لو ممكن نتفق.",
+      "جملة صغيرة، بتتقال بهزار وابتسامة. بس بتغير مين اللي قاعد على أنهي كرسي.",
+      "بتحطك في مكان اللي بيقيّم، مش اللي بيقدّم نفسه ومستني الموافقة. والفرق ده بيبان في كل كلمة بعدها.",
+      "إنت في القعدات بتقيّم، ولا بتقدّم نفسك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_079/beat_1.wav",
+      "assets/gzb_079/beat_2.wav",
+      "assets/gzb_079/beat_3.wav",
+      "assets/gzb_079/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_079/scene_01.jpg",
+      "assets/gzb_079/scene_02.jpg",
+      "assets/gzb_079/scene_03.jpg",
+      "assets/gzb_079/scene_04.jpg"
+    ],
+    "music_offset": 58.6,
+    "description": "خليني أشوف لو ممكن نتفق. جملة صغيرة بتحطك في مكان اللي بيقيّم، مش اللي بيقدم نفسه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "في القعدات: بتقيّم، ولا بتقدّم نفسك؟ 👇",
+    "course_day": 8,
+    "source_moment": "Daily weapon, the reverse frame"
+  },
+  {
+    "id": "gzb_080",
+    "slug": "insight_five_seconds_and_five_signals",
+    "title": "أول خمس ثواني",
+    "publish_time": "Day 27 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "x_ray_cutaway",
+    "thumbnail_text": "بتقراك",
+    "subject_setup": "A man approaching a woman at a bookshop shelf, seen from behind her shoulder, his figure softly lit",
+    "focal_tension": "Her eyes, sharp in focus, reading him as he steps closer",
+    "stamp": "FIVE SIGNALS",
+    "labels": [
+      "INSIGHT",
+      "SCAN",
+      "SIGNALS",
+      "CHECK"
+    ],
+    "beats": [
+      "في أول خمس ثواني هي بتقرا خمس حاجات.",
+      "نفَسك، وجسمك، ونظرتك، وصوتك، وسرعة كلامك. كل ده قبل ما تفهم إنت قلت إيه.",
+      "لو الخمسة هاديين، أي كلام بعدها هيتسمع. ولو واحد فيهم متوتر، الكلام مش هيلحق ينقذك.",
+      "أنهي واحد فيهم عندك الأضعف: نفسك، ولا صوتك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_080/beat_1.wav",
+      "assets/gzb_080/beat_2.wav",
+      "assets/gzb_080/beat_3.wav",
+      "assets/gzb_080/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_080/scene_01.jpg",
+      "assets/gzb_080/scene_02.jpg",
+      "assets/gzb_080/scene_03.jpg",
+      "assets/gzb_080/scene_04.jpg"
+    ],
+    "music_offset": 72.3,
+    "description": "في أول خمس ثواني هي بتقرا خمس حاجات: نَفَسك، جسمك، نظرتك، صوتك، وسرعة كلامك. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الندرة والوفرة, الخوف من الخسارة",
+    "pinned_comment": "أضعف إشارة عندك: نفسك، جسمك، نظرتك، صوتك، ولا سرعة كلامك؟ 👇",
+    "course_day": 8,
+    "source_moment": "Insight, five seconds and five signals"
+  },
+  {
+    "id": "gzb_081",
+    "slug": "framework_1_the_first_30_seconds",
+    "title": "الخسارة بتحصل قبل الكلام",
+    "publish_time": "Day 27 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "أول ٣٠ ثانية",
+    "subject_setup": "A man stopping mid-step on a sunny promenade a few metres from a woman reading on a bench",
+    "focal_tension": "His feet planted but his upper body already leaning back",
+    "stamp": "FIRST 30 SECONDS",
+    "labels": [
+      "FRAMEWORK",
+      "BODY",
+      "VERDICT",
+      "CHECK"
+    ],
+    "beats": [
+      "٩٩٪ من الرجالة بيخسروا في أول ٣٠ ثانية.",
+      "مش عشان قالوا كلمة غلط، ولا عشان الجملة الافتتاحية كانت ضعيفة.",
+      "عشان اللي جسمهم قاله قبل أي كلام: إنه متوتر، ومحتاج، ومستني موافقة. والقرار بيتاخد ساعتها.",
+      "جسمك في أول ٣٠ ثانية: مرتاح، ولا متوتر؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_081/beat_1.wav",
+      "assets/gzb_081/beat_2.wav",
+      "assets/gzb_081/beat_3.wav",
+      "assets/gzb_081/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_081/scene_01.jpg",
+      "assets/gzb_081/scene_02.jpg",
+      "assets/gzb_081/scene_03.jpg",
+      "assets/gzb_081/scene_04.jpg"
+    ],
+    "music_offset": 86.0,
+    "description": "٩٩٪ من الرجالة بيخسروا في أول ٣٠ ثانية. مش عشان الكلام، عشان اللي جسمهم بيقوله من غير كلام. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "جسمك في أول ٣٠ ثانية: مرتاح، ولا متوتر؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 1, the first 30 seconds"
+  },
+  {
+    "id": "gzb_082",
+    "slug": "framework_1_quick_reps",
+    "title": "تمرين عشر ثواني",
+    "publish_time": "Day 28 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "stress_test",
+    "thumbnail_text": "تعوّد جهازك",
+    "subject_setup": "A man asking a stranger for the time at a busy crosswalk, both mid-step, city traffic blurred behind",
+    "focal_tension": "His relaxed open hand gesturing toward her watch",
+    "stamp": "QUICK REPS",
+    "labels": [
+      "FRAMEWORK",
+      "REPS",
+      "SYSTEM",
+      "CHECK"
+    ],
+    "beats": [
+      "تلات تفاعلات في اليوم، عشر ثواني كل واحد.",
+      "تسأل عن مكان، عن الساعة، عن أي حاجة. وتمشي. مش عشان تعجب حد، ولا عشان تاخد رقم.",
+      "عشان تعوّد جهازك العصبي إنه يقرب من الناس من غير ما يتجمد. زي الجيم بالظبط، تكرار.",
+      "هتعمل التلاتة النهارده، ولا هتأجل؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_082/beat_1.wav",
+      "assets/gzb_082/beat_2.wav",
+      "assets/gzb_082/beat_3.wav",
+      "assets/gzb_082/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_082/scene_01.jpg",
+      "assets/gzb_082/scene_02.jpg",
+      "assets/gzb_082/scene_03.jpg",
+      "assets/gzb_082/scene_04.jpg"
+    ],
+    "music_offset": 99.7,
+    "description": "تلات تفاعلات في اليوم، عشر ثواني كل واحد. مش عشان تعجبها، عشان تعوّد جهازك العصبي إنه يقرب من غير ما يتجمد. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "التلات تفاعلات: هتعملهم النهارده، ولا هتأجل؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 1, quick reps"
+  },
+  {
+    "id": "gzb_083",
+    "slug": "framework_1_the_mall_example",
+    "title": "اسأل وامشي",
+    "publish_time": "Day 28 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "زارا فين؟",
+    "subject_setup": "A wide modern mall atrium with an escalator, a man walking away from the camera after a short exchange",
+    "focal_tension": "His back already turned while she is still looking after him",
+    "stamp": "THE MALL",
+    "labels": [
+      "FRAMEWORK",
+      "OPEN",
+      "EXIT",
+      "CHECK"
+    ],
+    "beats": [
+      "في المول، اسأل أحلى واحدة حواليك سؤال.",
+      "سؤال عادي جداً: محل زارا فين؟ تسمع الرد، تقولها شكراً، وتمشي على طول.",
+      "الرد مش مهم، والنتيجة مش مهمة. الفتح نفسه هو الهدف، لأنه بيعلّم جسمك إن القرب مش خطر.",
+      "هتعملها الجمعة الجاية، ولا هتتفرج من بعيد؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_083/beat_1.wav",
+      "assets/gzb_083/beat_2.wav",
+      "assets/gzb_083/beat_3.wav",
+      "assets/gzb_083/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_083/scene_01.jpg",
+      "assets/gzb_083/scene_02.jpg",
+      "assets/gzb_083/scene_03.jpg",
+      "assets/gzb_083/scene_04.jpg"
+    ],
+    "music_offset": 12.4,
+    "description": "في المول، اسأل أحلى واحدة حواليك زارا فين، وامشي. الرد مش مهم، الفتح هو الهدف. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "هتجربها في المول الجمعة الجاية، ولا لأ؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 1, the mall example"
+  },
+  {
+    "id": "gzb_084",
+    "slug": "framework_1_observation_over_a_pickup_line",
+    "title": "الجملة الذكية بتقفلها",
+    "publish_time": "Day 28 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "ملاحظة",
+    "subject_setup": "A woman's hand holding a paperback with a creased spine at a train station, the title hidden by her thumb",
+    "focal_tension": "The heavily creased spine of the book",
+    "stamp": "OBSERVATION",
+    "labels": [
+      "FRAMEWORK",
+      "LINE",
+      "OBSERVE",
+      "CHECK"
+    ],
+    "beats": [
+      "الجملة الذكية المحفوظة بتحطها في وضع الدفاع.",
+      "لأنها سمعتها قبل كده، وعارفة إنها متحضّرة. فبتقفل، وبترد بأقل كلام ممكن.",
+      "أما الملاحظة البشرية العادية، زي الكتاب ده شكله اتقرا مية مرة، بتخليها تفتح وتحكي.",
+      "إنت بتحفظ جمل، ولا بتلاحظ اللي قدامك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_084/beat_1.wav",
+      "assets/gzb_084/beat_2.wav",
+      "assets/gzb_084/beat_3.wav",
+      "assets/gzb_084/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_084/scene_01.jpg",
+      "assets/gzb_084/scene_02.jpg",
+      "assets/gzb_084/scene_03.jpg",
+      "assets/gzb_084/scene_04.jpg"
+    ],
+    "music_offset": 26.1,
+    "description": "الجملة الذكية بتحطها في وضع الدفاع. الملاحظة البشرية العادية بتخليها تفتح. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "إنت بتحفظ جمل، ولا بتلاحظ اللي قدامك؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 1, observation over a pickup line"
+  },
+  {
+    "id": "gzb_085",
+    "slug": "framework_1_be_silent_after_you_speak",
+    "title": "قلت الجملة؟ اسكت",
+    "publish_time": "Day 29 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "moment_of_shock",
+    "thumbnail_text": "استنى ردها",
+    "subject_setup": "A man and a woman on a quiet bridge at night, he has just spoken and stands still, she is turning toward him",
+    "focal_tension": "The empty space of air between their faces",
+    "stamp": "SILENT AFTER",
+    "labels": [
+      "FRAMEWORK",
+      "SPEAK",
+      "WAIT",
+      "CHECK"
+    ],
+    "beats": [
+      "قلت الجملة؟ اسكت خالص بعدها.",
+      "متكملش كلام، ومتشرحش قصدك، ومتضحكش عشان تخفف الموقف. استنى ردها مهما طال.",
+      "الصمت ده بيوريها إنك مرتاح، ومش مستعجل، ومش محتاج تملا الفراغ عشان تحس بالأمان معاها.",
+      "بعد ما تقول جملتك: بتستنى الرد، ولا بتكمل كلام؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_085/beat_1.wav",
+      "assets/gzb_085/beat_2.wav",
+      "assets/gzb_085/beat_3.wav",
+      "assets/gzb_085/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_085/scene_01.jpg",
+      "assets/gzb_085/scene_02.jpg",
+      "assets/gzb_085/scene_03.jpg",
+      "assets/gzb_085/scene_04.jpg"
+    ],
+    "music_offset": 39.8,
+    "description": "قلت الجملة؟ اسكت. استنى ردها مهما طال. الصمت ده بيوريها إنك مرتاح. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "بعد ما تقول جملتك: بتستنى، ولا بتكمل كلام؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 1, be silent after you speak"
+  },
+  {
+    "id": "gzb_086",
+    "slug": "framework_2_reading_the_signals",
+    "title": "لو مش متأكد إنها مهتمة",
+    "publish_time": "Day 29 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "authority_trap",
+    "thumbnail_text": "الإشارات",
+    "subject_setup": "A man staring at a phone covered in his own long unanswered messages, at a kitchen counter at night",
+    "focal_tension": "The long column of his own messages on the screen with no reply in between",
+    "stamp": "READING SIGNALS",
+    "labels": [
+      "FRAMEWORK",
+      "DOUBT",
+      "CLARITY",
+      "CHECK"
+    ],
+    "beats": [
+      "لو مش متأكد إنها مهتمة، هي مش مهتمة.",
+      "مش قسوة، دي راحة. وفر على نفسك ساعات تحليل الرسايل والإيموجي والتأخير.",
+      "البنت المهتمة بتدي إشارات واضحة: بتسأل، وبتكمّل الكلام، وبتلاقي وقت. مش بتخليك تحلل.",
+      "البنت اللي في بالك: واضحة، ولا بتحلل؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_086/beat_1.wav",
+      "assets/gzb_086/beat_2.wav",
+      "assets/gzb_086/beat_3.wav",
+      "assets/gzb_086/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_086/scene_01.jpg",
+      "assets/gzb_086/scene_02.jpg",
+      "assets/gzb_086/scene_03.jpg",
+      "assets/gzb_086/scene_04.jpg"
+    ],
+    "music_offset": 53.5,
+    "description": "لو مش متأكد إنها مهتمة، هي مش مهتمة. البنت المهتمة بتدي إشارات واضحة مش بتخليك تحلل. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "البنت اللي في بالك: إشاراتها واضحة، ولا لسه بتحلل؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 2, reading the signals"
+  },
+  {
+    "id": "gzb_087",
+    "slug": "framework_3_leading_the_interaction",
+    "title": "بطل تسألها إيه رأيك نخرج",
+    "publish_time": "Day 29 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "عندي وقت",
+    "subject_setup": "A small restaurant table set for two by a window, a reserved card in front of the empty chairs",
+    "focal_tension": "The reserved card standing upright at the centre of the table",
+    "stamp": "LEADING",
+    "labels": [
+      "FRAMEWORK",
+      "ASK",
+      "LEAD",
+      "CHECK"
+    ],
+    "beats": [
+      "بطّل تقولها إيه رأيك نخرج؟",
+      "السؤال ده بيرمي عليها كل القرار والتخطيط، وبيقولها إنك مستني موافقتها على كل خطوة.",
+      "قولها: عندي وقت يوم الخميس بعد سبعة، تعرفي مطعم كذا؟ ده مش تحكم، ده اتجاه واضح.",
+      "إنت بتسأل، ولا بتقترح وتسيبلها الرد؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_087/beat_1.wav",
+      "assets/gzb_087/beat_2.wav",
+      "assets/gzb_087/beat_3.wav",
+      "assets/gzb_087/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_087/scene_01.jpg",
+      "assets/gzb_087/scene_02.jpg",
+      "assets/gzb_087/scene_03.jpg",
+      "assets/gzb_087/scene_04.jpg"
+    ],
+    "music_offset": 67.2,
+    "description": "بدل ما تقولها إيه رأيك نخرج، قولها: عندي وقت يوم الخميس بعد ٧، تعرفي مطعم كذا؟ ده مش تحكم، ده اتجاه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "لما تعزمها: بتسأل، ولا بتقترح؟ 👇",
+    "course_day": 9,
+    "source_moment": "Framework 3, leading the interaction"
+  },
+  {
+    "id": "gzb_088",
+    "slug": "screen_5_the_messaging_rules",
+    "title": "قاعدتين في الرسايل",
+    "publish_time": "Day 30 · slot 1 · 13:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "forensic_expose",
+    "thumbnail_text": "الرسالة التانية",
+    "subject_setup": "A phone screen on a dark table with a single sent message and a second one half typed, the cursor blinking",
+    "focal_tension": "The blinking cursor at the end of the unsent message",
+    "stamp": "MESSAGING RULES",
+    "labels": [
+      "FRAMEWORK",
+      "SPEED",
+      "DOUBLE",
+      "CHECK"
+    ],
+    "beats": [
+      "الرد في ثانية بيقولها إنك فاضي.",
+      "فاضي ومستني، وماسك الموبايل طول اليوم. حتى لو ده مش حقيقي، ده اللي بيوصل.",
+      "والرسالة التانية اللي بتبعتها بعد ما ما ردتش، بتبوّظ كل اللي بنيته في القعدة اللي فاتت.",
+      "إنت بتبعت التانية، ولا بتستنى؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_088/beat_1.wav",
+      "assets/gzb_088/beat_2.wav",
+      "assets/gzb_088/beat_3.wav",
+      "assets/gzb_088/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_088/scene_01.jpg",
+      "assets/gzb_088/scene_02.jpg",
+      "assets/gzb_088/scene_03.jpg",
+      "assets/gzb_088/scene_04.jpg"
+    ],
+    "music_offset": 80.9,
+    "description": "الرد في ثانية بيقولها إنك فاضي، والرسالة التانية اللي بعد ما ردتش بتبوّظ كل اللي بنيته. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "لو ما ردتش: بتبعت رسالة تانية، ولا بتستنى؟ 👇",
+    "course_day": 9,
+    "source_moment": "Screen 5, the messaging rules"
+  },
+  {
+    "id": "gzb_089",
+    "slug": "screen_6_the_nine_words",
+    "title": "لما ترفضك",
+    "publish_time": "Day 30 · slot 2 · 18:00 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "mask_slip",
+    "thumbnail_text": "كل التوفيق",
+    "subject_setup": "A man walking away down a lamp-lit street at night, seen from behind, his pace unhurried",
+    "focal_tension": "His relaxed hands at his sides, not in his pockets",
+    "stamp": "WALK AWAY",
+    "labels": [
+      "FRAMEWORK",
+      "REJECTION",
+      "DIGNITY",
+      "CHECK"
+    ],
+    "beats": [
+      "تمام، كل التوفيق ليكي. وتمشي.",
+      "من غير جدال، ولا تسأل ليه، ولا تبعت رسالة بعد ساعة. ابتسامة هادية وبس.",
+      "والبنت اللي رفضتك هتفتكر الجملة دي أسبوع. ممكن مترجعش، بس إنت كسبت احترامك لنفسك، وده أهم.",
+      "لو رفضتك بكره: هتجادلها، ولا هتبتسم وتمشي؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_089/beat_1.wav",
+      "assets/gzb_089/beat_2.wav",
+      "assets/gzb_089/beat_3.wav",
+      "assets/gzb_089/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_089/scene_01.jpg",
+      "assets/gzb_089/scene_02.jpg",
+      "assets/gzb_089/scene_03.jpg",
+      "assets/gzb_089/scene_04.jpg"
+    ],
+    "music_offset": 94.6,
+    "description": "تمام، كل التوفيق ليكي. تسع كلمات وتمشي، والبنت اللي رفضتك هتفتكرها أسبوع. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "لو رفضتك: هتجادل، ولا هتقول كل التوفيق وتمشي؟ 👇",
+    "course_day": 9,
+    "source_moment": "Screen 6, the nine words"
+  },
+  {
+    "id": "gzb_090",
+    "slug": "insight_leadership_is_attraction",
+    "title": "مش حاجة بتعملها",
+    "publish_time": "Day 30 · slot 3 · 21:30 EET",
+    "cta_type": "LoopQuestion",
+    "cta_color": "#E2572D",
+    "archetype": "contrast_split",
+    "thumbnail_text": "نتيجة جانبية",
+    "subject_setup": "A man walking alone at first light along an empty coastal road, his long shadow ahead of him",
+    "focal_tension": "His shadow stretching forward, pointing the way he is walking",
+    "stamp": "LEADING YOURSELF",
+    "labels": [
+      "INSIGHT",
+      "MYTH",
+      "SOURCE",
+      "CHECK"
+    ],
+    "beats": [
+      "الجاذبية مش حاجة إنت بتعملها.",
+      "مش جملة تحفظها، ولا مشية تتمرن عليها، ولا تكنيك تطبقه في أول القعدة.",
+      "الجاذبية نتيجة جانبية لحاجة واحدة بس: إنك تكون راجل بيقود نفسه، ويومه، وقراراته، قبل أي حد.",
+      "إنت بتقود نفسك النهارده، ولا حد تاني بيقودك؟"
+    ],
+    "beat_wavs": [
+      "assets/gzb_090/beat_1.wav",
+      "assets/gzb_090/beat_2.wav",
+      "assets/gzb_090/beat_3.wav",
+      "assets/gzb_090/beat_4.wav"
+    ],
+    "scenes": [
+      "assets/gzb_090/scene_01.jpg",
+      "assets/gzb_090/scene_02.jpg",
+      "assets/gzb_090/scene_03.jpg",
+      "assets/gzb_090/scene_04.jpg"
+    ],
+    "music_offset": 7.3,
+    "description": "الجاذبية مش حاجة بتعملها. الجاذبية نتيجة جانبية لشيء واحد: إنك تكون راجل بيقود نفسه. #جاذبية #تطوير_الذات #shorts",
+    "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, أول ٣٠ ثانية, القيادة",
+    "pinned_comment": "النهارده: إنت بتقود نفسك، ولا حد تاني بيقودك؟ 👇",
+    "course_day": 9,
+    "source_moment": "Insight, leadership is attraction"
+  }
+]

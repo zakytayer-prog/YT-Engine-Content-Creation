@@ -1,0 +1,43 @@
+{
+  "id": "gzb_022",
+  "slug": "screen_2_the_egyptian_ranking_system",
+  "title": "المسطرة اللي بيقيسوك بيها",
+  "publish_time": "Day 08 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "authority_trap",
+  "thumbnail_text": "بتاخد كام؟",
+  "subject_setup": "A crowded family dinner table, plates and hands everywhere, one young man seated in the middle",
+  "focal_tension": "An older relative's finger pointing at him across the table",
+  "stamp": "RANKING SYSTEM",
+  "labels": [
+    "PROGRAMMING",
+    "SOCIETY",
+    "INTERNAL",
+    "CHECK"
+  ],
+  "beats": [
+    "بتشتغل إيه؟ امتى هتتجوز؟ بتقبض كام؟",
+    "تلات أسئلة بيقيسوك بيها من وانت صغير، في كل عزومة وكل فرح وكل مناسبة.",
+    "والمشكلة إنك مع الوقت بقيت بتقيس نفسك بيهم كمان، حتى وانت لوحدك.",
+    "المسطرة اللي بتقيس بيها نفسك دي بتاعتك، ولا بتاعتهم؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_022/beat_1.wav",
+    "assets/gzb_022/beat_2.wav",
+    "assets/gzb_022/beat_3.wav",
+    "assets/gzb_022/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_022/scene_01.jpg",
+    "assets/gzb_022/scene_02.jpg",
+    "assets/gzb_022/scene_03.jpg",
+    "assets/gzb_022/scene_04.jpg"
+  ],
+  "music_offset": 85.7,
+  "description": "بتشتغل إيه، امتى هتتجوز، بتاخد كام. تلات أسئلة بيقيسوك بيها، وإنت بقت بتقيس نفسك بيهم. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+  "pinned_comment": "المسطرة اللي بتقيس بيها نفسك: بتاعتك، ولا بتاعتهم؟ 👇",
+  "course_day": 3,
+  "source_moment": "Screen 2, the Egyptian ranking system"
+}

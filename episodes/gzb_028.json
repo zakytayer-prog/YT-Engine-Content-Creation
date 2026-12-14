@@ -1,0 +1,43 @@
+{
+  "id": "gzb_028",
+  "slug": "insight_she_is_not_looking_for_the_perfect_m",
+  "title": "هي مش عايزة راجل مثالي",
+  "publish_time": "Day 10 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "contrast_split",
+  "thumbnail_text": "عيوبه",
+  "subject_setup": "Two men side by side in a dark gallery, one in a flawless suit standing rigid, the other in a creased shirt leaning easy",
+  "focal_tension": "The second man's small scar on his chin catching the light",
+  "stamp": "NOT PERFECT",
+  "labels": [
+    "INSIGHT",
+    "CONTRAST",
+    "CHOICE",
+    "CHECK"
+  ],
+  "beats": [
+    "هي مش بتدور على راجل مش بيغلط.",
+    "بين راجل كامل مش بيغلط، وراجل عنده عيوب عارفها ومش خايف منها.",
+    "هي بتختار التاني. في كل مرة. لأن اللي مش خايف من عيوبه، مش هيخاف من حاجة.",
+    "إنت بتخبي عيوبك، ولا عارفها ومرتاح معاها؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_028/beat_1.wav",
+    "assets/gzb_028/beat_2.wav",
+    "assets/gzb_028/beat_3.wav",
+    "assets/gzb_028/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_028/scene_01.jpg",
+    "assets/gzb_028/scene_02.jpg",
+    "assets/gzb_028/scene_03.jpg",
+    "assets/gzb_028/scene_04.jpg"
+  ],
+  "music_offset": 66.9,
+  "description": "بين راجل كامل مش بيغلط، وراجل عنده عيوب عارفها ومش خايف منها، هي بتختار التاني. في كل مرة. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, الطفولة, الرجولة",
+  "pinned_comment": "عيوبك: بتخبيها، ولا عارفها ومرتاح؟ 👇",
+  "course_day": 3,
+  "source_moment": "Insight, she is not looking for the perfect man"
+}

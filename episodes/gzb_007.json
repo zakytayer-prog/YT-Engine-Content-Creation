@@ -1,0 +1,43 @@
+{
+  "id": "gzb_007",
+  "slug": "screen_5_the_zero_scan_drill",
+  "title": "الضيق ده بيتحكم فيك",
+  "publish_time": "Day 03 · slot 1 · 13:00 EET",
+  "cta_type": "LoopQuestion",
+  "cta_color": "#E2572D",
+  "archetype": "stress_test",
+  "thumbnail_text": "نظرك قدام",
+  "subject_setup": "A man standing still in the middle of a busy metro platform, people blurred as they rush past on both sides",
+  "focal_tension": "His eyes locked straight ahead while every other head in the frame is turned",
+  "stamp": "ZERO SCAN",
+  "labels": [
+    "DRILL",
+    "INPUT",
+    "PRESSURE",
+    "CHECK"
+  ],
+  "beats": [
+    "دقيقتين في أي مكان، ونظرك قدام.",
+    "مش هتبص على الموبايل، ولا على الناس، ولا على أي حاجة بتلهيك.",
+    "هتحس بضيق في صدرك، وإيدك عايزة تعمل أي حاجة. الضيق ده هو اللي بيتحكم فيك.",
+    "قدرت تكمل الدقيقتين، ولا إيدك راحت على جيبك؟"
+  ],
+  "beat_wavs": [
+    "assets/gzb_007/beat_1.wav",
+    "assets/gzb_007/beat_2.wav",
+    "assets/gzb_007/beat_3.wav",
+    "assets/gzb_007/beat_4.wav"
+  ],
+  "scenes": [
+    "assets/gzb_007/scene_01.jpg",
+    "assets/gzb_007/scene_02.jpg",
+    "assets/gzb_007/scene_03.jpg",
+    "assets/gzb_007/scene_04.jpg"
+  ],
+  "music_offset": 82.2,
+  "description": "دقيقتين في أي مكان ونظرك قدام. هتحس بالضيق، والضيق ده هو اللي بيتحكم فيك. #جاذبية #تطوير_الذات #shorts",
+  "tags": "جاذبية, أكاديمية جاذبية, ثقة بالنفس, تطوير الذات, علم نفس, رجالة, Gazibeya Academy, self development, psychology, shorts, وعي ذاتي, ردود الفعل",
+  "pinned_comment": "كملت الدقيقتين، ولا إيدك راحت على الموبايل؟ 👇",
+  "course_day": 1,
+  "source_moment": "Screen 5, the Zero-Scan drill"
+}
