@@ -78,7 +78,7 @@ def speech_seconds(wav: str) -> float:
 
 def voice_episode(ep: dict, force: bool = False) -> dict:
     report = {"id": ep["id"], "chars": 0, "calls": 0, "beats": []}
-    for i, (text, wav) in enumerate(zip(ep["beats"], ep["beat_wavs"]), 1):
+    for i, (text, wav) in enumerate(zip(ep.get("beats_say") or ep["beats"], ep["beat_wavs"]), 1):
         wav_abs = os.path.join(ROOT, wav)
         os.makedirs(os.path.dirname(wav_abs), exist_ok=True)
         sig = hashlib.sha256(f"{VOICE_ID}|{MODEL_ID}|{json.dumps(SETTINGS)}|{SEED}|{text}".encode()).hexdigest()[:16]
