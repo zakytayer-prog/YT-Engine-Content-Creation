@@ -96,3 +96,13 @@ gzb_002 beat 1 runs at 1.1 so the first cut lands inside 2.0-3.0s (owner chose t
   the other people, the time of night and the camera angle, so each Short looks new while he stays familiar.
 - Reconsider only if the results log shows skip rates climbing for no other reason after 20-30 posts; then test
   a second character on a few Shorts and compare. Let the numbers decide.
+
+## Egyptian accent tag (gzb_004, 2026-12-15)
+
+- With language_code "ar" (eleven_v4 rejects "ar-EG"), the owner's spelling «إنتا … إتْعَمَلْ لَها» came out
+  Syrian/Jordanian and slow (3.6s). The take that worked: text prefixed with "[Egyptian accent] [quickly] ",
+  voice_settings stability 0.75, similarity_boost 0.9 (2.6s, owner approved the render).
+- Only gzb_004 beat 1 uses it (assets/gzb_004/beat_1.wav, its .sig written for the plain text so tts.py keeps it).
+  If the accent drifts again, use this take recipe for that beat. queue.py could offer it as the retry for accent drift.
+- A clip can now cover several shots: gzb_004 uses scene_01_clip.mp4 (owner clip, muted, slowed to 8.5s) for
+  beats 1 and 2. The render list sets scenes[0] and scenes[1] to the clip.
