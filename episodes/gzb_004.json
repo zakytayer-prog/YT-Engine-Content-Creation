@@ -7,8 +7,8 @@
   "cta_color": "#E2572D",
   "archetype": "forensic_expose",
   "thumbnail_text": "برامج",
-  "subject_setup": "An old family photograph of a small boy on a balcony, lying on a dark wooden table under one lamp",
-  "focal_tension": "A thin crack running across the glass of the frame, right over the boy's face",
+  "subject_setup": "The man sitting alone at a dark wooden table at night under one warm lamp, holding an old family photograph of himself as a small boy on a balcony",
+  "focal_tension": "A thin crack running across the glass of the photo frame, right over the boy's face, the man's thumb resting beside it",
   "stamp": "INSTALLED PROGRAMS",
   "labels": [
     "PROGRAMMING",
@@ -17,16 +17,16 @@
     "REWRITE"
   ],
   "beats": [
-    "إنت مش شخصيتك. إنت برامج اتحطت جواك.",
-    "اتحطت وانت صغير، من غير ما حد يستأذنك. من البيت، والمدرسة، والشارع.",
-    "والغريب إنك كبرت وعايش تدافع عنها كأنها إنت. بتتخانق عشان حاجة إنت ما اخترتهاش.",
-    "طب لو مش إنت اللي اخترتها، هتفضل تدافع عنها، ولا هتبص عليها؟"
+    "إنت عبارة عن برامج اتعملها Install جواك.",
+    "من وانت صغير، من غير ما حد يستأذنك. من البيت، والمدرسة، والشارع.",
+    "البرامج دي هي اللي بتخليك مش على طبيعتك مع واحدة عجباك أو واحدة شكلها حلو أوي.",
+    "لو عايز تعرف البرامج دي أكتر وتمسحها… إحنا مستنيينك. مستني إيه؟"
   ],
   "beats_say": [
-    "إنت مش شخصيتك. إنت برامج اتحطت جواك.",
-    "اتحطت وانت صغير، من غير ما حد يستأذنك. من البيت، والمدرسة، والشارع.",
-    "والغريب إنك كبرت وعايش تدافع عنها كأنها إنت. بتتخانق عشان حاجة إنت ما اخترتهاش.",
-    "طب لو مش إنت اللي اخترتها، هتفضل تدافع عنها، ولا هتبص عليها؟"
+    "إنتَ عِبارَ عن برامج إتعملها Install جُوَّاك.",
+    "مِن وِإنتَ سوغَيَّرْ، من غير ما حد يستأذِنك. من البيت، والمدرسة، والشارع.",
+    "البرامج دي هي إللي بتخليك مِش على طبيعتك مع واحدة عجباك أو واحدة شكلها حلو أوي",
+    "لو عايز تِعرف البرامج دي اكتر و تِمسَحَّها.. إحنا مِستَنِّيينَك. مِستني إيه؟"
   ],
   "beat_speed": [
     1.0,
