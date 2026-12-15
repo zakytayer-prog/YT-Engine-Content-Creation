@@ -81,3 +81,18 @@ gzb_002 beat 1 runs at 1.1 so the first cut lands inside 2.0-3.0s (owner chose t
 - Fixed in engine/cinema_renderer.py: breath pauses between beats had no shot, and the renderer fell back to
   shots[-1], flashing the last scene for ~0.2s at every pause. Pauses now hold the current shot.
   gzb_001 and gzb_002 were rendered before the fix.
+
+## The man's journey across all 90 Shorts (owner decision 2026-12-15)
+
+- The same man (`assets/cast/man_ref.png`) appears in all 90 Shorts. Never replace him and never change the reference.
+- Claude generates every scene image (ElevenLabs Seedream 5.5 with the reference); the owner does not.
+  Before the batch, show the owner the changed prompts; spend no credits on the journey until he approves them.
+- His state follows the course days, so the series reads as a slow before-and-after:
+  - Early Shorts (days 1-3): tense, eyes down, hand on chest, shoulders closed.
+  - Middle: noticing, pausing, starting to hold his ground, posture opening.
+  - Last Shorts: calm, steady eye contact, relaxed posture; the same café and the same kind of woman walking in,
+    to mirror the early scenes.
+- Only the wording of his state changes per day. Keep varying the place (café, street, queue, rooftop, home),
+  the other people, the time of night and the camera angle, so each Short looks new while he stays familiar.
+- Reconsider only if the results log shows skip rates climbing for no other reason after 20-30 posts; then test
+  a second character on a few Shorts and compare. Let the numbers decide.
