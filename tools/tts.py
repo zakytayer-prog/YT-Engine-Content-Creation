@@ -37,9 +37,9 @@ def _key() -> str:
     return os.environ.get("ELEVENLABS_API_KEY", "proxy-injected")
 
 
-def synth(text: str) -> bytes:
+def synth(text: str, settings: dict = SETTINGS) -> bytes:
     body = json.dumps({
-        "text": text, "model_id": MODEL_ID, "voice_settings": SETTINGS, "seed": SEED, "language_code": "ar",
+        "text": text, "model_id": MODEL_ID, "voice_settings": settings, "seed": SEED, "language_code": "ar",
     }).encode()
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_192"
     last: Exception | None = None
@@ -78,10 +78,12 @@ def speech_seconds(wav: str) -> float:
 
 def voice_episode(ep: dict, force: bool = False) -> dict:
     report = {"id": ep["id"], "chars": 0, "calls": 0, "beats": []}
+    speeds = ep.get("beat_speed") or [1.0] * len(ep["beat_wavs"])
     for i, (text, wav) in enumerate(zip(ep.get("beats_say") or ep["beats"], ep["beat_wavs"]), 1):
+        speed = float(speeds[i - 1])  # eleven_v4 ignores voice_settings.speed, so the stretch is applied locally (pitch kept)
         wav_abs = os.path.join(ROOT, wav)
         os.makedirs(os.path.dirname(wav_abs), exist_ok=True)
-        sig = hashlib.sha256(f"{VOICE_ID}|{MODEL_ID}|{json.dumps(SETTINGS)}|{SEED}|{text}".encode()).hexdigest()[:16]
+        sig = hashlib.sha256((f"{VOICE_ID}|{MODEL_ID}|{json.dumps(SETTINGS)}|{SEED}|{text}" + (f"|tempo={speed}" if speed != 1.0 else "")).encode()).hexdigest()[:16]
         sig_path = wav_abs[:-4] + ".sig"
         if not force and os.path.exists(wav_abs) and os.path.exists(sig_path) and open(sig_path).read().strip() == sig:
             pass
@@ -89,7 +91,7 @@ def voice_episode(ep: dict, force: bool = False) -> dict:
             mp3 = synth(text)
             tmp = wav_abs[:-4] + ".mp3"
             open(tmp, "wb").write(mp3)
-            subprocess.run(["ffmpeg", "-y", "-i", tmp, "-ar", "48000", "-ac", "1", wav_abs], check=True, capture_output=True)
+            subprocess.run(["ffmpeg", "-y", "-i", tmp] + (["-af", f"atempo={speed}"] if speed != 1.0 else []) + ["-ar", "48000", "-ac", "1", wav_abs], check=True, capture_output=True)
             os.remove(tmp)
             open(sig_path, "w").write(sig)
             report["chars"] += len(text)

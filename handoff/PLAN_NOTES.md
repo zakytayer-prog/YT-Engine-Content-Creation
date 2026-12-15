@@ -56,3 +56,18 @@ Rule:
 1. Save them as `assets/hooks/hook_queue.mp4`, `hook_hands.mp4`, `hook_phone.mp4` and `hook_mirror.mp4`.
 2. I pick at most 2 matching Shorts per clip and set their `scenes[0]`.
 3. I re-run preflight and render those Shorts. I check that frame 1 still shows the hook caption over the clip.
+
+## One recurring man across scenes (owner decision 2026-12-15)
+
+Without a reference, Seedream invents a new face per scene (gzb_002's first take had three different men).
+`assets/cast/man_ref.png` is the cast reference: one Egyptian man, about 28, short dark curly hair, short
+trimmed beard, dark olive overshirt over a black t-shirt. Every scene prompt is wired to it through the
+image node's `images` input and starts with "Use the reference image for the man's identity: ...".
+Price: 106 credits per scene with the reference, against 82 without (the run's own estimate_only overstated it).
+queue.py should wire the reference for every episode; gzb_001 still has the uncast stills.
+
+## Per-beat speed
+
+`speed=[...]` on an episode in scripts_src sets a per-beat tempo. eleven_v4 ignores voice_settings.speed,
+so tts.py applies a pitch-keeping `atempo` locally; speed 1.0 keeps the old signature so nothing is re-billed.
+gzb_002 beat 1 runs at 1.1 so the first cut lands inside 2.0-3.0s (owner chose this over shortening the line).

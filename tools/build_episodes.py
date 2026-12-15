@@ -92,6 +92,7 @@ def build(src: dict, plan: dict) -> dict:
         "labels": src["labels"],
         "beats": src["beats"],
         "beats_say": src.get("say") or src["beats"],
+        "beat_speed": src.get("speed") or [1.0] * 4,
         "beat_wavs": [f"assets/{pid}/beat_{i}.wav" for i in range(1, 5)],
         "scenes": [f"assets/{pid}/scene_{i:02d}.jpg" for i in range(1, 5)],
         "music_offset": round(((n - 1) * 13.7) % (MUSIC_BED_S - SHORT_MAX_S), 1),

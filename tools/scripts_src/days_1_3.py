@@ -27,6 +27,7 @@ SHORTS = [
        "بس لازم تِجاوب بصراحة أَوِّل سؤال بسيط جداً.",
        "لو بِنت دخلت مكان إنتَ فيه، جميلة و لابسة Stomach و حاطَّه piercing بِت حِس بِ إيه؟",
        "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة عايز تِعرَف الحل؟"],
+  speed=[1.1, 1.0, 1.0, 1.0],  # owner decision 2026-12-15: hook only, to land the first cut under 3.0s
   pin="لما بنت حلوة بتدخل المكان: بتحس بحاجة في جسمك، ولا لأ؟ 👇"),
  dict(n=3, title="اللي بيحصل في جسمك مش إنت", tn="دايرتين", arch="x_ray_cutaway", stamp="TWO CIRCLES",
   labels=["INPUT", "REACTION", "SEPARATION", "CHECK"],
