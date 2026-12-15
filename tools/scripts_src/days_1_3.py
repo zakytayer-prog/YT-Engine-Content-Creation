@@ -47,11 +47,11 @@ SHORTS = [
   labels=["PROGRAMMING", "INPUT", "DEFENCE", "REWRITE"],
   setup="The man sitting alone at a dark wooden table at night under one warm lamp, holding an old family photograph of himself as a small boy on a balcony",  # owner sheet rewrite 2026-12-15
   tension="A thin crack running across the glass of the photo frame, right over the boy's face, the man's thumb resting beside it",
-  beats=["إنت عبارة عن برامج اتعملها Install جواك.",
+  beats=["إنت عبارة عن برامج اتعمل لها Install جواك.",
          "من وانت صغير، من غير ما حد يستأذنك. من البيت، والمدرسة، والشارع.",
          "البرامج دي هي اللي بتخليك مش على طبيعتك مع واحدة عجباك أو واحدة شكلها حلو أوي.",
          "لو عايز تعرف البرامج دي أكتر وتمسحها… إحنا مستنيينك. مستني إيه؟"],
-  say=["إنتَ عِبارَ عَنْ برامِج إتْعَمَلَّها Install جُوَّاك.",
+  say=["إنتا عِبارَ عَنْ برامِج إتْعَمَلْ لَها Install جُوَّاك.",
        "مِن وِإنتَ صوغَيَّرْ، من غير ما حد يستأذِنَك. من البيت، والمدرسة، والشارع.",
        "البرامج دي هي إللي بتخليك مِش على طبيعتك مع واحدة عجباك أو واحدة شكلها حلو أوي",
        "لو عايز تِعرف البرامج دي اكتر و تِمسَحَّا.. إحنا مِستَنِّيينَك. مِستني إيه؟"],

@@ -125,7 +125,7 @@ def draw_rtl_caption(draw: ImageDraw.ImageDraw, text: str, font_path: str, rgb: 
         draw.ellipse((CAP_CX - 6, hy - 6, CAP_CX + 6, hy + 6), fill=(226, 87, 45, 255))
 
 
-def get_anim_frames(path: str, max_sec: float = 4.6) -> np.ndarray:
+def get_anim_frames(path: str, max_sec: float = 20.0) -> np.ndarray:
     """Decode an animated host/avatar video clip into 30fps 1440x2560 RGB frames."""
     raw = subprocess.check_output(
         [
@@ -173,13 +173,19 @@ def render_cinema_video(
 
     graded_cache: dict[tuple[str, str], Image.Image] = {}
     anim_cache: dict[str, np.ndarray] = {}
+    clip_start: dict[str, float] = {}
+    for _sh in shots:
+        clip_start.setdefault(_sh[2], _sh[0])
 
     def get_scene_image(scene_path: str, t: float, shot_st: float, mode: str) -> Image.Image:
         if os.path.splitext(scene_path)[1].lower() in VIDEO_EXTS:
             if scene_path not in anim_cache:
                 anim_cache[scene_path] = get_anim_frames(scene_path)
             frames = anim_cache[scene_path]
-            f_idx = int(round(max(0.0, t - shot_st) * FPS)) % len(frames)
+            # A clip can span several shots (gzb_004: one move across beats 1 and 2). It plays from the
+            # first shot that uses it and runs on through later cuts; past its end it holds the last frame.
+            t0 = clip_start.get(scene_path, shot_st)
+            f_idx = min(int(round(max(0.0, t - t0) * FPS)), len(frames) - 1)
             return apply_grade(Image.fromarray(frames[f_idx], "RGB"), mode)
         key = (scene_path, mode)
         if key not in graded_cache:

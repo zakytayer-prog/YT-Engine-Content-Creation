@@ -115,6 +115,9 @@ def run(channel_path: str, episodes_path: str, out_dir: str, int_dir: str) -> No
             sc = ep["scenes"][min(bi, len(ep["scenes"]) - 1)]
             last_mode = "loop" if zero_spoken_cta else "cta"
             mode = "warm" if bi == 0 else (last_mode if bi == len(beat_spans) - 1 else ("cold" if bi == 1 else "noir"))
+            if bi > 0 and sc == ep["scenes"][min(bi - 1, len(ep["scenes"]) - 1)]:
+                mode = prev_mode  # one clip across two beats keeps one grade, so it reads as one shot
+            prev_mode = mode
             if bi == 0 and 2.0 <= (en - st) <= 3.0:
                 shots.append((st, en, sc, 1.03, 1.20, 0.50, 0.46, 0.50, 0.42, mode, 0))
             elif bi == 0 and (en - st) > 3.0:
