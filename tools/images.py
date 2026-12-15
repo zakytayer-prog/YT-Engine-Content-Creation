@@ -29,7 +29,7 @@ sys.path.insert(0, ROOT)
 from engine.cinema_renderer import load_still  # noqa: E402  (cover-crop, never stretch)
 
 MODEL = "bytedance-seedream-5.5"
-PARAMS = {"custom_width": 1440, "custom_height": 2560, "background": "opaque"}
+PARAMS = {"aspect_ratio": "9:16", "resolution": "3K", "custom_width": 1440, "custom_height": 2560, "background": "opaque"}
 INK, CREAM, ORANGE = (8, 12, 17), (236, 229, 218), (226, 87, 45)
 
 STYLE = (
@@ -38,8 +38,9 @@ STYLE = (
     "near-black #080C11 shadows, warm cream #ECE5DA light, and exactly one small burnt-orange "
     "#E2572D accent. No other saturated colours, no gradients of blue or teal. "
     "Vertical 9:16 composition: the subject sits in the upper-middle of the frame, between 15% and "
-    "70% of the height and inside the central 70% of the width; the bottom 30% of the frame is dark "
-    "and empty for captions; the top 12% is plain. Absolutely no text, letters, numbers, signs, "
+    "70% of the height and inside the central 70% of the width; the lower part of the scene falls "
+    "into natural shadow (floor, table, street) and the top into a plain dark sky, wall or ceiling, the "
+    "photograph filling the whole frame edge to edge, never flat black bars or letterboxing. Absolutely no text, letters, numbers, signs, "
     "logos, captions or watermarks anywhere in the image. Not a crowd of people turning to look at "
     "someone entering a room."
 )
@@ -60,9 +61,20 @@ def load_ep(path: str) -> dict:
     return d[0] if isinstance(d, list) else d
 
 
+# One recurring man across all 90 shorts (owner decision 2026-12-15). Every scene node is wired to
+# CAST_REF through the model's `images` input; without it the model invents a new face per scene.
+CAST_REF = "assets/cast/man_ref.png"
+CAST_ID = ("Use the reference image for the man's identity: the same Egyptian man, same face, short dark "
+           "curly hair, short trimmed beard, dark olive overshirt over a black t-shirt. Only he has this face: "
+           "any other people in the frame are clearly different men. ")
+CAST_DETAIL = ("Use the reference image for continuity: any part of a man visible here is this same man, "
+               "same skin tone, with the cuff of his dark olive overshirt. ")
+
+
 def prompts(ep: dict) -> list[str]:
     setup, tension = ep["subject_setup"].rstrip("."), ep["focal_tension"].rstrip(".")
-    return [s.format(setup=setup, tension=tension) + " " + STYLE for s in SHOTS]
+    return [(CAST_DETAIL if i == 2 else CAST_ID) + s.format(setup=setup, tension=tension) + " " + STYLE
+            for i, s in enumerate(SHOTS)]
 
 
 def ingest(ep: dict, n: int, src: str) -> str:
@@ -123,7 +135,7 @@ def main() -> int:
     cmd, path = sys.argv[1], sys.argv[2]
     ep = load_ep(path)
     if cmd == "prompts":
-        print(json.dumps({"model": MODEL, "params": PARAMS, "prompts": prompts(ep)}, ensure_ascii=False, indent=2))
+        print(json.dumps({"model": MODEL, "params": PARAMS, "reference_image": CAST_REF, "prompts": prompts(ep)}, ensure_ascii=False, indent=2))
     elif cmd == "ingest":
         print(ingest(ep, int(sys.argv[3]), sys.argv[4]))
     elif cmd == "thumb":
