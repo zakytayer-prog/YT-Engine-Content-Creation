@@ -29,10 +29,10 @@ SHORTS = [
        "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة… عايز تِعرَف الحل؟"],
   speed=[1.1, 1.0, 1.0, 1.0],  # owner decision 2026-12-15: hook only, to land the first cut under 3.0s
   pin="لما بنت حلوة بتدخل المكان: بتحس بحاجة في جسمك، ولا لأ؟ 👇"),
- dict(n=3, desc="في فرق بينك وبين اللي بيحصل في جسمك لما واحدة حلوة تقرب. الفرق ده هو أول حاجة هتتعلمها.", title="البرامج اللي مشغلاك وانت مش واخد بالك", tn="دايرتين", arch="x_ray_cutaway", stamp="TWO CIRCLES",
-  labels=["INPUT", "REACTION", "SEPARATION", "CHECK"],
-  setup="Two thin glowing rings drawn in light over a dark city rooftop at night, a man standing between them",
-  tension="The small gap of black space where the two rings almost touch but do not",
+ dict(n=3, desc="في فرق بينك وبين اللي بيحصل في جسمك لما واحدة حلوة تقرب. الفرق ده هو أول حاجة هتتعلمها.", title="البرامج اللي مشغلاك وانت مش واخد بالك", tn="متغفّل", arch="x_ray_cutaway", stamp="AUTOPILOT",
+  labels=["INPUT", "REACTION", "AUTOPILOT", "CHECK"],
+  setup="A man sitting alone at a cafe table at night, a young woman walking toward his table out of focus in the warm bokeh behind him",  # owner approved new visuals 2026-12-15
+  tension="His right hand pressed flat against his chest over his heart, fingers slightly tense, his eyes still looking down at the table",
   # owner rewrite (sheet, 2026-12-15). beats = caption spelling; say = the owner's phonetic spelling for the voice
   beats=["في فرق بينك وبين اللي بيحصل جواك.",
          "لما واحدة حلوة تقرب منك، قلبك بيدق أسرع. ده رد فعل، جسمك اتعود عليه.",

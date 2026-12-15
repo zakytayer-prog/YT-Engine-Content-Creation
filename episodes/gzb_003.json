@@ -6,14 +6,14 @@
   "cta_type": "LoopQuestion",
   "cta_color": "#E2572D",
   "archetype": "x_ray_cutaway",
-  "thumbnail_text": "دايرتين",
-  "subject_setup": "Two thin glowing rings drawn in light over a dark city rooftop at night, a man standing between them",
-  "focal_tension": "The small gap of black space where the two rings almost touch but do not",
-  "stamp": "TWO CIRCLES",
+  "thumbnail_text": "متغفّل",
+  "subject_setup": "A man sitting alone at a cafe table at night, a young woman walking toward his table out of focus in the warm bokeh behind him",
+  "focal_tension": "His right hand pressed flat against his chest over his heart, fingers slightly tense, his eyes still looking down at the table",
+  "stamp": "AUTOPILOT",
   "labels": [
     "INPUT",
     "REACTION",
-    "SEPARATION",
+    "AUTOPILOT",
     "CHECK"
   ],
   "beats": [
