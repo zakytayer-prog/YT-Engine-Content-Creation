@@ -86,7 +86,7 @@ gzb_002 beat 1 runs at 1.1 so the first cut lands inside 2.0-3.0s (owner chose t
 
 - The same man (`assets/cast/man_ref.png`) appears in all 90 Shorts. Never replace him and never change the reference.
 - Claude generates every scene image (ElevenLabs Seedream 5.5 with the reference); the owner does not.
-  Before the batch, show the owner the changed prompts; spend no credits on the journey until he approves them.
+  Before the batch, show the owner the changed prompts; spend no credits on the journey until the owner approves them.
 - His state follows the course days, so the series reads as a slow before-and-after:
   - Early Shorts (days 1-3): tense, eyes down, hand on chest, shoulders closed.
   - Middle: noticing, pausing, starting to hold his ground, posture opening.
