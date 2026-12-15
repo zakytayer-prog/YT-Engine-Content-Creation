@@ -71,3 +71,13 @@ queue.py should wire the reference for every episode; gzb_001 still has the unca
 `speed=[...]` on an episode in scripts_src sets a per-beat tempo. eleven_v4 ignores voice_settings.speed,
 so tts.py applies a pitch-keeping `atempo` locally; speed 1.0 keeps the old signature so nothing is re-billed.
 gzb_002 beat 1 runs at 1.1 so the first cut lands inside 2.0-3.0s (owner chose this over shortening the line).
+
+## Video scenes and the pause-flash fix (2026-12-15)
+
+- A scene can be a short video clip instead of a still. gzb_003 scene 1 is `assets/gzb_003/scene_01_clip.mp4`
+  (owner-made 3s image-to-video clip from scene_01.jpg, trimmed to 2.7s, no audio). The renderer plays it from
+  the shot's start. The episode JSON still lists scene_01.jpg (images.py check/thumb need a still), so the
+  render list swaps the clip in; queue.py should do the same when `assets/<ep>/scene_0N_clip.mp4` exists.
+- Fixed in engine/cinema_renderer.py: breath pauses between beats had no shot, and the renderer fell back to
+  shots[-1], flashing the last scene for ~0.2s at every pause. Pauses now hold the current shot.
+  gzb_001 and gzb_002 were rendered before the fix.

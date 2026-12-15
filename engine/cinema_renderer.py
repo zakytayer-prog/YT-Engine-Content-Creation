@@ -225,10 +225,13 @@ def render_cinema_video(
 
     for fi in range(total_frames):
         t = fi / FPS
-        cur_sh = shots[-1]
+        # The shot that started most recently. Breath pauses between beats fall between shots;
+        # they hold the current shot instead of flashing the last one (shots[-1]).
+        cur_sh = shots[0]
         for sh in shots:
-            if sh[0] <= t < sh[1]:
+            if sh[0] <= t:
                 cur_sh = sh
+            else:
                 break
         st, en, sc_path, z0, z1, cx0, cy0, cx1, cy1, mode, whip_dir = cur_sh
         u = np.clip((t - st) / max(0.01, en - st), 0.0, 1.0)
