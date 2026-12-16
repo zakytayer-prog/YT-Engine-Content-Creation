@@ -106,3 +106,19 @@ gzb_002 beat 1 runs at 1.1 so the first cut lands inside 2.0-3.0s (owner chose t
   If the accent drifts again, use this take recipe for that beat. queue.py could offer it as the retry for accent drift.
 - A clip can now cover several shots: gzb_004 uses scene_01_clip.mp4 (owner clip, muted, slowed to 8.5s) for
   beats 1 and 2. The render list sets scenes[0] and scenes[1] to the clip.
+
+## Dark Needle curriculum as an idea source (owner, 2026-12-16)
+- The owner shared "The Dark Needle" library (73 videos in 8 categories) as a source of ideas. 18 ideas were added to the Scripts sheet as gzb_091 to gzb_108 (rows 92-109, "Idea bank"). Each has a draft hook in column E and the angle in column M. The owner writes the lines in their own spelling.
+- Use: Category 1 (mindset), Category 8 (social skills), Category 4 (listening, emotional questions; the 36 questions are Aron 1997, so cite the source), 6.9 red flags, 1.7 standards.
+- Use only as "protect yourself" content: 3.5 variable reward, 7.1 Barnum effect, 7.3 emotional debt loop, 7.6 quake and reconciliation.
+- Do not use (brand: calm and credible, never pickup-artist; no unsourced stats):
+  - 2.1-2.7 sweeping claims about women
+  - the "7% words / 93% body" figure, a misreading of Mehrabian
+  - jealousy (6.10) and punish/reward (3.9)
+  - deliberate hot/cold
+  - requests -> demands -> taken compliance (3.7)
+  - retrying touch after she moves your hand (5.3)
+  - "she must wear what you want" (6.1)
+  - covert persuasion and weak points (7.2, 7.4, 7.5)
+  - the fake phone opener (5.1)
+  - videos 4 and 65
