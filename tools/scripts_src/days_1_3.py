@@ -17,17 +17,17 @@ SHORTS = [
   pin="انت لسه واقف في الطابور، ولا خرجت منه؟ 👇"),
  dict(n=2, title="سؤال واحد بيكشفك قدام نفسك", tn="بتحس بإيه؟", arch="moment_of_shock", stamp="IDENTITY INTAKE",
   labels=["QUESTION", "INPUT", "SCAN", "ANSWER"],
-  setup="A man alone at a small cafe table at night, a paper form and a pen in front of him, warm bokeh behind",
+  setup="A man alone at a table in an open-air Cairo cafe at night, white arches, a long pool with fountains and palms behind him, a paper form, a pen and a glass of mint tea in front of him",
   tension="The pen hovering a few millimetres above the first empty answer line",
   beats=["خمس أسئلة هتعرف منها إيه اللي بيعطّلك.",
-         "بس لازم تجاوب بصراحة. أول سؤال بسيط جداً.",
+         "أول سؤال بسيط.. بس إجابتك هتفضحك.",
          "لو بنت دخلت مكان إنت فيه، جميلة ولابسة ستوماك وحاطة بيرسينج… بتحس بإيه؟",
-         "لو بتحس إنك صغيّر أو مكسوف، وبتكش في نفسك، ده معناه إن فيه مشكلة… عايز تعرف الحل؟"],
+         "لو بتحس إنك صغيّر أو مكسوف، وبتكش في نفسك، ده معناه إن فيه مشكلة… إنت بقى.. بتحس بإيه بالظبط؟"],
   say=["خمس أسئلة هتعرف منها إيه اللي بي عطَّلَك.",
-       "بس لازم تِجاوب بصراحة أَوِّل سؤال بسيط جداً.",
+       "أول سؤال بسيط بس إجابتَك هتِفْضَحَك.",
        "لو بِنت دخلت مكان إنتَ فيه، جميلة و لابسة Stomach و حاطَّه piercing بِت حِس بِ إيه؟",
-       "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة… عايز تِعرَف الحل؟"],
-  speed=[1.1, 1.0, 1.0, 1.0],  # owner decision 2026-12-15: hook only, to land the first cut under 3.0s
+       "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة إنتَ بقى بِت حِس بِإيه بالظبط؟"],  # owner remake 2026-12-16: line 2 option A + new closing question; «…»/«..» dropped from speech per Option 1
+  speed=[1.1, 1.0, 1.0, 1.04],  # 1.1 owner decision 2026-12-15 (first cut under 3.0s); 1.04 on beat 4 2026-12-16 to fit 19.1s
   pin="لما بنت حلوة بتدخل المكان: بتحس بحاجة في جسمك، ولا لأ؟ 👇"),
  dict(n=3, desc="في فرق بينك وبين اللي بيحصل في جسمك لما واحدة حلوة تقرب. الفرق ده هو أول حاجة هتتعلمها.", title="البرامج اللي مشغلاك وانت مش واخد بالك", tn="متغفّل", arch="x_ray_cutaway", stamp="AUTOPILOT",
   labels=["INPUT", "REACTION", "AUTOPILOT", "CHECK"],

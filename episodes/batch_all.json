@@ -63,7 +63,7 @@
     "cta_color": "#E2572D",
     "archetype": "moment_of_shock",
     "thumbnail_text": "بتحس بإيه؟",
-    "subject_setup": "A man alone at a small cafe table at night, a paper form and a pen in front of him, warm bokeh behind",
+    "subject_setup": "A man alone at a table in an open-air Cairo cafe at night, white arches, a long pool with fountains and palms behind him, a paper form, a pen and a glass of mint tea in front of him",
     "focal_tension": "The pen hovering a few millimetres above the first empty answer line",
     "stamp": "IDENTITY INTAKE",
     "labels": [
@@ -74,21 +74,21 @@
     ],
     "beats": [
       "خمس أسئلة هتعرف منها إيه اللي بيعطّلك.",
-      "بس لازم تجاوب بصراحة. أول سؤال بسيط جداً.",
+      "أول سؤال بسيط.. بس إجابتك هتفضحك.",
       "لو بنت دخلت مكان إنت فيه، جميلة ولابسة ستوماك وحاطة بيرسينج… بتحس بإيه؟",
-      "لو بتحس إنك صغيّر أو مكسوف، وبتكش في نفسك، ده معناه إن فيه مشكلة… عايز تعرف الحل؟"
+      "لو بتحس إنك صغيّر أو مكسوف، وبتكش في نفسك، ده معناه إن فيه مشكلة… إنت بقى.. بتحس بإيه بالظبط؟"
     ],
     "beats_say": [
       "خمس أسئلة هتعرف منها إيه اللي بي عطَّلَك.",
-      "بس لازم تِجاوب بصراحة أَوِّل سؤال بسيط جداً.",
+      "أول سؤال بسيط بس إجابتَك هتِفْضَحَك.",
       "لو بِنت دخلت مكان إنتَ فيه، جميلة و لابسة Stomach و حاطَّه piercing بِت حِس بِ إيه؟",
-      "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة… عايز تِعرَف الحل؟"
+      "لو بِت حِس إنك سُو غَيَّر او مكسوف و بِت كِش ف نفسك ده معناه إن فيه مشكلة إنتَ بقى بِت حِس بِإيه بالظبط؟"
     ],
     "beat_speed": [
       1.1,
       1.0,
       1.0,
-      1.0
+      1.04
     ],
     "beat_wavs": [
       "assets/gzb_002/beat_1.wav",
