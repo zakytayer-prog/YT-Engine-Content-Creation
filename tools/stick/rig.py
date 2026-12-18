@@ -7,8 +7,10 @@ def limb(x,y,length,width,angle,fill=CREAM):
     return (f'<g transform="translate({x},{y}) rotate({-angle})">'
             f'<rect x="{-width/2}" y="{-width/2}" width="{width}" height="{length}" rx="{width/2}" fill="{fill}" stroke="{INK}" stroke-width="5"/></g>')
 
-def face(cx,cy,mood):
+def face(cx,cy,mood,lashes=False,blush=False):
     e=[]
+    if blush:
+        for s in(-1,1): e.append(f'<ellipse cx="{cx+19*s}" cy="{cy+6}" rx="7" ry="4" fill="{ACC}" opacity=".35"/>')
     if mood=="wink":
         e.append(f'<circle cx="{cx-11}" cy="{cy-4}" r="4.5" fill="{INK}"/>')
         e.append(f'<path d="M{cx+5},{cy-4} q6,-6 12,0" stroke="{INK}" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
@@ -19,6 +21,12 @@ def face(cx,cy,mood):
         e.append(f'<path d="M{cx+30},{cy-22} q6,10 0,14 q-6,-4 0,-14Z" fill="#8FB8E0"/>')
     else:
         for s in(-1,1): e.append(f'<circle cx="{cx+11*s}" cy="{cy-4}" r="4.5" fill="{INK}"/>')
+    if mood in("calm","smile","smirk","flat"):
+        by=-21 if lashes else -15
+        for s in(-1,1): e.append(f'<path d="M{cx+6*s},{cy+by} q{5*s},-2 {10*s},0" stroke="{INK}" stroke-width="{2.5 if lashes else 3}" fill="none" stroke-linecap="round"/>')
+    if mood=="wink":
+        e.append(f'<path d="M{cx-16},{cy-14} q6,-5 12,-1" stroke="{INK}" stroke-width="3" fill="none" stroke-linecap="round"/>')
+        e.append(f'<path d="M{cx+5},{cy-17} q6,-3 12,1" stroke="{INK}" stroke-width="3" fill="none" stroke-linecap="round"/>')
     m={"smile":f'M{cx-11},{cy+9} q11,11 22,0',
        "calm":f'M{cx-8},{cy+11} q8,4 16,0',
        "flat":f'M{cx-8},{cy+12} h16',
@@ -26,32 +34,36 @@ def face(cx,cy,mood):
        "wink":f'M{cx-12},{cy+8} q12,12 24,-2',
        "smirk":f'M{cx-6},{cy+12} q10,3 16,-6'}[mood]
     e.append(f'<path d="{m}" stroke="{INK}" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
+    if lashes:
+        for s in(-1,1): e.append(f'<path d="M{cx+14*s},{cy-7} l{4*s},-2" stroke="{INK}" stroke-width="2.5" stroke-linecap="round"/>')
     return "".join(e)
 
-def man(x,y,s=1,mood="calm",arms=(8,8),clasp=False):
+def man(x,y,s=1,mood="calm",arms=(8,8),clasp=False,tilt=0,stance=3):
     p=[]
     if clasp:  # nervous: both arms forward, hands together at front
         pass
     else:
         p.append(limb(-50,-210,100,24,-arms[0])); p.append(limb(50,-210,100,24,arms[1]))
-    p.append(f'<rect x="-38" y="-224" width="76" height="112" rx="24" fill="{CREAM}"/>')
-    p.append(limb(-18,-128,128,28,0)); p.append(limb(18,-128,128,28,0))
+    p.append(limb(-18,-128,128,28,-stance)); p.append(limb(18,-128,128,28,stance))
+    p.append(f'<path d="M-44,-200 Q-44,-226 -18,-226 L18,-226 Q44,-226 44,-200 L34,-130 Q32,-110 12,-110 L-12,-110 Q-32,-110 -34,-130 Z" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>')
     if clasp:
         p.append(limb(-44,-208,98,24,28)); p.append(limb(44,-208,98,24,-28))
-    p.append(f'<circle cx="0" cy="-268" r="36" fill="{CREAM}"/>')
-    p.append(face(0,-268,mood))
+    hair=f'<path d="M-33,-280 C-36,-306 -12,-316 6,-312 C20,-318 40,-306 36,-284 C30,-296 14,-300 0,-296 C-12,-300 -26,-294 -33,-280 Z" fill="{CREAM}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+    p.append(f'<g transform="rotate({tilt},0,-240)"><circle cx="0" cy="-268" r="36" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>{hair}{face(0,-264,mood)}</g>')
     return f'<g transform="translate({x},{y}) scale({s})" filter="url(#glow)">{"".join(p)}</g>'
 
-def woman(x,y,s=1,mood="calm",arms=(8,8),face_right=True,heart=False):
+def woman(x,y,s=1,mood="calm",arms=(8,8),face_right=True,heart=False,tilt=0,blush=None):
     k=1 if face_right else -1
     p=[]
     p.append(f'<path d="M{-20*k},-290 C{-60*k},-292 {-64*k},-250 {-52*k},-205 C{-48*k},-192 {-40*k},-196 {-42*k},-210 C{-46*k},-240 {-40*k},-262 {-18*k},-266 Z" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>')  # ponytail
     p.append(limb(-40,-208,92,20,-arms[0])); p.append(limb(40,-208,92,20,arms[1]))
     p.append(f'<rect x="-30" y="-222" width="60" height="80" rx="20" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>')
-    p.append(f'<path d="M-30,-160 L30,-160 L58,-70 Q0,-60 -58,-70 Z" fill="{CREAM}" stroke="{CREAM}" stroke-width="8" stroke-linejoin="round"/>')
+    p.append(f'<path d="M-24,-158 L24,-158 L56,-72 Q0,-62 -56,-72 Z" fill="{CREAM}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
     p.append(limb(-15,-74,74,22,0)); p.append(limb(15,-74,74,22,0))
-    p.append(f'<circle cx="0" cy="-262" r="34" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>')
-    p.append(face(0,-262,mood))
+    if blush is None: blush=heart
+    bangs=f'<path d="M-30,-276 C-26,-298 8,-304 28,-284 C16,-290 2,-286 -8,-278 C-14,-284 -22,-282 -30,-276 Z" fill="{CREAM}" stroke="{INK}" stroke-width="3.5" stroke-linejoin="round"/>'
+    tie=f'<ellipse cx="{-30*k}" cy="-280" rx="6" ry="8" fill="{ACC}" stroke="{INK}" stroke-width="3"/>'
+    p.append(f'<g transform="rotate({tilt},0,-235)"><circle cx="0" cy="-262" r="34" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>{tie}{face(0,-258,mood,lashes=True,blush=blush)}</g>')
     g=f'<g transform="translate({x},{y}) scale({s})" filter="url(#glow)">{"".join(p)}</g>'
     if heart:
         hx,hy=x+60*s,y-330*s
