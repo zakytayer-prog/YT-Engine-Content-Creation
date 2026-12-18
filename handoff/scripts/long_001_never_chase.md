@@ -132,3 +132,9 @@ Brief for our bed (ElevenLabs music, instrumental, structure copied, never the m
 dark minimal cinematic underscore, 80–85 BPM, A minor, soft low piano and warm analog pads, sub bass,
 very sparse soft kick, a faint oud or ney phrase as the Egyptian colour, no bright lead, no vocals,
 low-pass feel, steady level, one breakdown before the chorus-like return. It sits under Hd at about −24 LUFS.
+
+**Owner pick (2026-12-18): v2 "oud colour", as is.** Full bed generated once at 7:00
+(ElevenLabs music_v1, instrumental, prompt in `assets/music/long_001_bed_v2.prompt.txt`),
+saved as `assets/music/long_001_bed_v2.mp3`. Tail fades to silence from 6:55.
+Level moves between quiet passages (0:00, 1:30, 3:00) and a fuller second half from 3:30;
+duck it under Hd rather than re-generating.
