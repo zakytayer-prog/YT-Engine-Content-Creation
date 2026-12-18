@@ -6,7 +6,7 @@ The owner edits every script for safety before publishing.
 
 ## What stays / what changes
 - Stays: palette #080C11 / #ECE5DA / #E2572D, Alexandria + IBM Plex Sans Arabic + IBM Plex Mono,
-  voice Asmaa (eleven_v4, seed 4242), the same cast man, the owner's phonetic spelling in `say`,
+  the same cast man, the owner's phonetic spelling in `say`,
   Option 1 (drop «…», «..», mid-line «؟» from speech only), gate and preflight limits.
 - Changes (owner to confirm): the "never pickup-artist" rule is retired; the PLAN_NOTES do-not-use
   list no longer blocks topics. Kept: no unsourced stats. Dark Needle claims to cut or soften:
@@ -15,6 +15,19 @@ The owner edits every script for safety before publishing.
 - Rule (owner, 2026-12-18): every Short closes by pointing to the long-form video.
   This replaces zero_spoken_cta for Shorts. Closing line: «الباقي في الفيديو الطويل على القناة.»
   Also link the long video with YouTube's related-video link and a pinned comment.
+
+## Voice (LOCKED by the owner, 2026-12-18)
+- Narrator: **Hd**, the owner's own clone, voice_id `aT4fxmtflmkxC1saGb5D`, model `eleven_v3`,
+  seed 4242, language_code "ar", no voice_settings. Default profile "hd" in `tools/tts.py`.
+- Reference take the owner approved: `handoff/refs/voice_lock_short1_hd.mp3` (Short 1, 17.0s).
+  Every new render must match it; do not change model, seed or settings without the owner.
+- The approved take had no tempo change. The old channel.gazibeya.json applies atempo 1.03;
+  the dating channel config must use 1.0 unless the owner asks.
+- Asmaa stays only for the old gzb_* episodes and for the girl's lines inside scenes (`"voice": "asmaa"`).
+- Hd was cloned from one 10s sample. If takes drift between lines, ask the owner for 1–2 minutes of
+  the same source and rebuild the clone.
+- Tried and rejected on 2026-12-18: Mimmo, Omda, Haytham, Karim, Mostafa, Ziad, Masri, Mawardy, Fekry,
+  and a clone of Yasin Yakan's sung mawwal.
 
 ## Release order
 1. Channel intro (restart trailer), 9:16, about 25s

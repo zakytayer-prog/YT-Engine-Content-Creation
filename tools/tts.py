@@ -24,10 +24,21 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VOICE_ID = "NwMzeQCEU9Ecy3zXYTkV"          # Asmaa - Natural & Engaging Egyptian
-MODEL_ID = "eleven_v4"
-SETTINGS = {"stability": 0.5, "similarity_boost": 0.8, "style": 0.0, "use_speaker_boost": True, "speed": 1.0}
 SEED = 4242
+# Voice profiles. LOCKED by the owner 2026-12-18: "hd" is the channel narrator from now on.
+# Reference take: handoff/refs/voice_lock_short1_hd.mp3 (eleven_v3, seed 4242, ar, no voice_settings).
+# "asmaa" stays for the old gzb_* episodes (so their cached takes do not change) and for the
+# girl's lines inside scenes. An episode can pick a profile with "voice": "<name>".
+VOICES = {
+    "hd": {"voice_id": "aT4fxmtflmkxC1saGb5D", "model_id": "eleven_v3", "settings": None},  # Hd (owner clone)
+    "asmaa": {"voice_id": "NwMzeQCEU9Ecy3zXYTkV", "model_id": "eleven_v4",                  # Asmaa - Natural & Engaging Egyptian
+              "settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.0, "use_speaker_boost": True, "speed": 1.0}},
+}
+DEFAULT_VOICE = "hd"
+# Kept for callers that read the narrator's ids directly.
+VOICE_ID = VOICES[DEFAULT_VOICE]["voice_id"]
+MODEL_ID = VOICES[DEFAULT_VOICE]["model_id"]
+SETTINGS = VOICES[DEFAULT_VOICE]["settings"]
 ATEMPO = 1.03                               # channel.gazibeya.json, applied by the engine
 BEAT1_WINDOW = (2.0, 3.0)
 RETRY_BACKOFF = (2, 8, 30)
@@ -37,11 +48,19 @@ def _key() -> str:
     return os.environ.get("ELEVENLABS_API_KEY", "proxy-injected")
 
 
-def synth(text: str, settings: dict = SETTINGS) -> bytes:
-    body = json.dumps({
-        "text": text, "model_id": MODEL_ID, "voice_settings": settings, "seed": SEED, "language_code": "ar",
-    }).encode()
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_192"
+def voice_for(ep: dict) -> str:
+    if ep.get("voice"):
+        return ep["voice"]
+    return "asmaa" if str(ep.get("id", "")).startswith("gzb_") else DEFAULT_VOICE
+
+
+def synth(text: str, voice: str = DEFAULT_VOICE) -> bytes:
+    v = VOICES[voice]
+    payload = {"text": text, "model_id": v["model_id"], "seed": SEED, "language_code": "ar"}
+    if v["settings"] is not None:
+        payload["voice_settings"] = v["settings"]
+    body = json.dumps(payload).encode()
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{v['voice_id']}?output_format=mp3_44100_192"
     last: Exception | None = None
     for attempt, wait in enumerate((0,) + RETRY_BACKOFF):
         if wait:
@@ -77,18 +96,20 @@ def speech_seconds(wav: str) -> float:
 
 
 def voice_episode(ep: dict, force: bool = False) -> dict:
-    report = {"id": ep["id"], "chars": 0, "calls": 0, "beats": []}
+    voice = voice_for(ep)
+    v = VOICES[voice]
+    report = {"id": ep["id"], "voice": voice, "chars": 0, "calls": 0, "beats": []}
     speeds = ep.get("beat_speed") or [1.0] * len(ep["beat_wavs"])
     for i, (text, wav) in enumerate(zip(ep.get("beats_say") or ep["beats"], ep["beat_wavs"]), 1):
-        speed = float(speeds[i - 1])  # eleven_v4 ignores voice_settings.speed, so the stretch is applied locally (pitch kept)
+        speed = float(speeds[i - 1])  # speed is applied locally with atempo (pitch kept), never through voice_settings
         wav_abs = os.path.join(ROOT, wav)
         os.makedirs(os.path.dirname(wav_abs), exist_ok=True)
-        sig = hashlib.sha256((f"{VOICE_ID}|{MODEL_ID}|{json.dumps(SETTINGS)}|{SEED}|{text}" + (f"|tempo={speed}" if speed != 1.0 else "")).encode()).hexdigest()[:16]
+        sig = hashlib.sha256((f"{v['voice_id']}|{v['model_id']}|{json.dumps(v['settings'])}|{SEED}|{text}" + (f"|tempo={speed}" if speed != 1.0 else "")).encode()).hexdigest()[:16]
         sig_path = wav_abs[:-4] + ".sig"
         if not force and os.path.exists(wav_abs) and os.path.exists(sig_path) and open(sig_path).read().strip() == sig:
             pass
         else:
-            mp3 = synth(text)
+            mp3 = synth(text, voice)
             tmp = wav_abs[:-4] + ".mp3"
             open(tmp, "wb").write(mp3)
             subprocess.run(["ffmpeg", "-y", "-i", tmp] + (["-af", f"atempo={speed}"] if speed != 1.0 else []) + ["-ar", "48000", "-ac", "1", wav_abs], check=True, capture_output=True)
@@ -98,8 +119,8 @@ def voice_episode(ep: dict, force: bool = False) -> dict:
             report["calls"] += 1
             os.makedirs(os.path.join(ROOT, "output"), exist_ok=True)
             with open(os.path.join(ROOT, "output", "tts_usage.jsonl"), "a", encoding="utf-8") as f:
-                f.write(json.dumps({"id": ep["id"], "beat": i, "chars": len(text), "model": MODEL_ID,
-                                    "voice": VOICE_ID, "at": time.strftime("%Y-%m-%dT%H:%M:%S")}) + "\n")
+                f.write(json.dumps({"id": ep["id"], "beat": i, "chars": len(text), "model": v["model_id"],
+                                    "voice": v["voice_id"], "at": time.strftime("%Y-%m-%dT%H:%M:%S")}) + "\n")
         report["beats"].append(round(speech_seconds(wav_abs), 2))
     b1 = report["beats"][0]
     report["beat1_ok"] = BEAT1_WINDOW[0] <= b1 <= BEAT1_WINDOW[1]
