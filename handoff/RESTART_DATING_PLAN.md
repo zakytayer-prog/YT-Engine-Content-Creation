@@ -27,7 +27,8 @@ The owner edits every script for safety before publishing.
 - Hd was cloned from one 10s sample. If takes drift between lines, ask the owner for 1–2 minutes of
   the same source and rebuild the clone.
 - Tried and rejected on 2026-12-18: Mimmo, Omda, Haytham, Karim, Mostafa, Ziad, Masri, Mawardy, Fekry,
-  and a clone of Yasin Yakan's sung mawwal.
+  a clone of Yasin Yakan's sung mawwal, and "Amr - Pro mic" (FGuLrVobm8FhIVIOJnPx, the owner's own
+  voice from a 3.5 min studio recording). The owner compared it with Hd and kept Hd.
 
 ## Release order
 1. Channel intro (restart trailer), 9:16, about 25s
