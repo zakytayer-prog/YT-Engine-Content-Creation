@@ -12,6 +12,9 @@ The owner edits every script for safety before publishing.
   list no longer blocks topics. Kept: no unsourced stats. Dark Needle claims to cut or soften:
   "20 times harder" (2.12), "a thousand times stronger" (3.10), Mehrabian 7/93.
 - Rule: line 1 names the viewer's own pain. Metaphors start at line 2.
+- Rule (owner, 2026-12-18): every Short closes by pointing to the long-form video.
+  This replaces zero_spoken_cta for Shorts. Closing line: «الباقي في الفيديو الطويل على القناة.»
+  Also link the long video with YouTube's related-video link and a pinned comment.
 
 ## Release order
 1. Channel intro (restart trailer), 9:16, about 25s
@@ -19,26 +22,27 @@ The owner edits every script for safety before publishing.
 3. Short 2: uncertainty (3.4)
 4. Long-form, 6–8 min, 16:9: "the 7 laws" (Shorts 1 and 2 are trailers for chapters 1–3)
 
-## 1. Channel intro (5 lines)
+## 1. Channel intro (6 lines, 43 words)
 1. لو كل مرة بتعجبك بنت.. بتتلخبط وتسكت.
 2. المشكلة مش في شكلك. المشكلة إن محدش شرحلك اللعبة ماشية إزاي.
 3. هنا هنفكّها حتة حتة: الانجذاب، الرسايل، الخروجة.. ولما تبعد.
 4. وهنكشفلك الحيل اللي بتتعمل فيك.. من غير ما تاخد بالك.
-5. جاذبية. سيكولوجية العلاقات.. بالمصري.
+5. وأول فيديو طويل مستنيك على القناة.
+6. جاذبية. سيكولوجية العلاقات.. بالمصري.
 Hook clip: man in the café, phone face-up on the table, her message unanswered by him, a sudden push-in.
 
-## 2. Short 1 — "بترد في ثانية" (3.6 scarcity, 3.5 variable reward) — 43 words
+## 2. Short 1 — "بترد في ثانية" (3.6 scarcity, 3.5 variable reward) — 42 words
 1. بترد عليها في ثانية.. وهي بترد بعد ساعتين؟  (8)
 2. الكازينو مش بيكسبك بالفلوس.. بيكسبك بإنك مش عارف إمتى هتكسب.  (10)
-3. الاهتمام المتوقّع مالوش طعم. يوم موجود، يوم مشغول بحياتك.. ده اللي بيخليها تفكر فيك.  (14)
-4. خلّي وقتك غالي. اقفل الكلام إنت الأول.. وهو لسه حلو.  (10)
+3. الاهتمام المتوقّع مالوش طعم. يوم موجود، يوم مشغول.. وهي تفكر فيك.  (11)
+4. خلّي وقتك غالي، واقفل الكلام إنت الأول. الباقي في الفيديو الطويل على القناة.  (13)
 Hook frame: close on the man staring at "seen 2h ago" on his phone, jaw tight.
 
-## 3. Short 2 — "قلتلها بحبك بدري" (3.4 uncertainty) — 43 words
+## 3. Short 2 — "قلتلها بحبك بدري" (3.4 uncertainty) — 40 words
 1. قلتلها بحبك بدري.. وفجأة بقت بترد ببرود؟  (7)
-2. دماغها كانت بتسأل تلات أسئلة: إنت عايزها؟ قد إيه؟ ومين بيحب التاني أكتر؟  (13)
+2. دماغها كانت بتسأل: إنت عايزها؟ قد إيه؟ ومين بيحب أكتر؟  (10)
 3. أول ما جاوبت.. اللغز اتحل. والانجذاب عايش في اللغز، مش في الإجابة.  (12)
-4. سيب أفعالك هي اللي تتكلم.. واسكت شوية. السكوت هو اللي بيخليها تفكر.  (11)
+4. سيب أفعالك تتكلم، واسكت شوية. الباقي في الفيديو الطويل على القناة.  (11)
 Line 2's «؟» marks are mid-line: dropped from speech per Option 1, kept in captions.
 
 ## 4. Long-form (about 7 min, about 1,000 spoken words at Asmaa's pace)
