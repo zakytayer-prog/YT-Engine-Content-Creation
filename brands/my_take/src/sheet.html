@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../fonts/Anton-Regular.ttf)}
+@font-face{font-family:Lalezar;src:url(../fonts/Lalezar-Regular.ttf)}
+@font-face{font-family:Tajawal;src:url(../fonts/Tajawal-Regular.ttf);font-weight:400}
+@font-face{font-family:Tajawal;src:url(../fonts/Tajawal-Bold.ttf);font-weight:700}
+@font-face{font-family:JBM;src:url(../fonts/JetBrainsMono-Medium.ttf);font-weight:500}
+@font-face{font-family:JBM;src:url(../fonts/JetBrainsMono-Bold.ttf);font-weight:700}
+:root{--ink:#111111;--yellow:#FFE01B;--paper:#F5F3EE;--red:#E5211B;--muted:#4D4D4D;--muted-dark:#A8A8A8}
+body{margin:0;background:#777}
+.f{position:relative;overflow:hidden;margin:0 0 40px}
+.mono{font-family:JBM;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.vf{position:absolute;border-color:var(--ink);border-style:solid;border-width:0}
+.dot{display:inline-block;border-radius:50%;background:var(--red)}
+/* banner */
+#banner{width:2560px;height:1440px;background:var(--yellow)}
+#banner .safe{position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px}
+#banner .safe img{height:170px}
+#banner .en{font-family:JBM;font-weight:700;font-size:30px;letter-spacing:.08em;color:var(--ink);text-transform:uppercase}
+#banner .ar{font-family:Tajawal;font-weight:700;font-size:44px;color:var(--ink);direction:rtl}
+#banner .rec{position:absolute;left:560px;top:420px;font-size:28px;color:var(--ink);display:flex;align-items:center;gap:14px}
+#banner .tc{position:absolute;right:560px;top:420px;font-size:28px;color:var(--ink)}
+/* thumbnails */
+.thumb{width:1280px;height:720px}
+.thumb .hook{position:absolute;right:70px;top:120px;width:1140px;direction:rtl;font-family:Lalezar;font-size:168px;line-height:1.02;text-align:right}
+.thumb .hook em{font-style:normal;background:var(--ink);color:var(--yellow);padding:0 22px;display:inline-block;transform:rotate(-1.5deg)}
+.thumb .bug{position:absolute;left:52px;bottom:44px;display:flex;align-items:center;gap:12px;font-size:26px}
+#thumbA{background:var(--yellow);color:var(--ink)}
+#thumbB{background:var(--ink);color:var(--paper)}
+#thumbB .hook em{background:var(--yellow);color:var(--ink)}
+#thumbB .vf{border-color:var(--paper)}
+/* vertical caption frame */
+#cap{width:1080px;height:1920px;background:var(--ink)}
+#cap .line{position:absolute;left:90px;right:90px;top:1180px;direction:rtl;text-align:center;font-family:Lalezar;font-size:96px;line-height:1.15}
+#cap .line span{background:var(--yellow);color:var(--ink);padding:4px 26px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#cap .line span.hot{background:var(--red);color:var(--paper)}
+#cap .bug{position:absolute;left:70px;top:110px;display:flex;align-items:center;gap:14px;font-size:34px;color:var(--paper)}
+#cap .vf{border-color:var(--paper)}
+#cap .wave{position:absolute;left:90px;right:90px;top:900px;height:160px}
+/* end card */
+#end{width:1920px;height:1080px;background:var(--yellow)}
+#end img{position:absolute;left:120px;top:110px;height:120px}
+#end .q{position:absolute;left:120px;top:300px;width:820px;font-family:JBM;font-weight:700;font-size:34px;line-height:1.35;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+#end .qa{position:absolute;left:120px;top:520px;width:820px;direction:rtl;text-align:left;font-family:Tajawal;font-weight:700;font-size:46px;color:var(--ink)}
+#end .slot{position:absolute;width:660px;height:372px;border:6px solid var(--ink);right:120px;display:flex;align-items:flex-end;padding:18px;box-sizing:border-box;font-size:22px}
+</style></head><body>
+
+<div id="banner" class="f">
+  <div class="vf" style="left:507px;top:508px;width:90px;height:90px;border-left-width:10px;border-top-width:10px;transform:translate(-40px,-40px)"></div>
+  <div class="vf" style="left:1963px;top:508px;width:90px;height:90px;border-right-width:10px;border-top-width:10px;transform:translate(40px,-40px)"></div>
+  <div class="vf" style="left:507px;top:841px;width:90px;height:90px;border-left-width:10px;border-bottom-width:10px;transform:translate(-40px,40px)"></div>
+  <div class="vf" style="left:1963px;top:841px;width:90px;height:90px;border-right-width:10px;border-bottom-width:10px;transform:translate(40px,40px)"></div>
+  <div class="rec mono" style="left:540px;top:930px"></div>
+  <div class="safe">
+    <img src="../assets/logos/my-take-wordmark-ink.svg">
+    <div class="en">This is just me talking, giving no damn who is listening.</div>
+    <div class="ar">ده أنا بتكلم.. ومش فارق معايا مين سامع.</div>
+  </div>
+</div>
+
+<div id="thumbA" class="f thumb">
+  <div class="vf" style="left:36px;top:36px;width:70px;height:70px;border-left-width:8px;border-top-width:8px"></div>
+  <div class="vf" style="right:36px;top:36px;width:70px;height:70px;border-right-width:8px;border-top-width:8px"></div>
+  <div class="vf" style="left:36px;bottom:36px;width:70px;height:70px;border-left-width:8px;border-bottom-width:8px"></div>
+  <div class="vf" style="right:36px;bottom:36px;width:70px;height:70px;border-right-width:8px;border-bottom-width:8px"></div>
+  <div class="hook">رقم عادي..<br><em>بقى خبر مرعب</em></div>
+  <div class="bug mono"><span class="dot" style="width:22px;height:22px"></span>MY TAKE</div>
+</div>
+
+<div id="thumbB" class="f thumb">
+  <div class="vf" style="left:36px;top:36px;width:70px;height:70px;border-left-width:8px;border-top-width:8px"></div>
+  <div class="vf" style="right:36px;top:36px;width:70px;height:70px;border-right-width:8px;border-top-width:8px"></div>
+  <div class="vf" style="left:36px;bottom:36px;width:70px;height:70px;border-left-width:8px;border-bottom-width:8px"></div>
+  <div class="vf" style="right:36px;bottom:36px;width:70px;height:70px;border-right-width:8px;border-bottom-width:8px"></div>
+  <div class="hook">٨٤ ألف واحد<br><em>كل يوم؟</em></div>
+  <div class="bug mono"><span class="dot" style="width:22px;height:22px"></span>MY TAKE</div>
+</div>
+
+<div id="cap" class="f">
+  <div class="vf" style="left:50px;top:50px;width:100px;height:100px;border-left-width:10px;border-top-width:10px"></div>
+  <div class="vf" style="right:50px;top:50px;width:100px;height:100px;border-right-width:10px;border-top-width:10px"></div>
+  <div class="vf" style="left:50px;bottom:50px;width:100px;height:100px;border-left-width:10px;border-bottom-width:10px"></div>
+  <div class="vf" style="right:50px;bottom:50px;width:100px;height:100px;border-right-width:10px;border-bottom-width:10px"></div>
+  <div class="bug mono" style="left:190px;top:72px"><span class="dot" style="width:28px;height:28px"></span>REC&nbsp;&nbsp;00:00:41</div>
+  <svg class="wave" viewBox="0 0 900 160" preserveAspectRatio="none" id="wv"></svg>
+  <div class="line"><span>تخيل لو النهارده</span><br><span class="hot">سكاي نيوز</span> <span>قالت الرقم ده</span></div>
+</div>
+
+<div id="end" class="f">
+  <img src="../assets/logos/my-take-wordmark-ink.svg">
+  <div class="q">This is just me talking, giving no damn who is listening.</div>
+  <div class="qa">ده أنا بتكلم.. ومش فارق معايا مين سامع.</div>
+  <div class="slot mono" style="top:120px">Next video</div>
+  <div class="slot mono" style="top:588px">Subscribe</div>
+</div>
+
+<script>
+// banner REC label + timecode outside the safe area (visible on desktop/TV)
+document.querySelector('#banner .rec').outerHTML='<div class="rec mono" style="position:absolute;left:560px;top:960px;display:flex;align-items:center;gap:14px;font-size:28px"><span class="dot" style="width:24px;height:24px"></span>REC</div><div class="tc mono" style="position:absolute;right:560px;top:960px;font-size:28px">00:00:00</div>';
+// static waveform bars for the caption frame
+const wv=document.getElementById('wv');let s='';for(let i=0;i<60;i++){const h=20+Math.abs(Math.sin(i*1.7)*Math.cos(i*.45))*130;s+=`<rect x="${i*15}" y="${(160-h)/2}" width="8" height="${h}" fill="#F5F3EE"/>`}wv.innerHTML=s;
+</script>
+</body></html>
