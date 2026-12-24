@@ -37,13 +37,19 @@ function tapeWords(words,cx,y,size,mode,scale=1){
   x.save();x.translate(cx,y);x.scale(scale,scale);
   x.font=`700 ${size}px Ruqaa`;x.direction='rtl';x.textAlign='right';x.textBaseline='alphabetic';
   const clean=w=>w.replace(/\.\.$/,'');
-  const ws=words.map(w=>({w:clean(w),hot:HOT.has(w)||HOT.has(clean(w)),m:x.measureText(clean(w)).width}));
-  const gap=size*.16,pad=size*.24;let tot=ws.reduce((a,b)=>a+b.m+2*pad,0)+gap*(ws.length-1);
-  let k=1;if(tot>860){k=860/tot;x.scale(k,k)}
+  // measure the real ink of every word, so the tape always wraps the letters
+  const ws=words.map(w=>{const c=clean(w),m=x.measureText(c);return {w:c,hot:HOT.has(w)||HOT.has(c),
+    L:m.actualBoundingBoxLeft,R:m.actualBoundingBoxRight,A:m.actualBoundingBoxAscent,D:m.actualBoundingBoxDescent}});
+  const A=Math.max(size*.62,...ws.map(w=>w.A)),D=Math.max(size*.16,...ws.map(w=>w.D));
+  const padX=size*.2,padY=size*.14,gap=size*.14;
+  ws.forEach(w=>w.wd=w.L+w.R+2*padX);
+  const tot=ws.reduce((a,b)=>a+b.wd,0)+gap*(ws.length-1);
+  if(tot>860){const k=860/tot;x.scale(k,k)}
   let xr=tot/2;
   for(const w of ws){const base=mode==='onYellow'?C.ink:C.yellow,fg=mode==='onYellow'?C.yellow:C.ink;
-    x.fillStyle=w.hot?C.red:base;x.fillRect(xr-w.m-2*pad,-size*.98,w.m+2*pad,size*1.42);
-    x.fillStyle=w.hot?C.paper:fg;x.fillText(w.w,xr-pad,0);xr-=w.m+2*pad+gap}
+    x.fillStyle=w.hot?C.red:base;x.fillRect(xr-w.wd,-A-padY,w.wd,A+D+2*padY);
+    // with right alignment the ink spans [ax-L, ax+R]: put its right edge padX inside the tape
+    x.fillStyle=w.hot?C.paper:fg;x.fillText(w.w,xr-padX-w.R,0);xr-=w.wd+gap}
   x.restore()}
 function drawCaption(t){const c=CAPS.find(c=>t>=c.start&&t<c.end);if(!c)return;
   const p=(t-c.start)/.09;tapeWords(c.words,507,1345,98,'onDark',lerp(.86,1,outB(p)))}
@@ -91,8 +97,8 @@ function sHook(t){bg(C.yellow);
     tapeWords(['القناة','اللي','بتتفرج','عليها','دي..'],0,-60,92,'onYellow',k);
     x.restore();
     if(t>=2.75){const k2=lerp(1.4,1,outB((t-2.75)/.14));x.save();x.translate(540,1500);x.rotate(.02);
-      x.font='700 120px Ruqaa';x.scale(k2,k2);x.direction='rtl';x.textAlign='center';const s='اتعملت بالـ AI';const m=x.measureText(s).width;
-      x.fillStyle=C.red;x.fillRect(-m/2-34,-120,m+68,170);x.fillStyle=C.paper;x.fillText(s,0,0);x.restore()}}}
+      x.font='700 120px Ruqaa';x.scale(k2,k2);x.direction='rtl';x.textAlign='center';const s='اتعملت بالـ AI';const m=x.measureText(s);
+      x.fillStyle=C.red;x.fillRect(-m.actualBoundingBoxLeft-34,-m.actualBoundingBoxAscent-22,m.actualBoundingBoxLeft+m.actualBoundingBoxRight+68,m.actualBoundingBoxAscent+m.actualBoundingBoxDescent+44);x.fillStyle=C.paper;x.fillText(s,0,0);x.restore()}}}
 function sPhone(t,lt){bg(C.ink);rec(t,C.paper,fmt(t));
   const px=270,py=250,pw=540,ph=930;x.save();x.fillStyle='#1f1c19';x.strokeStyle=C.paper;x.lineWidth=8;
   x.beginPath();x.roundRect(px,py,pw,ph,56);x.fill();x.stroke();x.clip();
@@ -107,7 +113,6 @@ function sTiles(t,lt){bg(C.ink);rec(t,C.paper,fmt(t));
   const pos=[[570,300],[90,300],[570,770],[90,770]],lab=['لوجو','موقع','صورة','أغنية'];
   pos.forEach(([X,Y],i)=>{const st=.15+i*1.25,a=lt-st,sz=420;
     x.save();x.strokeStyle=C.paper;x.lineWidth=5;x.strokeRect(X,Y,sz,sz);
-    arText(lab[i],X+sz-24,Y+sz+70,54,C.dim,'right');
     if(a<0){x.fillStyle=C.dim;x.font='800 80px Handjet';x.textAlign='center';x.fillText('...',X+sz/2,Y+sz/2);x.restore();return}
     const pr=clamp(a/.55);
     if(pr<1){x.fillStyle=C.dim;x.fillRect(X+40,Y+sz/2-14,(sz-80),28);x.fillStyle=C.yellow;x.fillRect(X+40,Y+sz/2-14,(sz-80)*pr,28);
@@ -119,7 +124,9 @@ function sTiles(t,lt){bg(C.ink);rec(t,C.paper,fmt(t));
         x.font='700 90px Ruqaa';x.direction='rtl';x.textAlign='center';x.fillStyle=C.ink;x.fillRect(X+200,Y+140,190,120);x.fillStyle=C.yellow;x.fillText('واو',X+295,Y+230);markerCircle(X+120,Y+230,100,100,1,i)}
       if(i===3){x.fillStyle='#24211d';x.fillRect(X,Y,sz,sz);for(let b=0;b<22;b++){const h=40+Math.abs(Math.sin(b*1.3+lt*9))*220*(.5+rnd(b)*.5);x.fillStyle=b%7===3?C.red:C.yellow;x.fillRect(X+30+b*16.5,Y+sz/2-h/2,10,h)}}
       x.restore();x.globalAlpha=1;
-      x.font='800 40px Handjet';x.fillStyle=C.yellow;x.textAlign='left';x.fillText('100%',X+16,Y+46)}
+      x.fillStyle=C.ink;x.fillRect(X+5,Y+5,104,52);x.font='800 40px Handjet';x.fillStyle=C.yellow;x.textAlign='left';x.textBaseline='middle';x.fillText('100%',X+16,Y+32);x.textBaseline='alphabetic'}
+    x.font='700 46px Ruqaa';x.direction='rtl';const lm=x.measureText(lab[i]);const lw=lm.actualBoundingBoxLeft+lm.actualBoundingBoxRight+36;
+    x.fillStyle=C.ink;x.fillRect(X+sz-5-lw,Y+sz-5-74,lw,74);x.fillStyle=C.paper;x.textAlign='right';x.fillText(lab[i],X+sz-5-18-lm.actualBoundingBoxRight,Y+sz-5-24);
     x.restore()});}
 function sImgA(t,lt,len){x.save();const s=lerp(1.0,1.42,ease(lt/len));coverZ(IMG.A,s,.64,.47);x.restore();shade(.15);vignette(.75);rec(t,C.paper,fmt(t))}
 function sChart(t,lt){bg(C.ink);rec(t,C.paper,fmt(t));
